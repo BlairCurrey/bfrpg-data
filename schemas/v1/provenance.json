@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tag:bfrpg-data,2026:schemas/v1/provenance.json",
+  "title": "Record provenance",
+  "description": "Where a monster record came from: which book, which release of that book, which printed heading and stat-table column, and the page the Monster Index gives for it. Consumers filter on `book` (e.g. core-only).",
+  "type": "object",
+  "properties": {
+    "book": {
+      "type": "string",
+      "description": "Manifest key of the source book (core, fg1, fg2).",
+      "enum": ["core", "fg1", "fg2"]
+    },
+    "book_release": {
+      "type": "integer",
+      "description": "Upstream release number of the book the record was parsed from."
+    },
+    "heading": {
+      "type": "string",
+      "description": "The printed heading of the book entry this record was parsed from, exactly as printed (e.g. 'Aboleth (and Skum)', 'Wolf', 'Elemental, Air*')."
+    },
+    "variant_label": {
+      "type": ["string", "null"],
+      "description": "The stat-table column header this record's stats came from, for multi-variant entries ('Normal', 'Dire', 'Staff'); null for single-variant entries."
+    },
+    "page": {
+      "type": ["integer", "null"],
+      "description": "Page number per the Monster Index. Null when the record is absent from the index (e.g. added to a field guide after the index release)."
+    },
+    "page_valid_for_release": {
+      "type": ["integer", "null"],
+      "description": "The book release the index states its page numbers are valid for. When this differs from book_release the page may have drifted."
+    },
+    "index_names": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "The Monster Index entry names that resolve to this record, as printed in the index (usually one; cross-listed entries like 'Alicorn (and Unicorn)' / 'Unicorn (and Alicorn)' produce two; empty when the record is not in the index)."
+    },
+    "duplicated_in": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Other books containing an entry for the same monster, when a record is printed in more than one book.",
+      "default": []
+    }
+  },
+  "required": ["book", "book_release", "heading", "variant_label", "page", "index_names"],
+  "additionalProperties": false
+}

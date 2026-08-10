@@ -1,0 +1,281 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tag:bfrpg-data,2026:schemas/v1/monster.json",
+  "title": "BFRPG monster record",
+  "description": "One statistically distinct monster (one stat-table column in a source book). Multi-variant printed entries produce one record per variant, linked by `family`. Every interpreted stat keeps the exact printed string in `raw`; parsed fields are null when the printed value resists structuring — the raw string is always authoritative.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Stable slug ('ape-carnivorous'). Permanent once published: never reissued, never renamed. Corrections produce an alias entry, not a rename."
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name as printed, inverted form included ('Ape, Carnivorous'). Composed from heading + variant label for multi-variant entries ('Wolf, Dire'). Excludes the special-weapon asterisk, which is parsed into flags.special_weapon_required."
+    },
+    "sort_name": {
+      "type": "string",
+      "description": "Index-ordering key: lowercased, punctuation-stripped form of the printed inverted name."
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "special_weapon_required": {
+          "type": "boolean",
+          "description": "True when the printed name carries an asterisk: the monster can only be hit by special (silver or magical) weapons.",
+          "default": false
+        }
+      },
+      "required": ["special_weapon_required"],
+      "additionalProperties": false
+    },
+    "family": {
+      "type": ["object", "null"],
+      "description": "Grouping metadata for variants of one conceptual entry (all dragons, the wolf table's Normal and Dire columns). Null for standalone monsters. Downstream apps get a flat record list; this is how they regroup it.",
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "name": { "type": "string", "description": "Printed family heading ('Dragon', 'Wolf')." }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": false
+    },
+    "stats": {
+      "type": "object",
+      "properties": {
+        "armor_class": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "value": { "type": ["integer", "null"] },
+            "range": { "oneOf": [{ "$ref": "tag:bfrpg-data,2026:schemas/v1/dice.json#/$defs/range" }, { "type": "null" }] },
+            "unarmored": {
+              "type": ["integer", "null"],
+              "description": "Parenthesized second AC for monsters that customarily wear armor."
+            },
+            "hit_only_by": {
+              "enum": ["silver_or_magic", "magic", null],
+              "description": "† printed after AC = silver_or_magic; ‡ = magic."
+            },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw", "value"],
+          "additionalProperties": false
+        },
+        "hit_dice": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "value": {
+              "type": ["number", "null"],
+              "description": "Hit dice count as a number: '4' → 4, '1+1' → 1 (modifier separate), '½' → 0.5. Null for hp-only ('1 Hit Point') or unstructurable values."
+            },
+            "modifier": {
+              "type": ["integer", "null"],
+              "description": "'1+1' → 1, '1-1' → -1."
+            },
+            "hit_points": {
+              "type": ["integer", "null"],
+              "description": "For monsters printed with fixed hit points instead of dice ('1 Hit Point')."
+            },
+            "hit_points_dice": {
+              "oneOf": [{ "$ref": "tag:bfrpg-data,2026:schemas/v1/dice.json#/$defs/dice" }, { "type": "null" }],
+              "description": "For monsters printed with rolled hit points instead of hit dice ('1d4 Hit Points')."
+            },
+            "range": {
+              "oneOf": [{ "$ref": "tag:bfrpg-data,2026:schemas/v1/dice.json#/$defs/range" }, { "type": "null" }],
+              "description": "For printed ranges like '7 to 9'."
+            },
+            "special_ability_stars": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Number of asterisks after the HD figure; each adds the special-ability XP bonus once.",
+              "default": 0
+            },
+            "attack_bonus": {
+              "type": ["integer", "null"],
+              "description": "Explicit printed attack bonus override, e.g. '12* (+10)' → 10."
+            },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw", "value", "special_ability_stars"],
+          "additionalProperties": false
+        },
+        "attacks": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "parsed": {
+              "type": ["array", "null"],
+              "description": "Best-effort split of the printed attack routine; null when the printed form resists structuring ('-- special --').",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "count": { "type": ["integer", "null"] },
+                  "label": { "type": "string", "description": "'claw', 'bite', 'weapon', ..." }
+                },
+                "required": ["label"],
+                "additionalProperties": false
+              }
+            },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw"],
+          "additionalProperties": false
+        },
+        "damage": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "parsed": {
+              "type": ["array", "null"],
+              "description": "Best-effort dice terms in printed order ('1d4/1d4' → two entries); null when unstructurable ('by weapon').",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "dice": { "oneOf": [{ "$ref": "tag:bfrpg-data,2026:schemas/v1/dice.json#/$defs/dice" }, { "type": "null" }] },
+                  "label": { "type": ["string", "null"], "description": "Qualifier as printed: 'claw', '+ special', 'by weapon'." }
+                },
+                "additionalProperties": false
+              }
+            },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw"],
+          "additionalProperties": false
+        },
+        "movement": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "modes": {
+              "type": ["array", "null"],
+              "items": {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "description": "Lowercased mode as printed: 'walk' (unlabeled first mode), 'fly', 'swim', 'climb', 'glide', 'burrow', ..."
+                  },
+                  "feet": { "type": ["number", "null"] },
+                  "encounter_feet": {
+                    "type": ["number", "null"],
+                    "description": "Parenthesized turning-radius/encounter movement, e.g. \"40' (10')\" → 10."
+                  },
+                  "note": { "type": ["string", "null"] }
+                },
+                "required": ["type", "feet"],
+                "additionalProperties": false
+              }
+            },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw", "modes"],
+          "additionalProperties": false
+        },
+        "no_appearing": {
+          "type": "object",
+          "description": "Number appearing by encounter context. The unlabeled first value is the dungeon/general figure.",
+          "properties": {
+            "raw": { "type": "string" },
+            "dungeon": { "oneOf": [{ "$ref": "tag:bfrpg-data,2026:schemas/v1/dice.json#/$defs/diceOrNumber" }, { "type": "null" }] },
+            "wild": { "oneOf": [{ "$ref": "tag:bfrpg-data,2026:schemas/v1/dice.json#/$defs/diceOrNumber" }, { "type": "null" }] },
+            "lair": { "oneOf": [{ "$ref": "tag:bfrpg-data,2026:schemas/v1/dice.json#/$defs/diceOrNumber" }, { "type": "null" }] },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw"],
+          "additionalProperties": false
+        },
+        "save_as": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "class_name": {
+              "type": ["string", "null"],
+              "description": "'Fighter', 'Magic-User', 'Cleric', 'Thief', 'Normal Man', ..."
+            },
+            "level": { "type": ["integer", "null"] },
+            "as_hit_dice": {
+              "type": "boolean",
+              "description": "True for '(as Hit Dice)' annotations: the save level tracks the monster's current HD.",
+              "default": false
+            },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw", "class_name"],
+          "additionalProperties": false
+        },
+        "morale": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "value": { "type": ["integer", "null"] },
+            "note": { "type": ["string", "null"], "description": "Conditional morale as printed, e.g. '8 or 12'." }
+          },
+          "required": ["raw", "value"],
+          "additionalProperties": false
+        },
+        "treasure_type": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "types": {
+              "type": ["array", "null"],
+              "items": { "type": "string", "pattern": "^[A-Z]$" },
+              "description": "Treasure type letters, empty for 'None'; null when the printed value has qualifiers that resist structuring ('Q, R each; D in lair' keeps raw only)."
+            },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw", "types"],
+          "additionalProperties": false
+        },
+        "xp": {
+          "type": "object",
+          "properties": {
+            "raw": { "type": "string" },
+            "value": { "type": ["integer", "null"], "description": "Thousands separators removed." },
+            "note": { "type": ["string", "null"] }
+          },
+          "required": ["raw", "value"],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "armor_class",
+        "hit_dice",
+        "attacks",
+        "damage",
+        "movement",
+        "no_appearing",
+        "save_as",
+        "morale",
+        "xp"
+      ],
+      "additionalProperties": false
+    },
+    "description": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Prose paragraphs of the book entry, in printed order. Shared by all records of a multi-variant entry; family intro prose lives on the family's records too."
+    },
+    "tables": {
+      "type": "array",
+      "description": "Sub-tables printed inside the entry (dragon age tables, and similar), kept as raw cell grids.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": ["string", "null"] },
+          "rows": {
+            "type": "array",
+            "items": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "required": ["rows"],
+        "additionalProperties": false
+      }
+    },
+    "provenance": { "$ref": "tag:bfrpg-data,2026:schemas/v1/provenance.json" }
+  },
+  "required": ["id", "name", "sort_name", "flags", "family", "stats", "description", "provenance"],
+  "additionalProperties": false
+}

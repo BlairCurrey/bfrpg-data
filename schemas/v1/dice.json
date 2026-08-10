@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tag:bfrpg-data,2026:schemas/v1/dice.json",
+  "title": "Shared dice and quantity definitions",
+  "$defs": {
+    "dice": {
+      "type": "object",
+      "description": "A structured dice expression like 3d6+1: n dice of `sides` sides plus `mod`.",
+      "properties": {
+        "n": { "type": "integer", "minimum": 0 },
+        "sides": { "type": "integer", "minimum": 1 },
+        "mod": { "type": "integer", "default": 0 }
+      },
+      "required": ["n", "sides"],
+      "additionalProperties": false
+    },
+    "diceOrNumber": {
+      "description": "Either a structured dice expression or a fixed number.",
+      "oneOf": [
+        { "$ref": "#/$defs/dice" },
+        { "type": "integer", "minimum": 0 }
+      ]
+    },
+    "range": {
+      "type": "object",
+      "description": "An inclusive numeric range, for printed values like '18 to 20'.",
+      "properties": {
+        "min": { "type": "number" },
+        "max": { "type": "number" }
+      },
+      "required": ["min", "max"],
+      "additionalProperties": false
+    }
+  }
+}
