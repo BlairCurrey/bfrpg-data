@@ -1,0 +1,15 @@
+# fetched source documents — never committed, fetched by script
+sources/odt/
+
+# build output — attached to releases, not committed
+dist/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# node (examples)
+node_modules/

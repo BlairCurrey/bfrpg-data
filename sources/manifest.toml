@@ -1,0 +1,68 @@
+# Source document manifest.
+#
+# Every ODT the pipeline consumes is listed here with its exact release and
+# sha256. The fetch script downloads from `url` and refuses to proceed on a
+# hash mismatch — upstream republishes silently, and we want that to be loud.
+#
+# PROVISIONAL: basicfantasy.org sits behind a Cloudflare browser challenge that
+# blocks non-interactive downloads, so the current URLs point at Wayback
+# Machine captures of the official files. These are byte-identical captures of
+# official releases, but they are not the *current* releases:
+#
+#   - core is 3rd Edition r107 (2016); current is 4th Edition (r142+)
+#   - monster-index r7 targets core r107 / FG1 r31 / FG2 r32 exactly
+#   - FG1 r42 / FG2 r49 are newer than what the index r7 covers
+#
+# When current ODTs are downloaded manually from basicfantasy.org, drop them in
+# sources/odt/, update release/url/sha256 here, and rerun the pipeline.
+# NOTE: 4th Edition core moved from OGL 1.0a to a different license — re-verify
+# the license fields (and LICENSE.data / ATTRIBUTION.md) when upgrading.
+
+[books.core]
+code = "C"
+title = "Basic Fantasy RPG Core Rules"
+edition = "3rd Edition"
+release = 107
+file = "Basic-Fantasy-RPG-Rules-r107.odt"
+url = "https://web.archive.org/web/20170613072101id_/http://basicfantasy.org/downloads/Basic-Fantasy-RPG-Rules-r107.odt"
+official_url = "https://www.basicfantasy.org/downloads/Basic-Fantasy-RPG-Rules-r107.odt"
+sha256 = "b7de0d15429a531439a8fe246c354ea4639a7a3fe95ba2828ed7db54c9e68a16"
+license = "Open Game License v1.0a"
+copyright = "Basic Fantasy Role-Playing Game Copyright © 2006-2016 Chris Gonnerman."
+
+[books.fg1]
+code = "F"
+title = "The Basic Fantasy Field Guide of Creatures Malevolent and Benign, Volume 1"
+edition = "1st Edition"
+release = 42
+file = "Basic-Fantasy-Field-Guide-1-r42.odt"
+url = "https://web.archive.org/web/20220711185848id_/https://www.basicfantasy.org/downloads/Basic-Fantasy-Field-Guide-1-r42.odt"
+official_url = "https://www.basicfantasy.org/downloads/Basic-Fantasy-Field-Guide-1-r42.odt"
+sha256 = "af87d48dd16f99bda400f53cefdc1afa7c5c6dfe11394a4610d04dfbb7633d8d"
+license = "Open Game License v1.0a"
+copyright = "The Basic Fantasy Field Guide Copyright © 2010-2019 Chris Gonnerman, R. Kevin Smoot, and Contributors."
+
+[books.fg2]
+code = "G"
+title = "The Basic Fantasy Field Guide of Creatures Malevolent and Benign, Volume 2"
+edition = "1st Edition"
+release = 49
+file = "Basic-Fantasy-Field-Guide-2-r49.odt"
+url = "https://web.archive.org/web/20250425091642id_/https://basicfantasy.org/downloads/Basic-Fantasy-Field-Guide-2-r49.odt"
+official_url = "https://www.basicfantasy.org/downloads/Basic-Fantasy-Field-Guide-2-r49.odt"
+sha256 = "5102a4b20efbed349bf6bb217f2462c1fbab5af67cc525aff8e9038396defd0f"
+license = "Open Game License v1.0a"
+copyright = "The Basic Fantasy Field Guide 2 Copyright © 2015-2023 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors."
+
+[books.monster-index]
+code = ""
+title = "BFRPG Monster Index"
+edition = "1st Edition"
+release = 7
+file = "BFRPG-Monster-Index-r7.odt"
+url = "https://web.archive.org/web/20201021204352id_/https://basicfantasy.org/downloads/BFRPG-Monster-Index-r7.odt"
+official_url = "https://www.basicfantasy.org/downloads/BFRPG-Monster-Index-r7.odt"
+sha256 = "53a956124646ab5de895ab31a4397d76387120281d4be0ce7b8a76ba8710f126"
+license = "Open Game License v1.0a"
+copyright = "The Basic Fantasy RPG Monster Index Copyright © 2018-2020 James Lemon."
+# The index states its page numbers are correct for: core r107, FG1 r31, FG2 r32.
