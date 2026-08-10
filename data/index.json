@@ -1,0 +1,3814 @@
+{
+  "meta": {
+    "source": {
+      "title": "BFRPG Monster Index",
+      "release": 7,
+      "sha256": "53a956124646ab5de895ab31a4397d76387120281d4be0ce7b8a76ba8710f126",
+      "page_numbers_valid_for": {
+        "core": 107,
+        "fg1": 31,
+        "fg2": 32
+      }
+    },
+    "count": 632,
+    "count_by_book": {
+      "core": 205,
+      "fg1": 229,
+      "fg2": 198
+    }
+  },
+  "data": [
+    {
+      "name": "Aboleth",
+      "book": "fg1",
+      "page": 2,
+      "raw": "Aboleth\tF2"
+    },
+    {
+      "name": "Advi, Avenger*",
+      "book": "fg2",
+      "page": 2,
+      "raw": "Advi, Avenger*\tG2"
+    },
+    {
+      "name": "Advi, Charity*",
+      "book": "fg2",
+      "page": 2,
+      "raw": "Advi, Charity*\tG2"
+    },
+    {
+      "name": "Advi, Diligence*",
+      "book": "fg2",
+      "page": 2,
+      "raw": "Advi, Diligence*\tG2"
+    },
+    {
+      "name": "Aeromi",
+      "book": "fg2",
+      "page": 2,
+      "raw": "Aeromi\tG2"
+    },
+    {
+      "name": "Alicorn (and Unicorn)",
+      "book": "core",
+      "page": 123,
+      "raw": "Alicorn (and Unicorn)\tC123"
+    },
+    {
+      "name": "Allip",
+      "book": "fg1",
+      "page": 3,
+      "raw": "Allip\tF3"
+    },
+    {
+      "name": "Alokin",
+      "book": "fg2",
+      "page": 3,
+      "raw": "Alokin\tG3"
+    },
+    {
+      "name": "Amalgam",
+      "book": "fg2",
+      "page": 3,
+      "raw": "Amalgam\tG3"
+    },
+    {
+      "name": "Amarok",
+      "book": "fg2",
+      "page": 4,
+      "raw": "Amarok\tG4"
+    },
+    {
+      "name": "Ankheg",
+      "book": "fg1",
+      "page": 3,
+      "raw": "Ankheg\tF3"
+    },
+    {
+      "name": "Ant, Giant",
+      "book": "core",
+      "page": 56,
+      "raw": "Ant, Giant\tC56"
+    },
+    {
+      "name": "Ant Lion, Giant",
+      "book": "fg1",
+      "page": 4,
+      "raw": "Ant Lion, Giant\tF4"
+    },
+    {
+      "name": "Antelope",
+      "book": "core",
+      "page": 56,
+      "raw": "Antelope\tC56"
+    },
+    {
+      "name": "Anubian",
+      "book": "fg1",
+      "page": 4,
+      "raw": "Anubian\tF4"
+    },
+    {
+      "name": "Ape, Bonobo",
+      "book": "fg1",
+      "page": 5,
+      "raw": "Ape, Bonobo\tF5"
+    },
+    {
+      "name": "Ape, Carnivorous",
+      "book": "core",
+      "page": 56,
+      "raw": "Ape, Carnivorous\tC56"
+    },
+    {
+      "name": "Ape, Carnivorous Snow",
+      "book": "fg1",
+      "page": 5,
+      "raw": "Ape, Carnivorous Snow\tF5"
+    },
+    {
+      "name": "Ape, Chimpanzee",
+      "book": "fg1",
+      "page": 5,
+      "raw": "Ape, Chimpanzee\tF5"
+    },
+    {
+      "name": "Ape, Gigantopithecus",
+      "book": "fg1",
+      "page": 6,
+      "raw": "Ape, Gigantopithecus\tF6"
+    },
+    {
+      "name": "Ape, Girallon",
+      "book": "fg1",
+      "page": 6,
+      "raw": "Ape, Girallon\tF6"
+    },
+    {
+      "name": "Ape, Gorilla",
+      "book": "fg1",
+      "page": 7,
+      "raw": "Ape, Gorilla\tF7"
+    },
+    {
+      "name": "Ape, Orangutan",
+      "book": "fg1",
+      "page": 7,
+      "raw": "Ape, Orangutan\tF7"
+    },
+    {
+      "name": "Ape, Winged",
+      "book": "fg1",
+      "page": 7,
+      "raw": "Ape, Winged\tF7"
+    },
+    {
+      "name": "Arachnea (Infernal)",
+      "book": "fg2",
+      "page": 46,
+      "raw": "Arachnea (Infernal)\tG46"
+    },
+    {
+      "name": "Aranea",
+      "book": "fg1",
+      "page": 8,
+      "raw": "Aranea\tF8"
+    },
+    {
+      "name": "Armorer",
+      "book": "fg2",
+      "page": 5,
+      "raw": "Armorer\tG5"
+    },
+    {
+      "name": "Armorollo",
+      "book": "fg1",
+      "page": 8,
+      "raw": "Armorollo\tF8"
+    },
+    {
+      "name": "Assassin Vine",
+      "book": "core",
+      "page": 56,
+      "raw": "Assassin Vine\tC56"
+    },
+    {
+      "name": "Baboon (Monkey)",
+      "book": "fg1",
+      "page": 49,
+      "raw": "Baboon (Monkey)\tF49"
+    },
+    {
+      "name": "Badger, Giant",
+      "book": "fg1",
+      "page": 9,
+      "raw": "Badger, Giant\tF9"
+    },
+    {
+      "name": "Banshee",
+      "book": "fg1",
+      "page": 9,
+      "raw": "Banshee\tF9"
+    },
+    {
+      "name": "Barghest",
+      "book": "fg1",
+      "page": 9,
+      "raw": "Barghest\tF9"
+    },
+    {
+      "name": "Bartleby's Wondrous Automaton",
+      "book": "fg2",
+      "page": 5,
+      "raw": "Bartleby's Wondrous Automaton\tG5"
+    },
+    {
+      "name": "Basilisk",
+      "book": "core",
+      "page": 57,
+      "raw": "Basilisk\tC57"
+    },
+    {
+      "name": "Bat",
+      "book": "core",
+      "page": 58,
+      "raw": "Bat\tC58"
+    },
+    {
+      "name": "Bat, Giant",
+      "book": "core",
+      "page": 58,
+      "raw": "Bat, Giant\tC58"
+    },
+    {
+      "name": "Bat, Giant Flying Fox",
+      "book": "fg1",
+      "page": 10,
+      "raw": "Bat, Giant Flying Fox\tF10"
+    },
+    {
+      "name": "Bazeley's Clockwork Armature",
+      "book": "fg2",
+      "page": 6,
+      "raw": "Bazeley's Clockwork Armature\tG6"
+    },
+    {
+      "name": "Bazeley’s Sphere Imprisoner",
+      "book": "fg2",
+      "page": 6,
+      "raw": "Bazeley’s Sphere Imprisoner\tG6"
+    },
+    {
+      "name": "Bazeley’s Sphere Major",
+      "book": "fg2",
+      "page": 7,
+      "raw": "Bazeley’s Sphere Major\tG7"
+    },
+    {
+      "name": "Bazeley’s Sphere Minor",
+      "book": "fg2",
+      "page": 7,
+      "raw": "Bazeley’s Sphere Minor\tG7"
+    },
+    {
+      "name": "Bazeley’s Sphere Recombinant",
+      "book": "fg2",
+      "page": 7,
+      "raw": "Bazeley’s Sphere Recombinant\tG7"
+    },
+    {
+      "name": "Bear, Battle",
+      "book": "fg2",
+      "page": 7,
+      "raw": "Bear, Battle\tG7"
+    },
+    {
+      "name": "Bear, Black",
+      "book": "core",
+      "page": 58,
+      "raw": "Bear, Black\tC58"
+    },
+    {
+      "name": "Bear, Cave",
+      "book": "core",
+      "page": 58,
+      "raw": "Bear, Cave\tC58"
+    },
+    {
+      "name": "Bear, Dream",
+      "book": "fg2",
+      "page": 8,
+      "raw": "Bear, Dream\tG8"
+    },
+    {
+      "name": "Bear, Ghost",
+      "book": "fg2",
+      "page": 8,
+      "raw": "Bear, Ghost\tG8"
+    },
+    {
+      "name": "Bear, Grizzly or Brown",
+      "book": "core",
+      "page": 59,
+      "raw": "Bear, Grizzly or Brown\tC59"
+    },
+    {
+      "name": "Bear, Gummy",
+      "book": "fg2",
+      "page": 9,
+      "raw": "Bear, Gummy\tG9"
+    },
+    {
+      "name": "Bear, Long",
+      "book": "fg2",
+      "page": 9,
+      "raw": "Bear, Long\tG9"
+    },
+    {
+      "name": "Bear, Migou",
+      "book": "fg2",
+      "page": 9,
+      "raw": "Bear, Migou\tG9"
+    },
+    {
+      "name": "Bear, Polar",
+      "book": "core",
+      "page": 59,
+      "raw": "Bear, Polar\tC59"
+    },
+    {
+      "name": "Bear, Porcupine",
+      "book": "fg2",
+      "page": 10,
+      "raw": "Bear, Porcupine\tG10"
+    },
+    {
+      "name": "Bear, Quill-Bear",
+      "book": "fg2",
+      "page": 10,
+      "raw": "Bear, Quill-Bear\tG10"
+    },
+    {
+      "name": "Bear, Ursine Behemoth",
+      "book": "fg2",
+      "page": 11,
+      "raw": "Bear, Ursine Behemoth\tG11"
+    },
+    {
+      "name": "Boar, Polar",
+      "book": "fg2",
+      "page": 13,
+      "raw": "Boar, Polar\tG13"
+    },
+    {
+      "name": "Bee, Giant",
+      "book": "core",
+      "page": 59,
+      "raw": "Bee, Giant\tC59"
+    },
+    {
+      "name": "Beebear",
+      "book": "fg2",
+      "page": 11,
+      "raw": "Beebear\tG11"
+    },
+    {
+      "name": "Beetle, Giant Bombardier",
+      "book": "core",
+      "page": 59,
+      "raw": "Beetle, Giant Bombardier\tC59"
+    },
+    {
+      "name": "Beetle, Giant Fire",
+      "book": "core",
+      "page": 60,
+      "raw": "Beetle, Giant Fire\tC60"
+    },
+    {
+      "name": "Beetle, Giant Tiger",
+      "book": "core",
+      "page": 60,
+      "raw": "Beetle, Giant Tiger\tC60"
+    },
+    {
+      "name": "Behir",
+      "book": "fg1",
+      "page": 10,
+      "raw": "Behir\tF10"
+    },
+    {
+      "name": "Bisren",
+      "book": "fg1",
+      "page": 11,
+      "raw": "Bisren\tF11"
+    },
+    {
+      "name": "Black Knight",
+      "book": "fg2",
+      "page": 11,
+      "raw": "Black Knight\tG11"
+    },
+    {
+      "name": "Black Pudding",
+      "book": "core",
+      "page": 60,
+      "raw": "Black Pudding\tC60"
+    },
+    {
+      "name": "Blade Spirit, Common",
+      "book": "fg1",
+      "page": 11,
+      "raw": "Blade Spirit, Common\tF11"
+    },
+    {
+      "name": "Blade Spirit, Greater",
+      "book": "fg1",
+      "page": 11,
+      "raw": "Blade Spirit, Greater\tF11"
+    },
+    {
+      "name": "Blink Dog",
+      "book": "core",
+      "page": 61,
+      "raw": "Blink Dog\tC61"
+    },
+    {
+      "name": "Blood Rose",
+      "book": "core",
+      "page": 61,
+      "raw": "Blood Rose\tC61"
+    },
+    {
+      "name": "Bloodshroud",
+      "book": "fg2",
+      "page": 12,
+      "raw": "Bloodshroud\tG12"
+    },
+    {
+      "name": "Boar",
+      "book": "core",
+      "page": 62,
+      "raw": "Boar\tC62"
+    },
+    {
+      "name": "Bog Crone",
+      "book": "fg1",
+      "page": 12,
+      "raw": "Bog Crone\tF12"
+    },
+    {
+      "name": "Bog Ogre",
+      "book": "fg2",
+      "page": 13,
+      "raw": "Bog Ogre\tG13"
+    },
+    {
+      "name": "Boggart",
+      "book": "fg1",
+      "page": 12,
+      "raw": "Boggart\tF12"
+    },
+    {
+      "name": "Boglin",
+      "book": "fg1",
+      "page": 13,
+      "raw": "Boglin\tF13"
+    },
+    {
+      "name": "Bone Chimera",
+      "book": "fg2",
+      "page": 13,
+      "raw": "Bone Chimera\tG13"
+    },
+    {
+      "name": "Bone Horror, Common",
+      "book": "fg1",
+      "page": 13,
+      "raw": "Bone Horror, Common\tF13"
+    },
+    {
+      "name": "Bone Horror, Greater",
+      "book": "fg1",
+      "page": 13,
+      "raw": "Bone Horror, Greater\tF13"
+    },
+    {
+      "name": "Bone Viper",
+      "book": "fg2",
+      "page": 14,
+      "raw": "Bone Viper\tG14"
+    },
+    {
+      "name": "Bonobo (Ape)",
+      "book": "fg1",
+      "page": 5,
+      "raw": "Bonobo (Ape)\tF5"
+    },
+    {
+      "name": "Bronze Bird",
+      "book": "fg1",
+      "page": 14,
+      "raw": "Bronze Bird\tF14"
+    },
+    {
+      "name": "Brownie",
+      "book": "fg1",
+      "page": 14,
+      "raw": "Brownie\tF14"
+    },
+    {
+      "name": "Bruhl",
+      "book": "fg2",
+      "page": 14,
+      "raw": "Bruhl\tG14"
+    },
+    {
+      "name": "Bugbear",
+      "book": "core",
+      "page": 62,
+      "raw": "Bugbear\tC62"
+    },
+    {
+      "name": "Bulette",
+      "book": "fg1",
+      "page": 15,
+      "raw": "Bulette\tF15"
+    },
+    {
+      "name": "Bunyip",
+      "book": "fg1",
+      "page": 15,
+      "raw": "Bunyip\tF15"
+    },
+    {
+      "name": "Cacophony",
+      "book": "fg2",
+      "page": 15,
+      "raw": "Cacophony\tG15"
+    },
+    {
+      "name": "Cadaver",
+      "book": "fg1",
+      "page": 16,
+      "raw": "Cadaver\tF16"
+    },
+    {
+      "name": "Caecilia, Giant",
+      "book": "core",
+      "page": 62,
+      "raw": "Caecilia, Giant\tC62"
+    },
+    {
+      "name": "Camel",
+      "book": "core",
+      "page": 55,
+      "raw": "Camel\tC55"
+    },
+    {
+      "name": "Canein",
+      "book": "fg1",
+      "page": 16,
+      "raw": "Canein\tF16"
+    },
+    {
+      "name": "Carnivorous Snow Ape",
+      "book": "fg1",
+      "page": 5,
+      "raw": "Carnivorous Snow Ape\tF5"
+    },
+    {
+      "name": "Catoblepas",
+      "book": "fg2",
+      "page": 15,
+      "raw": "Catoblepas\tG15"
+    },
+    {
+      "name": "Cave Locust, Giant",
+      "book": "core",
+      "page": 63,
+      "raw": "Cave Locust, Giant\tC63"
+    },
+    {
+      "name": "Caveman",
+      "book": "core",
+      "page": 63,
+      "raw": "Caveman\tC63"
+    },
+    {
+      "name": "Celestial, Solar",
+      "book": "fg1",
+      "page": 17,
+      "raw": "Celestial, Solar\tF17"
+    },
+    {
+      "name": "Centaur",
+      "book": "core",
+      "page": 64,
+      "raw": "Centaur\tC64"
+    },
+    {
+      "name": "Centipede, Giant",
+      "book": "core",
+      "page": 64,
+      "raw": "Centipede, Giant\tC64"
+    },
+    {
+      "name": "Chasenet",
+      "book": "fg1",
+      "page": 17,
+      "raw": "Chasenet\tF17"
+    },
+    {
+      "name": "Cheetah",
+      "book": "core",
+      "page": 64,
+      "raw": "Cheetah\tC64"
+    },
+    {
+      "name": "Cheiropteran",
+      "book": "fg2",
+      "page": 15,
+      "raw": "Cheiropteran\tG15"
+    },
+    {
+      "name": "Chelonian",
+      "book": "fg1",
+      "page": 17,
+      "raw": "Chelonian\tF17"
+    },
+    {
+      "name": "Chimera",
+      "book": "core",
+      "page": 65,
+      "raw": "Chimera\tC65"
+    },
+    {
+      "name": "Chimpanzee (Ape)",
+      "book": "fg1",
+      "page": 5,
+      "raw": "Chimpanzee (Ape)\tF5"
+    },
+    {
+      "name": "Choker",
+      "book": "fg1",
+      "page": 18,
+      "raw": "Choker\tF18"
+    },
+    {
+      "name": "Chupacabra",
+      "book": "fg2",
+      "page": 16,
+      "raw": "Chupacabra\tG16"
+    },
+    {
+      "name": "Cloaker",
+      "book": "fg1",
+      "page": 19,
+      "raw": "Cloaker\tF19"
+    },
+    {
+      "name": "Cockatrice",
+      "book": "core",
+      "page": 65,
+      "raw": "Cockatrice\tC65"
+    },
+    {
+      "name": "Cockhorse",
+      "book": "fg2",
+      "page": 17,
+      "raw": "Cockhorse\tG17"
+    },
+    {
+      "name": "Cockroach, Balroach",
+      "book": "fg1",
+      "page": 19,
+      "raw": "Cockroach, Balroach\tF19"
+    },
+    {
+      "name": "Cockroach, Giant",
+      "book": "fg1",
+      "page": 19,
+      "raw": "Cockroach, Giant\tF19"
+    },
+    {
+      "name": "Cockroach, Giant Ghoul",
+      "book": "fg1",
+      "page": 20,
+      "raw": "Cockroach, Giant Ghoul\tF20"
+    },
+    {
+      "name": "Corpse Abomination",
+      "book": "fg2",
+      "page": 17,
+      "raw": "Corpse Abomination\tG17"
+    },
+    {
+      "name": "Couatl",
+      "book": "fg1",
+      "page": 20,
+      "raw": "Couatl\tF20"
+    },
+    {
+      "name": "Crab, Giant",
+      "book": "core",
+      "page": 66,
+      "raw": "Crab, Giant\tC66"
+    },
+    {
+      "name": "Cragodile",
+      "book": "fg2",
+      "page": 17,
+      "raw": "Cragodile\tG17"
+    },
+    {
+      "name": "Crockle",
+      "book": "fg2",
+      "page": 18,
+      "raw": "Crockle\tG18"
+    },
+    {
+      "name": "Crocodile, Giant",
+      "book": "core",
+      "page": 66,
+      "raw": "Crocodile, Giant\tC66"
+    },
+    {
+      "name": "Crocodile, Large",
+      "book": "core",
+      "page": 66,
+      "raw": "Crocodile, Large\tC66"
+    },
+    {
+      "name": "Crocodile, Normal",
+      "book": "core",
+      "page": 66,
+      "raw": "Crocodile, Normal\tC66"
+    },
+    {
+      "name": "Crypt Dweller",
+      "book": "fg1",
+      "page": 21,
+      "raw": "Crypt Dweller\tF21"
+    },
+    {
+      "name": "Crystalline Egret",
+      "book": "fg2",
+      "page": 18,
+      "raw": "Crystalline Egret\tG18"
+    },
+    {
+      "name": "Cthaeh",
+      "book": "fg2",
+      "page": 18,
+      "raw": "Cthaeh\tG18"
+    },
+    {
+      "name": "Cu-Sidhe",
+      "book": "fg1",
+      "page": 21,
+      "raw": "Cu-Sidhe\tF21"
+    },
+    {
+      "name": "Curse",
+      "book": "fg2",
+      "page": 19,
+      "raw": "Curse\tG19"
+    },
+    {
+      "name": "Dancing Shadow",
+      "book": "fg2",
+      "page": 19,
+      "raw": "Dancing Shadow\tG19"
+    },
+    {
+      "name": "Darkmantle",
+      "book": "fg1",
+      "page": 22,
+      "raw": "Darkmantle\tF22"
+    },
+    {
+      "name": "Deadringer",
+      "book": "fg2",
+      "page": 20,
+      "raw": "Deadringer\tG20"
+    },
+    {
+      "name": "Death Dragon",
+      "book": "fg1",
+      "page": 23,
+      "raw": "Death Dragon\tF23"
+    },
+    {
+      "name": "Deep One, Common",
+      "book": "fg2",
+      "page": 21,
+      "raw": "Deep One, Common\tG21"
+    },
+    {
+      "name": "Deep One, Hybrid",
+      "book": "fg2",
+      "page": 21,
+      "raw": "Deep One, Hybrid\tG21"
+    },
+    {
+      "name": "Deep One, Lagoon Creature",
+      "book": "fg2",
+      "page": 21,
+      "raw": "Deep One, Lagoon Creature\tG21"
+    },
+    {
+      "name": "Deinonychus (Dinosaur, Raptor)",
+      "book": "fg1",
+      "page": 26,
+      "raw": "Deinonychus (Dinosaur, Raptor)\tF26"
+    },
+    {
+      "name": "Delver",
+      "book": "fg1",
+      "page": 23,
+      "raw": "Delver\tF23"
+    },
+    {
+      "name": "Derej Cat",
+      "book": "fg1",
+      "page": 24,
+      "raw": "Derej Cat\tF24"
+    },
+    {
+      "name": "Derej Cobra",
+      "book": "fg1",
+      "page": 24,
+      "raw": "Derej Cobra\tF24"
+    },
+    {
+      "name": "Derej Mongoose",
+      "book": "fg1",
+      "page": 24,
+      "raw": "Derej Mongoose\tF24"
+    },
+    {
+      "name": "Derej Rat",
+      "book": "fg1",
+      "page": 24,
+      "raw": "Derej Rat\tF24"
+    },
+    {
+      "name": "Desert Worm",
+      "book": "fg1",
+      "page": 25,
+      "raw": "Desert Worm\tF25"
+    },
+    {
+      "name": "Diabolus",
+      "book": "fg2",
+      "page": 21,
+      "raw": "Diabolus\tG21"
+    },
+    {
+      "name": "Digester (Nazgorian)",
+      "book": "fg1",
+      "page": 50,
+      "raw": "Digester (Nazgorian)\tF50"
+    },
+    {
+      "name": "Dinosaur, Ankylosaurus",
+      "book": "fg1",
+      "page": 25,
+      "raw": "Dinosaur, Ankylosaurus\tF25"
+    },
+    {
+      "name": "Dinosaur, Compsognathus",
+      "book": "fg1",
+      "page": 25,
+      "raw": "Dinosaur, Compsognathus\tF25"
+    },
+    {
+      "name": "Dinosaur, Deinonychus",
+      "book": "core",
+      "page": 66,
+      "raw": "Dinosaur, Deinonychus\tC66"
+    },
+    {
+      "name": "Dinosaur, Pteranodon",
+      "book": "core",
+      "page": 66,
+      "raw": "Dinosaur, Pteranodon\tC66"
+    },
+    {
+      "name": "Dinosaur, Pterodactyl",
+      "book": "core",
+      "page": 66,
+      "raw": "Dinosaur, Pterodactyl\tC66"
+    },
+    {
+      "name": "Dinosaur, Raptor (Velociraptor)",
+      "book": "fg1",
+      "page": 26,
+      "raw": "Dinosaur, Raptor (Velociraptor)\tF26"
+    },
+    {
+      "name": "Dinosaur, Stegosaurus",
+      "book": "core",
+      "page": 67,
+      "raw": "Dinosaur, Stegosaurus\tC67"
+    },
+    {
+      "name": "Dinosaur, Tyrannosaurus Rex",
+      "book": "core",
+      "page": 67,
+      "raw": "Dinosaur, Tyrannosaurus Rex\tC67"
+    },
+    {
+      "name": "Dinosaur, Triceratops",
+      "book": "core",
+      "page": 67,
+      "raw": "Dinosaur, Triceratops\tC67"
+    },
+    {
+      "name": "Displacer",
+      "book": "core",
+      "page": 68,
+      "raw": "Displacer\tC68"
+    },
+    {
+      "name": "Djinni",
+      "book": "core",
+      "page": 68,
+      "raw": "Djinni\tC68"
+    },
+    {
+      "name": "Dog, Normal",
+      "book": "core",
+      "page": 69,
+      "raw": "Dog, Normal.\tC69"
+    },
+    {
+      "name": "Dog, Riding",
+      "book": "core",
+      "page": 69,
+      "raw": "Dog, Riding\tC69"
+    },
+    {
+      "name": "Dolphin",
+      "book": "fg1",
+      "page": 26,
+      "raw": "Dolphin\tF26"
+    },
+    {
+      "name": "Donkey",
+      "book": "core",
+      "page": 55,
+      "raw": "Donkey\tC55"
+    },
+    {
+      "name": "Doppleganger",
+      "book": "core",
+      "page": 69,
+      "raw": "Doppleganger\tC69"
+    },
+    {
+      "name": "Dracomander, Flame",
+      "book": "fg2",
+      "page": 23,
+      "raw": "Dracomander, Flame\tG23"
+    },
+    {
+      "name": "Dracomander, Frost",
+      "book": "fg2",
+      "page": 23,
+      "raw": "Dracomander, Frost\tG23"
+    },
+    {
+      "name": "Dracomander, Lightning",
+      "book": "fg2",
+      "page": 24,
+      "raw": "Dracomander, Lightning\tG24"
+    },
+    {
+      "name": "Dragon, Black",
+      "book": "core",
+      "page": 71,
+      "raw": "Dragon, Black\tC71"
+    },
+    {
+      "name": "Dragon, Blue",
+      "book": "core",
+      "page": 72,
+      "raw": "Dragon, Blue\tC72"
+    },
+    {
+      "name": "Dragon, Brown",
+      "book": "fg1",
+      "page": 26,
+      "raw": "Dragon, Brown\tF26"
+    },
+    {
+      "name": "Dragon, Gold",
+      "book": "core",
+      "page": 72,
+      "raw": "Dragon, Gold\tC72"
+    },
+    {
+      "name": "Dragon, Green",
+      "book": "core",
+      "page": 73,
+      "raw": "Dragon, Green\tC73"
+    },
+    {
+      "name": "Dragon, Ice",
+      "book": "fg2",
+      "page": 24,
+      "raw": "Dragon, Ice\tG24"
+    },
+    {
+      "name": "Dragon, Red",
+      "book": "core",
+      "page": 73,
+      "raw": "Dragon, Red\tC73"
+    },
+    {
+      "name": "Dragon, Sea",
+      "book": "core",
+      "page": 74,
+      "raw": "Dragon, Sea\tC74"
+    },
+    {
+      "name": "Dragon, White",
+      "book": "core",
+      "page": 74,
+      "raw": "Dragon, White\tC74"
+    },
+    {
+      "name": "Dragon Turtle",
+      "book": "core",
+      "page": 75,
+      "raw": "Dragon Turtle\tC75"
+    },
+    {
+      "name": "Dragonhawke",
+      "book": "fg2",
+      "page": 25,
+      "raw": "Dragonhawke\tG25"
+    },
+    {
+      "name": "Dragonne",
+      "book": "fg1",
+      "page": 27,
+      "raw": "Dragonne\tF27"
+    },
+    {
+      "name": "Dragophant",
+      "book": "fg2",
+      "page": 25,
+      "raw": "Dragophant\tG25"
+    },
+    {
+      "name": "Dragophant, Alpha",
+      "book": "fg2",
+      "page": 25,
+      "raw": "Dragophant, Alpha\tG25"
+    },
+    {
+      "name": "Drat",
+      "book": "fg1",
+      "page": 27,
+      "raw": "Drat\tF27"
+    },
+    {
+      "name": "Draugr",
+      "book": "fg1",
+      "page": 28,
+      "raw": "Draugr\tF28"
+    },
+    {
+      "name": "Drax'xion, The First Death Dragon",
+      "book": "fg2",
+      "page": 25,
+      "raw": "Drax'xion, The First Death Dragon\tG25"
+    },
+    {
+      "name": "Dreadnought",
+      "book": "fg2",
+      "page": 26,
+      "raw": "Dreadnought\tG26"
+    },
+    {
+      "name": "Dreamless",
+      "book": "fg2",
+      "page": 26,
+      "raw": "Dreamless\tG26"
+    },
+    {
+      "name": "Dryad",
+      "book": "core",
+      "page": 75,
+      "raw": "Dryad\tC75"
+    },
+    {
+      "name": "Duckbear",
+      "book": "fg2",
+      "page": 27,
+      "raw": "Duckbear\tG27"
+    },
+    {
+      "name": "Dufflepud",
+      "book": "fg2",
+      "page": 27,
+      "raw": "Dufflepud\tG27"
+    },
+    {
+      "name": "Dwarrow",
+      "book": "fg2",
+      "page": 27,
+      "raw": "Dwarrow\tG27"
+    },
+    {
+      "name": "Dynamo",
+      "book": "fg2",
+      "page": 28,
+      "raw": "Dynamo\tG28"
+    },
+    {
+      "name": "Eagle, Giant",
+      "book": "core",
+      "page": 76,
+      "raw": "Eagle, Giant\tC76"
+    },
+    {
+      "name": "Eel, Common",
+      "book": "fg1",
+      "page": 28,
+      "raw": "Eel, Common\tF28"
+    },
+    {
+      "name": "Eel, Giant",
+      "book": "fg1",
+      "page": 28,
+      "raw": "Eel, Giant\tF28"
+    },
+    {
+      "name": "Eelbat (Nazgorian)",
+      "book": "fg1",
+      "page": 50,
+      "raw": "Eelbat (Nazgorian)\tF50"
+    },
+    {
+      "name": "Efreeti",
+      "book": "core",
+      "page": 76,
+      "raw": "Efreeti\tC76"
+    },
+    {
+      "name": "Elchman",
+      "book": "fg2",
+      "page": 28,
+      "raw": "Elchman\tG28"
+    },
+    {
+      "name": "Eldri (Infernal)",
+      "book": "fg2",
+      "page": 47,
+      "raw": "Eldri (Infernal)\tG47"
+    },
+    {
+      "name": "Elemental, Air (Device)",
+      "book": "core",
+      "page": 77,
+      "raw": "Elemental, Air (Device)\tC77"
+    },
+    {
+      "name": "Elemental, Air (Spell)",
+      "book": "core",
+      "page": 77,
+      "raw": "Elemental, Air (Spell)\tC77"
+    },
+    {
+      "name": "Elemental, Air (Staff)",
+      "book": "core",
+      "page": 77,
+      "raw": "Elemental, Air (Staff)\tC77"
+    },
+    {
+      "name": "Elemental, Cold (Device)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Cold (Device)\tF29"
+    },
+    {
+      "name": "Elemental, Cold (Spell)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Cold (Spell)\tF29"
+    },
+    {
+      "name": "Elemental, Cold (Staff)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Cold (Staff)\tF29"
+    },
+    {
+      "name": "Elemental, Earth (Device)",
+      "book": "core",
+      "page": 78,
+      "raw": "Elemental, Earth (Device)\tC78"
+    },
+    {
+      "name": "Elemental, Earth (Spell)",
+      "book": "core",
+      "page": 78,
+      "raw": "Elemental, Earth (Spell)\tC78"
+    },
+    {
+      "name": "Elemental, Earth (Staff)",
+      "book": "core",
+      "page": 78,
+      "raw": "Elemental, Earth (Staff)\tC78"
+    },
+    {
+      "name": "Elemental, Fire (Device)",
+      "book": "core",
+      "page": 78,
+      "raw": "Elemental, Fire (Device)\tC78"
+    },
+    {
+      "name": "Elemental, Fire (Spell)",
+      "book": "core",
+      "page": 78,
+      "raw": "Elemental, Fire (Spell)\tC78"
+    },
+    {
+      "name": "Elemental, Fire (Staff)",
+      "book": "core",
+      "page": 78,
+      "raw": "Elemental, Fire (Staff)\tC78"
+    },
+    {
+      "name": "Elemental, Lightning (Device)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Lightning (Device)\tF29"
+    },
+    {
+      "name": "Elemental, Lightning (Spell)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Lightning (Spell)\tF29"
+    },
+    {
+      "name": "Elemental, Lightning (Staff)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Lightning (Staff)\tF29"
+    },
+    {
+      "name": "Elemental, Metal (Device)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Metal (Device)\tF29"
+    },
+    {
+      "name": "Elemental, Metal (Spell)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Metal (Spell)\tF29"
+    },
+    {
+      "name": "Elemental, Metal (Staff)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Metal (Staff)\tF29"
+    },
+    {
+      "name": "Elemental, Timber-Wolf*",
+      "book": "fg2",
+      "page": 28,
+      "raw": "Elemental, Timber-Wolf*\tG28"
+    },
+    {
+      "name": "Elemental, Water (Device)",
+      "book": "core",
+      "page": 79,
+      "raw": "Elemental, Water (Device)\tC79"
+    },
+    {
+      "name": "Elemental, Water (Spell)",
+      "book": "core",
+      "page": 79,
+      "raw": "Elemental, Water (Spell)\tC79"
+    },
+    {
+      "name": "Elemental, Water (Staff)",
+      "book": "core",
+      "page": 79,
+      "raw": "Elemental, Water (Staff)\tC79"
+    },
+    {
+      "name": "Elemental, Wood (Device)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Wood (Device)\tF29"
+    },
+    {
+      "name": "Elemental, Wood (Spell)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Wood (Spell)\tF29"
+    },
+    {
+      "name": "Elemental, Wood (Staff)",
+      "book": "fg1",
+      "page": 29,
+      "raw": "Elemental, Wood (Staff)\tF29"
+    },
+    {
+      "name": "Elephant",
+      "book": "core",
+      "page": 79,
+      "raw": "Elephant\tC79"
+    },
+    {
+      "name": "Elephant, Shovel Tusk",
+      "book": "fg1",
+      "page": 30,
+      "raw": "Elephant, Shovel Tusk\tF30"
+    },
+    {
+      "name": "Ettercap",
+      "book": "fg1",
+      "page": 30,
+      "raw": "Ettercap\tF30"
+    },
+    {
+      "name": "Ettin",
+      "book": "fg1",
+      "page": 31,
+      "raw": "Ettin\tF31"
+    },
+    {
+      "name": "Fairy, Forest*",
+      "book": "fg2",
+      "page": 29,
+      "raw": "Fairy, Forest*\tG29"
+    },
+    {
+      "name": "Fairy, Frost*",
+      "book": "fg2",
+      "page": 29,
+      "raw": "Fairy, Frost*\tG29"
+    },
+    {
+      "name": "Fairy, Mountain*",
+      "book": "fg2",
+      "page": 29,
+      "raw": "Fairy, Mountain*\tG29"
+    },
+    {
+      "name": "Fairy, Ocean*",
+      "book": "fg2",
+      "page": 29,
+      "raw": "Fairy, Ocean*\tG29"
+    },
+    {
+      "name": "Fairy, Volcano*",
+      "book": "fg2",
+      "page": 29,
+      "raw": "Fairy, Volcano*\tG29"
+    },
+    {
+      "name": "Faun (and Ibix)",
+      "book": "fg1",
+      "page": 31,
+      "raw": "Faun (and Ibix)\tF31"
+    },
+    {
+      "name": "Fell Manticore",
+      "book": "fg2",
+      "page": 31,
+      "raw": "Fell Manticore\tG31"
+    },
+    {
+      "name": "Fish, Giant Bass",
+      "book": "core",
+      "page": 80,
+      "raw": "Fish, Giant Bass\tC80"
+    },
+    {
+      "name": "Fish, Giant Catfish",
+      "book": "core",
+      "page": 80,
+      "raw": "Fish, Giant Catfish\tC80"
+    },
+    {
+      "name": "Fish, Giant Piranha",
+      "book": "core",
+      "page": 80,
+      "raw": "Fish, Giant Piranha\tC80"
+    },
+    {
+      "name": "Fish, Huge Barracuda",
+      "book": "core",
+      "page": 79,
+      "raw": "Fish, Huge Barracuda\tC79"
+    },
+    {
+      "name": "Flederkatze",
+      "book": "fg1",
+      "page": 32,
+      "raw": "Flederkatze\tF32"
+    },
+    {
+      "name": "Fly, Giant",
+      "book": "core",
+      "page": 80,
+      "raw": "Fly, Giant\tC80"
+    },
+    {
+      "name": "Flying Man-of-War",
+      "book": "fg1",
+      "page": 32,
+      "raw": "Flying Man-of-War\tF32"
+    },
+    {
+      "name": "Fool’s Idol",
+      "book": "fg2",
+      "page": 31,
+      "raw": "Fool’s Idol\tG31"
+    },
+    {
+      "name": "Frog, Giant",
+      "book": "core",
+      "page": 81,
+      "raw": "Frog, Giant\tC81"
+    },
+    {
+      "name": "Frogman (Nazgorian)",
+      "book": "fg1",
+      "page": 51,
+      "raw": "Frogman (Nazgorian)\tF51"
+    },
+    {
+      "name": "Frost Worm",
+      "book": "fg1",
+      "page": 33,
+      "raw": "Frost Worm\tF33"
+    },
+    {
+      "name": "Fyrenewt*",
+      "book": "fg2",
+      "page": 31,
+      "raw": "Fyrenewt*\tG31"
+    },
+    {
+      "name": "Gargoyle",
+      "book": "core",
+      "page": 81,
+      "raw": "Gargoyle\tC81"
+    },
+    {
+      "name": "Gelatinous Cube",
+      "book": "core",
+      "page": 81,
+      "raw": "Gelatinous Cube\tC81"
+    },
+    {
+      "name": "Gellybone",
+      "book": "fg2",
+      "page": 32,
+      "raw": "Gellybone\tG32"
+    },
+    {
+      "name": "Geminate Serpent, Blue",
+      "book": "fg2",
+      "page": 33,
+      "raw": "Geminate Serpent, Blue\tG33"
+    },
+    {
+      "name": "Geminate Serpent, Bone",
+      "book": "fg2",
+      "page": 33,
+      "raw": "Geminate Serpent, Bone\tG33"
+    },
+    {
+      "name": "Geminate Serpent, Green",
+      "book": "fg2",
+      "page": 34,
+      "raw": "Geminate Serpent, Green\tG34"
+    },
+    {
+      "name": "Geminate Serpent, Pleasant",
+      "book": "fg2",
+      "page": 34,
+      "raw": "Geminate Serpent, Pleasant\tG34"
+    },
+    {
+      "name": "Geminate Serpent, Sea",
+      "book": "fg2",
+      "page": 35,
+      "raw": "Geminate Serpent, Sea\tG35"
+    },
+    {
+      "name": "Geminate Serpent, Shadow",
+      "book": "fg2",
+      "page": 35,
+      "raw": "Geminate Serpent, Shadow\tG35"
+    },
+    {
+      "name": "Geminate Serpent, White",
+      "book": "fg2",
+      "page": 36,
+      "raw": "Geminate Serpent, White\tG36"
+    },
+    {
+      "name": "Gerbalaine",
+      "book": "fg1",
+      "page": 33,
+      "raw": "Gerbalaine\tF33"
+    },
+    {
+      "name": "Ghast",
+      "book": "core",
+      "page": 82,
+      "raw": "Ghast\tC82"
+    },
+    {
+      "name": "Ghost*",
+      "book": "core",
+      "page": 82,
+      "raw": "Ghost*\tC82"
+    },
+    {
+      "name": "Ghostcap Bloom",
+      "book": "fg2",
+      "page": 36,
+      "raw": "Ghostcap Bloom\tG36"
+    },
+    {
+      "name": "Ghoul",
+      "book": "core",
+      "page": 83,
+      "raw": "Ghoul\tC83"
+    },
+    {
+      "name": "Giant, Cloud",
+      "book": "core",
+      "page": 83,
+      "raw": "Giant, Cloud\tC83"
+    },
+    {
+      "name": "Giant, Cyclops",
+      "book": "core",
+      "page": 84,
+      "raw": "Giant, Cyclops\tC84"
+    },
+    {
+      "name": "Giant, Fire",
+      "book": "core",
+      "page": 85,
+      "raw": "Giant, Fire\tC85"
+    },
+    {
+      "name": "Giant, Frost",
+      "book": "core",
+      "page": 85,
+      "raw": "Giant, Frost\tC85"
+    },
+    {
+      "name": "Giant, Hill",
+      "book": "core",
+      "page": 86,
+      "raw": "Giant, Hill\tC86"
+    },
+    {
+      "name": "Giant, Sand",
+      "book": "fg2",
+      "page": 37,
+      "raw": "Giant, Sand\tG37"
+    },
+    {
+      "name": "Giant, Stone",
+      "book": "core",
+      "page": 86,
+      "raw": "Giant, Stone\tC86"
+    },
+    {
+      "name": "Giant, Storm",
+      "book": "core",
+      "page": 87,
+      "raw": "Giant, Storm\tC87"
+    },
+    {
+      "name": "Gibbering Mouther",
+      "book": "fg1",
+      "page": 34,
+      "raw": "Gibbering Mouther\tF34"
+    },
+    {
+      "name": "Gigantopithecus (Ape)",
+      "book": "fg1",
+      "page": 6,
+      "raw": "Gigantopithecus (Ape)\tF6"
+    },
+    {
+      "name": "Gila",
+      "book": "fg2",
+      "page": 38,
+      "raw": "Gila\tG38"
+    },
+    {
+      "name": "Girallon (Ape)",
+      "book": "fg1",
+      "page": 6,
+      "raw": "Girallon (Ape)\tF6"
+    },
+    {
+      "name": "Glyptodon",
+      "book": "fg1",
+      "page": 34,
+      "raw": "Glyptodon\tF34"
+    },
+    {
+      "name": "Gnoll",
+      "book": "core",
+      "page": 87,
+      "raw": "Gnoll\tC87"
+    },
+    {
+      "name": "Gnome",
+      "book": "core",
+      "page": 88,
+      "raw": "Gnome\tC88"
+    },
+    {
+      "name": "Giant Flying Brain",
+      "book": "fg2",
+      "page": 37,
+      "raw": "Giant Flying Brain\tG37"
+    },
+    {
+      "name": "Goblin",
+      "book": "core",
+      "page": 88,
+      "raw": "Goblin\tC88"
+    },
+    {
+      "name": "Gold Slime",
+      "book": "fg2",
+      "page": 38,
+      "raw": "Gold Slime\tG38"
+    },
+    {
+      "name": "Golem, Amber",
+      "book": "core",
+      "page": 90,
+      "raw": "Golem, Amber\tC90"
+    },
+    {
+      "name": "Golem, Bone",
+      "book": "core",
+      "page": 90,
+      "raw": "Golem, Bone\tC90"
+    },
+    {
+      "name": "Golem, Bronze",
+      "book": "core",
+      "page": 91,
+      "raw": "Golem, Bronze\tC91"
+    },
+    {
+      "name": "Golem, Chain",
+      "book": "fg2",
+      "page": 39,
+      "raw": "Golem, Chain\tG39"
+    },
+    {
+      "name": "Golem, Clay",
+      "book": "core",
+      "page": 91,
+      "raw": "Golem, Clay\tC91"
+    },
+    {
+      "name": "Golem, Crystal",
+      "book": "fg2",
+      "page": 39,
+      "raw": "Golem, Crystal\tG39"
+    },
+    {
+      "name": "Golem, Flesh",
+      "book": "core",
+      "page": 92,
+      "raw": "Golem, Flesh\tC92"
+    },
+    {
+      "name": "Golem, Gold",
+      "book": "fg2",
+      "page": 39,
+      "raw": "Golem, Gold\tG39"
+    },
+    {
+      "name": "Golem, Household",
+      "book": "fg2",
+      "page": 40,
+      "raw": "Golem, Household\tG40"
+    },
+    {
+      "name": "Golem, Iron",
+      "book": "core",
+      "page": 92,
+      "raw": "Golem, Iron\tC92"
+    },
+    {
+      "name": "Golem, Lead",
+      "book": "fg2",
+      "page": 40,
+      "raw": "Golem, Lead\tG40"
+    },
+    {
+      "name": "Golem, Purifier",
+      "book": "fg2",
+      "page": 40,
+      "raw": "Golem, Purifier\tG40"
+    },
+    {
+      "name": "Golem, Rope",
+      "book": "fg2",
+      "page": 40,
+      "raw": "Golem, Rope\tG40"
+    },
+    {
+      "name": "Golem, Stone",
+      "book": "core",
+      "page": 93,
+      "raw": "Golem, Stone\tC93"
+    },
+    {
+      "name": "Golem, Straw",
+      "book": "fg2",
+      "page": 41,
+      "raw": "Golem, Straw\tG41"
+    },
+    {
+      "name": "Golem, Tin",
+      "book": "fg2",
+      "page": 41,
+      "raw": "Golem, Tin\tG41"
+    },
+    {
+      "name": "Golem, Wood",
+      "book": "core",
+      "page": 93,
+      "raw": "Golem, Wood\tC93"
+    },
+    {
+      "name": "Gorgon",
+      "book": "core",
+      "page": 93,
+      "raw": "Gorgon\tC93"
+    },
+    {
+      "name": "Gorilla (Ape)",
+      "book": "fg1",
+      "page": 7,
+      "raw": "Gorilla (Ape)\tF7"
+    },
+    {
+      "name": "Gorophont",
+      "book": "fg2",
+      "page": 41,
+      "raw": "Gorophont\tG41"
+    },
+    {
+      "name": "Grave Dancer",
+      "book": "fg2",
+      "page": 42,
+      "raw": "Grave Dancer\tG42"
+    },
+    {
+      "name": "Grave Sentinel",
+      "book": "fg2",
+      "page": 42,
+      "raw": "Grave Sentinel\tG42"
+    },
+    {
+      "name": "Grawl",
+      "book": "fg2",
+      "page": 43,
+      "raw": "Grawl\tG43"
+    },
+    {
+      "name": "Gray Ooze",
+      "book": "core",
+      "page": 94,
+      "raw": "Gray Ooze\tC94"
+    },
+    {
+      "name": "Gray Render (Nazgorian)",
+      "book": "fg1",
+      "page": 51,
+      "raw": "Gray Render (Nazgorian)\tF51"
+    },
+    {
+      "name": "Great Orb of Eyes",
+      "book": "fg1",
+      "page": 34,
+      "raw": "Great Orb of Eyes\tF34"
+    },
+    {
+      "name": "Green Slime",
+      "book": "core",
+      "page": 94,
+      "raw": "Green Slime\tC94"
+    },
+    {
+      "name": "Grick",
+      "book": "fg1",
+      "page": 35,
+      "raw": "Grick\tF35"
+    },
+    {
+      "name": "Griffon",
+      "book": "core",
+      "page": 94,
+      "raw": "Griffon\tC94"
+    },
+    {
+      "name": "Griffon, Hawksian",
+      "book": "fg2",
+      "page": 43,
+      "raw": "Griffon, Hawksian\tG43"
+    },
+    {
+      "name": "Griffon, Imperial",
+      "book": "fg2",
+      "page": 44,
+      "raw": "Griffon, Imperial\tG44"
+    },
+    {
+      "name": "Grimlock",
+      "book": "fg1",
+      "page": 36,
+      "raw": "Grimlock\tF36"
+    },
+    {
+      "name": "Guard Fern",
+      "book": "fg1",
+      "page": 36,
+      "raw": "Guard Fern\tF36"
+    },
+    {
+      "name": "Gump",
+      "book": "fg1",
+      "page": 37,
+      "raw": "Gump\tF37"
+    },
+    {
+      "name": "Hangman Tree",
+      "book": "core",
+      "page": 95,
+      "raw": "Hangman Tree\tC95"
+    },
+    {
+      "name": "Harpy",
+      "book": "core",
+      "page": 95,
+      "raw": "Harpy\tC95"
+    },
+    {
+      "name": "Hawk, Giant",
+      "book": "core",
+      "page": 96,
+      "raw": "Hawk, Giant\tC96"
+    },
+    {
+      "name": "Hawk, Normal",
+      "book": "core",
+      "page": 96,
+      "raw": "Hawk, Normal\tC96"
+    },
+    {
+      "name": "Headless Horseman",
+      "book": "fg1",
+      "page": 37,
+      "raw": "Headless Horseman\tF37"
+    },
+    {
+      "name": "Hell Steed",
+      "book": "fg2",
+      "page": 44,
+      "raw": "Hell Steed\tG44"
+    },
+    {
+      "name": "Hellhound",
+      "book": "core",
+      "page": 96,
+      "raw": "Hellhound\tC96"
+    },
+    {
+      "name": "Heucova",
+      "book": "fg1",
+      "page": 38,
+      "raw": "Heucova\tF38"
+    },
+    {
+      "name": "Hezrou (Infernal)",
+      "book": "fg2",
+      "page": 48,
+      "raw": "Hezrou (Infernal)\tG48"
+    },
+    {
+      "name": "Hippocampus",
+      "book": "fg1",
+      "page": 38,
+      "raw": "Hippocampus\tF38"
+    },
+    {
+      "name": "Hippogriff",
+      "book": "core",
+      "page": 96,
+      "raw": "Hippogriff\tC96"
+    },
+    {
+      "name": "Hippopotamus",
+      "book": "fg1",
+      "page": 38,
+      "raw": "Hippopotamus\tF38"
+    },
+    {
+      "name": "Hiveling",
+      "book": "fg2",
+      "page": 44,
+      "raw": "Hiveling\tG44"
+    },
+    {
+      "name": "Hob",
+      "book": "fg2",
+      "page": 45,
+      "raw": "Hob\tG45"
+    },
+    {
+      "name": "Hobgoblin",
+      "book": "core",
+      "page": 97,
+      "raw": "Hobgoblin\tC97"
+    },
+    {
+      "name": "Homunculus",
+      "book": "fg1",
+      "page": 39,
+      "raw": "Homunculus\tF39"
+    },
+    {
+      "name": "Horse, Draft",
+      "book": "core",
+      "page": 55,
+      "raw": "Horse, Draft\tC55"
+    },
+    {
+      "name": "Horse, Riding",
+      "book": "core",
+      "page": 55,
+      "raw": "Horse, Riding\tC55"
+    },
+    {
+      "name": "Horseman, Dread",
+      "book": "fg2",
+      "page": 46,
+      "raw": "Horseman, Dread\tG46"
+    },
+    {
+      "name": "Hydra",
+      "book": "core",
+      "page": 97,
+      "raw": "Hydra\tC97"
+    },
+    {
+      "name": "Hydramander (Nazgorian)",
+      "book": "fg1",
+      "page": 52,
+      "raw": "Hydramander (Nazgorian)\tF52"
+    },
+    {
+      "name": "Hyena",
+      "book": "core",
+      "page": 98,
+      "raw": "Hyena\tC98"
+    },
+    {
+      "name": "Hyenodon",
+      "book": "core",
+      "page": 98,
+      "raw": "Hyenodon\tC98"
+    },
+    {
+      "name": "Ice Devil (Infernal)",
+      "book": "fg1",
+      "page": 40,
+      "raw": "Ice Devil (Infernal)\tF40"
+    },
+    {
+      "name": "Illusion Trapper",
+      "book": "fg1",
+      "page": 39,
+      "raw": "Illusion Trapper\tF39"
+    },
+    {
+      "name": "Imp (Infernal)",
+      "book": "fg1",
+      "page": 40,
+      "raw": "Imp (Infernal)\tF40"
+    },
+    {
+      "name": "Infernal, Arachnea",
+      "book": "fg2",
+      "page": 46,
+      "raw": "Infernal, Arachnea\tG46"
+    },
+    {
+      "name": "Infernal, Eldri",
+      "book": "fg2",
+      "page": 47,
+      "raw": "Infernal, Eldri\tG47"
+    },
+    {
+      "name": "Infernal, Hezrou",
+      "book": "fg2",
+      "page": 48,
+      "raw": "Infernal, Hezrou\tG48"
+    },
+    {
+      "name": "Infernal, Ice Devil",
+      "book": "fg1",
+      "page": 40,
+      "raw": "Infernal, Ice Devil\tF40"
+    },
+    {
+      "name": "Infernal, Imp",
+      "book": "fg1",
+      "page": 40,
+      "raw": "Infernal, Imp\tF40"
+    },
+    {
+      "name": "Infernal, Lemure",
+      "book": "fg1",
+      "page": 41,
+      "raw": "Infernal, Lemure\tF41"
+    },
+    {
+      "name": "Infernal, Malebranche (Horned Devil)*",
+      "book": "fg2",
+      "page": 48,
+      "raw": "Infernal, Malebranche (Horned Devil)*\tG48"
+    },
+    {
+      "name": "Infernal, Quasit",
+      "book": "fg1",
+      "page": 42,
+      "raw": "Infernal, Quasit\tF42"
+    },
+    {
+      "name": "Infernal, Shadow Fiend*",
+      "book": "fg2",
+      "page": 49,
+      "raw": "Infernal, Shadow Fiend*\tG49"
+    },
+    {
+      "name": "Infernal, Spined Devil",
+      "book": "fg1",
+      "page": 42,
+      "raw": "Infernal, Spined Devil\tF42"
+    },
+    {
+      "name": "Infernal, Succubus",
+      "book": "fg1",
+      "page": 41,
+      "raw": "Infernal, Succubus\tF41"
+    },
+    {
+      "name": "Infernal, Vega",
+      "book": "fg1",
+      "page": 43,
+      "raw": "Infernal, Vega\tF43"
+    },
+    {
+      "name": "Infernal, Vrock",
+      "book": "fg1",
+      "page": 43,
+      "raw": "Infernal, Vrock\tF43"
+    },
+    {
+      "name": "Insect Swarm",
+      "book": "core",
+      "page": 98,
+      "raw": "Insect Swarm\tC98"
+    },
+    {
+      "name": "Invisible Stalker",
+      "book": "core",
+      "page": 99,
+      "raw": "Invisible Stalker\tC99"
+    },
+    {
+      "name": "Iron Snapper",
+      "book": "fg1",
+      "page": 43,
+      "raw": "Iron Snapper\tF43"
+    },
+    {
+      "name": "Jack O'Lantern",
+      "book": "fg1",
+      "page": 44,
+      "raw": "Jack O'Lantern\tF44"
+    },
+    {
+      "name": "Jaguar",
+      "book": "core",
+      "page": 99,
+      "raw": "Jaguar\tC99"
+    },
+    {
+      "name": "Janni",
+      "book": "fg2",
+      "page": 49,
+      "raw": "Janni\tG49"
+    },
+    {
+      "name": "Jotenkin",
+      "book": "fg2",
+      "page": 50,
+      "raw": "Jotenkin\tG50"
+    },
+    {
+      "name": "Kelpie (Hippocampus)",
+      "book": "fg1",
+      "page": 38,
+      "raw": "Kelpie (Hippocampus)\tF38"
+    },
+    {
+      "name": "Kobold",
+      "book": "core",
+      "page": 99,
+      "raw": "Kobold\tC99"
+    },
+    {
+      "name": "Komodo Dragon",
+      "book": "fg1",
+      "page": 44,
+      "raw": "Komodo Dragon\tF44"
+    },
+    {
+      "name": "Kraken",
+      "book": "fg1",
+      "page": 45,
+      "raw": "Kraken\tF45"
+    },
+    {
+      "name": "Leech, Giant",
+      "book": "core",
+      "page": 100,
+      "raw": "Leech, Giant\tC100"
+    },
+    {
+      "name": "Lemure (Infernal)",
+      "book": "fg1",
+      "page": 41,
+      "raw": "Lemure (Infernal)\tF41"
+    },
+    {
+      "name": "Leoporid, Great",
+      "book": "fg2",
+      "page": 50,
+      "raw": "Leoporid, Great\tG50"
+    },
+    {
+      "name": "Leprechaun",
+      "book": "fg2",
+      "page": 51,
+      "raw": "Leprechaun\tG51"
+    },
+    {
+      "name": "Lerini",
+      "book": "fg1",
+      "page": 45,
+      "raw": "Lerini\tF45"
+    },
+    {
+      "name": "Lich",
+      "book": "fg1",
+      "page": 46,
+      "raw": "Lich\tF46"
+    },
+    {
+      "name": "Linnorm",
+      "book": "fg1",
+      "page": 47,
+      "raw": "Linnorm\tF47"
+    },
+    {
+      "name": "Lion",
+      "book": "core",
+      "page": 100,
+      "raw": "Lion\tC100"
+    },
+    {
+      "name": "Living Candlestick",
+      "book": "fg2",
+      "page": 51,
+      "raw": "Living Candlestick\tG51"
+    },
+    {
+      "name": "Living Furniture",
+      "book": "fg2",
+      "page": 52,
+      "raw": "Living Furniture\tG52"
+    },
+    {
+      "name": "Living Graveyard",
+      "book": "fg2",
+      "page": 52,
+      "raw": "Living Graveyard\tG52"
+    },
+    {
+      "name": "Living Statue, Crystal",
+      "book": "core",
+      "page": 100,
+      "raw": "Living Statue, Crystal\tC100"
+    },
+    {
+      "name": "Living Statue, Iron",
+      "book": "core",
+      "page": 101,
+      "raw": "Living Statue, Iron\tC101"
+    },
+    {
+      "name": "Living Statue, Stone",
+      "book": "core",
+      "page": 101,
+      "raw": "Living Statue, Stone\tC101"
+    },
+    {
+      "name": "Lizard, Giant Draco",
+      "book": "core",
+      "page": 101,
+      "raw": "Lizard, Giant Draco\tC101"
+    },
+    {
+      "name": "Lizard, Giant Gecko",
+      "book": "core",
+      "page": 101,
+      "raw": "Lizard, Giant Gecko\tC101"
+    },
+    {
+      "name": "Lizard, Giant Horned Chameleon",
+      "book": "core",
+      "page": 101,
+      "raw": "Lizard, Giant Horned Chameleon\tC101"
+    },
+    {
+      "name": "Lizard, Giant Tuatara",
+      "book": "core",
+      "page": 102,
+      "raw": "Lizard, Giant Tuatara\tC102"
+    },
+    {
+      "name": "Lizard Man",
+      "book": "core",
+      "page": 102,
+      "raw": "Lizard Man\tC102"
+    },
+    {
+      "name": "Lobizon*",
+      "book": "fg2",
+      "page": 53,
+      "raw": "Lobizon*\tG53"
+    },
+    {
+      "name": "Locathah",
+      "book": "fg1",
+      "page": 47,
+      "raw": "Locathah\tF47"
+    },
+    {
+      "name": "Loup",
+      "book": "fg2",
+      "page": 53,
+      "raw": "Loup\tG53"
+    },
+    {
+      "name": "Lycanthrope, Werebear",
+      "book": "core",
+      "page": 102,
+      "raw": "Lycanthrope, Werebear\tC102"
+    },
+    {
+      "name": "Lycanthrope, Wereboar",
+      "book": "core",
+      "page": 103,
+      "raw": "Lycanthrope, Wereboar\tC103"
+    },
+    {
+      "name": "Lycanthrope, Werecockroach",
+      "book": "fg1",
+      "page": 47,
+      "raw": "Lycanthrope, Werecockroach\tF47"
+    },
+    {
+      "name": "Lycanthrope, Wererat",
+      "book": "core",
+      "page": 103,
+      "raw": "Lycanthrope, Wererat\tC103"
+    },
+    {
+      "name": "Lycanthrope, Weretiger",
+      "book": "core",
+      "page": 103,
+      "raw": "Lycanthrope, Weretiger\tC103"
+    },
+    {
+      "name": "Lycanthrope, Werewolf",
+      "book": "core",
+      "page": 103,
+      "raw": "Lycanthrope, Werewolf\tC103"
+    },
+    {
+      "name": "Maggot-man*",
+      "book": "fg2",
+      "page": 53,
+      "raw": "Maggot-man*\tG53"
+    },
+    {
+      "name": "Malebranche (Infernal)",
+      "book": "fg2",
+      "page": 48,
+      "raw": "Malebranche (Infernal)\tG48"
+    },
+    {
+      "name": "Manticore",
+      "book": "core",
+      "page": 104,
+      "raw": "Manticore\tC104"
+    },
+    {
+      "name": "Mastodon",
+      "book": "core",
+      "page": 104,
+      "raw": "Mastodon\tC104"
+    },
+    {
+      "name": "Medusa",
+      "book": "core",
+      "page": 105,
+      "raw": "Medusa\tC105"
+    },
+    {
+      "name": "Megatherium",
+      "book": "fg1",
+      "page": 48,
+      "raw": "Megatherium\tF48"
+    },
+    {
+      "name": "Mermaid",
+      "book": "core",
+      "page": 105,
+      "raw": "Mermaid\tC105"
+    },
+    {
+      "name": "Mimic",
+      "book": "fg1",
+      "page": 48,
+      "raw": "Mimic\tF48"
+    },
+    {
+      "name": "Mink",
+      "book": "fg2",
+      "page": 54,
+      "raw": "Mink\tG54"
+    },
+    {
+      "name": "Mink, Giant",
+      "book": "fg2",
+      "page": 54,
+      "raw": "Mink, Giant\tG54"
+    },
+    {
+      "name": "Minotaur",
+      "book": "core",
+      "page": 106,
+      "raw": "Minotaur\tC106"
+    },
+    {
+      "name": "Mithridatium Bush",
+      "book": "fg2",
+      "page": 54,
+      "raw": "Mithridatium Bush\tG54"
+    },
+    {
+      "name": "Mohrg",
+      "book": "fg1",
+      "page": 48,
+      "raw": "Mohrg\tF48"
+    },
+    {
+      "name": "Monk-ee",
+      "book": "fg2",
+      "page": 54,
+      "raw": "Monk-ee\tG54"
+    },
+    {
+      "name": "Monkey, Baboon",
+      "book": "fg1",
+      "page": 49,
+      "raw": "Monkey, Baboon\tF49"
+    },
+    {
+      "name": "Monkey, Common",
+      "book": "fg1",
+      "page": 49,
+      "raw": "Monkey, Common\tF49"
+    },
+    {
+      "name": "Moon Goblin",
+      "book": "fg2",
+      "page": 55,
+      "raw": "Moon Goblin\tG55"
+    },
+    {
+      "name": "Moonlight Butterfly",
+      "book": "fg2",
+      "page": 56,
+      "raw": "Moonlight Butterfly\tG56"
+    },
+    {
+      "name": "Moonshiner",
+      "book": "fg2",
+      "page": 56,
+      "raw": "Moonshiner\tG56"
+    },
+    {
+      "name": "Mosquito, Giant",
+      "book": "fg1",
+      "page": 49,
+      "raw": "Mosquito, Giant\tF49"
+    },
+    {
+      "name": "Mountain Lion",
+      "book": "core",
+      "page": 107,
+      "raw": "Mountain Lion\tC107"
+    },
+    {
+      "name": "Mummy",
+      "book": "core",
+      "page": 107,
+      "raw": "Mummy\tC107"
+    },
+    {
+      "name": "Nazgorian, Digester",
+      "book": "fg1",
+      "page": 50,
+      "raw": "Nazgorian, Digester\tF50"
+    },
+    {
+      "name": "Nazgorian, Eelbat",
+      "book": "fg1",
+      "page": 50,
+      "raw": "Nazgorian, Eelbat\tF50"
+    },
+    {
+      "name": "Nazgorian, Frogman",
+      "book": "fg1",
+      "page": 51,
+      "raw": "Nazgorian, Frogman\tF51"
+    },
+    {
+      "name": "Nazgorian, Gray Render",
+      "book": "fg1",
+      "page": 51,
+      "raw": "Nazgorian, Gray Render\tF51"
+    },
+    {
+      "name": "Nazgorian, Hydramander",
+      "book": "fg1",
+      "page": 52,
+      "raw": "Nazgorian, Hydramander\tF52"
+    },
+    {
+      "name": "Nazgorian, Nehnite",
+      "book": "fg2",
+      "page": 56,
+      "raw": "Nazgorian, Nehnite\tG56"
+    },
+    {
+      "name": "Necrotic Ooze",
+      "book": "fg1",
+      "page": 52,
+      "raw": "Necrotic Ooze\tF52"
+    },
+    {
+      "name": "Nazgorian, Spiderwolf",
+      "book": "fg1",
+      "page": 52,
+      "raw": "Nazgorian, Spiderwolf\tF52"
+    },
+    {
+      "name": "Nehnite (Nazgorian)",
+      "book": "fg2",
+      "page": 56,
+      "raw": "Nehnite (Nazgorian)\tG56"
+    },
+    {
+      "name": "Nixie",
+      "book": "core",
+      "page": 107,
+      "raw": "Nixie\tC107"
+    },
+    {
+      "name": "Norker",
+      "book": "fg2",
+      "page": 57,
+      "raw": "Norker\tG57"
+    },
+    {
+      "name": "Ochre Jelly",
+      "book": "core",
+      "page": 107,
+      "raw": "Ochre Jelly\tC107"
+    },
+    {
+      "name": "Octobat",
+      "book": "fg2",
+      "page": 57,
+      "raw": "Octobat\tG57"
+    },
+    {
+      "name": "Octopeople",
+      "book": "fg2",
+      "page": 58,
+      "raw": "Octopeople\tG58"
+    },
+    {
+      "name": "Octopus, Giant",
+      "book": "core",
+      "page": 108,
+      "raw": "Octopus, Giant\tC108"
+    },
+    {
+      "name": "Octopus Fungi",
+      "book": "fg1",
+      "page": 53,
+      "raw": "Octopus Fungi\tF53"
+    },
+    {
+      "name": "Odeum",
+      "book": "fg1",
+      "page": 53,
+      "raw": "Odeum\tF53"
+    },
+    {
+      "name": "Ogre",
+      "book": "core",
+      "page": 108,
+      "raw": "Ogre\tC108"
+    },
+    {
+      "name": "Ogre Mage",
+      "book": "fg1",
+      "page": 54,
+      "raw": "Ogre Mage\tF54"
+    },
+    {
+      "name": "Orangutan (Ape)",
+      "book": "fg1",
+      "page": 7,
+      "raw": "Orangutan (Ape)\tF7"
+    },
+    {
+      "name": "Orc",
+      "book": "core",
+      "page": 108,
+      "raw": "Orc\tC108"
+    },
+    {
+      "name": "Orc, Snow",
+      "book": "fg1",
+      "page": 54,
+      "raw": "Orc, Snow\tF54"
+    },
+    {
+      "name": "Orog",
+      "book": "fg2",
+      "page": 58,
+      "raw": "Orog\tG58"
+    },
+    {
+      "name": "Otter, Common",
+      "book": "fg1",
+      "page": 55,
+      "raw": "Otter, Common\tF55"
+    },
+    {
+      "name": "Otter, Giant",
+      "book": "fg1",
+      "page": 55,
+      "raw": "Otter, Giant\tF55"
+    },
+    {
+      "name": "Otyugh",
+      "book": "fg1",
+      "page": 55,
+      "raw": "Otyugh\tF55"
+    },
+    {
+      "name": "Owl, Giant",
+      "book": "fg1",
+      "page": 55,
+      "raw": "Owl, Giant\tF55"
+    },
+    {
+      "name": "Owlbear",
+      "book": "core",
+      "page": 109,
+      "raw": "Owlbear\tC109"
+    },
+    {
+      "name": "Owlbear, Fire-breathing",
+      "book": "fg1",
+      "page": 56,
+      "raw": "Owlbear, Fire-breathing\tF56"
+    },
+    {
+      "name": "Owlbear, Northern",
+      "book": "fg2",
+      "page": 59,
+      "raw": "Owlbear, Northern\tG59"
+    },
+    {
+      "name": "Owlwolf",
+      "book": "fg2",
+      "page": 59,
+      "raw": "Owlwolf\tG59"
+    },
+    {
+      "name": "Pangotherium",
+      "book": "fg2",
+      "page": 60,
+      "raw": "Pangotherium\tG60"
+    },
+    {
+      "name": "Paper Tiger",
+      "book": "fg2",
+      "page": 60,
+      "raw": "Paper Tiger\tG60"
+    },
+    {
+      "name": "Pegasus",
+      "book": "core",
+      "page": 110,
+      "raw": "Pegasus\tC110"
+    },
+    {
+      "name": "Phaerim",
+      "book": "fg1",
+      "page": 56,
+      "raw": "Phaerim\tF56"
+    },
+    {
+      "name": "Phantom Fungus",
+      "book": "fg1",
+      "page": 57,
+      "raw": "Phantom Fungus\tF57"
+    },
+    {
+      "name": "Phase Spider",
+      "book": "fg1",
+      "page": 57,
+      "raw": "Phase Spider\tF57"
+    },
+    {
+      "name": "Phoenix",
+      "book": "fg2",
+      "page": 61,
+      "raw": "Phoenix\tG61"
+    },
+    {
+      "name": "Pipe Beast",
+      "book": "fg2",
+      "page": 61,
+      "raw": "Pipe Beast\tG61"
+    },
+    {
+      "name": "Pixie",
+      "book": "core",
+      "page": 110,
+      "raw": "Pixie\tC110"
+    },
+    {
+      "name": "Plague Hound",
+      "book": "fg1",
+      "page": 57,
+      "raw": "Plague Hound\tF57"
+    },
+    {
+      "name": "Poludnitsa",
+      "book": "fg1",
+      "page": 58,
+      "raw": "Poludnitsa\tF58"
+    },
+    {
+      "name": "Praying Mantis, Giant",
+      "book": "fg1",
+      "page": 58,
+      "raw": "Praying Mantis, Giant\tF58"
+    },
+    {
+      "name": "Prince Frog",
+      "book": "fg1",
+      "page": 58,
+      "raw": "Prince Frog\tF58"
+    },
+    {
+      "name": "Pseudodragon",
+      "book": "fg1",
+      "page": 59,
+      "raw": "Pseudodragon\tF59"
+    },
+    {
+      "name": "Purple Worm",
+      "book": "core",
+      "page": 110,
+      "raw": "Purple Worm\tC110"
+    },
+    {
+      "name": "Quasit (Infernal)",
+      "book": "fg1",
+      "page": 42,
+      "raw": "Quasit (Infernal)\tF42"
+    },
+    {
+      "name": "The Quizmaster",
+      "book": "fg2",
+      "page": 62,
+      "raw": "The Quizmaster\tG62"
+    },
+    {
+      "name": "Rabbit Prince",
+      "book": "fg1",
+      "page": 59,
+      "raw": "Rabbit Prince\tF59"
+    },
+    {
+      "name": "Rabbit Snake",
+      "book": "fg2",
+      "page": 62,
+      "raw": "Rabbit Snake\tG62"
+    },
+    {
+      "name": "Raggidy",
+      "book": "fg2",
+      "page": 62,
+      "raw": "Raggidy\tG62"
+    },
+    {
+      "name": "Rakun",
+      "book": "fg2",
+      "page": 63,
+      "raw": "Rakun\tG63"
+    },
+    {
+      "name": "Ram, Wild",
+      "book": "fg1",
+      "page": 60,
+      "raw": "Ram, Wild\tF60"
+    },
+    {
+      "name": "Rat, Normal and Giant",
+      "book": "core",
+      "page": 111,
+      "raw": "Rat, Normal and Giant\tC111"
+    },
+    {
+      "name": "Ram, War",
+      "book": "fg1",
+      "page": 60,
+      "raw": "Ram, War\tF60"
+    },
+    {
+      "name": "Rat Dog",
+      "book": "fg1",
+      "page": 60,
+      "raw": "Rat Dog\tF60"
+    },
+    {
+      "name": "Red Cap",
+      "book": "fg1",
+      "page": 61,
+      "raw": "Red Cap\tF61"
+    },
+    {
+      "name": "Red Slime",
+      "book": "fg1",
+      "page": 61,
+      "raw": "Red Slime\tF61"
+    },
+    {
+      "name": "Remorhaz",
+      "book": "fg1",
+      "page": 62,
+      "raw": "Remorhaz\tF62"
+    },
+    {
+      "name": "Resonated",
+      "book": "fg2",
+      "page": 63,
+      "raw": "Resonated\tG63"
+    },
+    {
+      "name": "Rhagodessa, Giant",
+      "book": "core",
+      "page": 111,
+      "raw": "Rhagodessa, Giant\tC111"
+    },
+    {
+      "name": "Rhinoceros, Black",
+      "book": "core",
+      "page": 111,
+      "raw": "Rhinoceros, Black\tC111"
+    },
+    {
+      "name": "Rhinoceros, Woolly",
+      "book": "core",
+      "page": 111,
+      "raw": "Rhinoceros, Woolly\tC111"
+    },
+    {
+      "name": "Roc, Giant",
+      "book": "core",
+      "page": 112,
+      "raw": "Roc, Giant\tC112"
+    },
+    {
+      "name": "Roc, Large",
+      "book": "core",
+      "page": 112,
+      "raw": "Roc, Large\tC112"
+    },
+    {
+      "name": "Roc, Normal",
+      "book": "core",
+      "page": 112,
+      "raw": "Roc, Normal\tC112"
+    },
+    {
+      "name": "Rock Baboon",
+      "book": "core",
+      "page": 112,
+      "raw": "Rock Baboon\tC112"
+    },
+    {
+      "name": "Rock Bat",
+      "book": "fg2",
+      "page": 64,
+      "raw": "Rock Bat\tG64"
+    },
+    {
+      "name": "Rock Roller",
+      "book": "fg2",
+      "page": 64,
+      "raw": "Rock Roller\tG64"
+    },
+    {
+      "name": "Roper",
+      "book": "fg1",
+      "page": 62,
+      "raw": "Roper\tF62"
+    },
+    {
+      "name": "Rot Grub",
+      "book": "core",
+      "page": 112,
+      "raw": "Rot Grub\tC112"
+    },
+    {
+      "name": "Rot Vulture",
+      "book": "fg1",
+      "page": 63,
+      "raw": "Rot Vulture\tF63"
+    },
+    {
+      "name": "Rousirl",
+      "book": "fg1",
+      "page": 63,
+      "raw": "Rousirl\tF63"
+    },
+    {
+      "name": "Rust Monster",
+      "book": "core",
+      "page": 113,
+      "raw": "Rust Monster\tC113"
+    },
+    {
+      "name": "Sabre-Tooth Cat",
+      "book": "core",
+      "page": 113,
+      "raw": "Sabre-Tooth Cat\tC113"
+    },
+    {
+      "name": "Sahuagin",
+      "book": "fg1",
+      "page": 63,
+      "raw": "Sahuagin\tF63"
+    },
+    {
+      "name": "Salamander, Flame",
+      "book": "core",
+      "page": 113,
+      "raw": "Salamander, Flame\tC113"
+    },
+    {
+      "name": "Salamander, Frost",
+      "book": "core",
+      "page": 113,
+      "raw": "Salamander, Frost\tC113"
+    },
+    {
+      "name": "Salamander, Lightning*",
+      "book": "fg2",
+      "page": 64,
+      "raw": "Salamander, Lightning*\tG64"
+    },
+    {
+      "name": "Salamander, Sand*",
+      "book": "fg2",
+      "page": 65,
+      "raw": "Salamander, Sand*\tG65"
+    },
+    {
+      "name": "Salamander, Wind*",
+      "book": "fg2",
+      "page": 65,
+      "raw": "Salamander, Wind*\tG65"
+    },
+    {
+      "name": "Sasquatch",
+      "book": "fg2",
+      "page": 65,
+      "raw": "Sasquatch\tG65"
+    },
+    {
+      "name": "Satyr",
+      "book": "fg1",
+      "page": 64,
+      "raw": "Satyr\tF64"
+    },
+    {
+      "name": "Scarecrow, Dread",
+      "book": "fg2",
+      "page": 66,
+      "raw": "Scarecrow, Dread\tG66"
+    },
+    {
+      "name": "Scarecrow, Living (Normal)",
+      "book": "fg2",
+      "page": 66,
+      "raw": "Scarecrow, Living (Normal)\tG66"
+    },
+    {
+      "name": "Scarecrow, Living (Small)",
+      "book": "fg2",
+      "page": 66,
+      "raw": "Scarecrow, Living (Small)\tG66"
+    },
+    {
+      "name": "Scorpion, Giant",
+      "book": "core",
+      "page": 114,
+      "raw": "Scorpion, Giant\tC114"
+    },
+    {
+      "name": "Scrab",
+      "book": "fg1",
+      "page": 64,
+      "raw": "Scrab\tF64"
+    },
+    {
+      "name": "Sea Cat",
+      "book": "fg1",
+      "page": 64,
+      "raw": "Sea Cat\tF64"
+    },
+    {
+      "name": "Sea Hag",
+      "book": "fg1",
+      "page": 65,
+      "raw": "Sea Hag\tF65"
+    },
+    {
+      "name": "Sea Serpent",
+      "book": "core",
+      "page": 114,
+      "raw": "Sea Serpent\tC114"
+    },
+    {
+      "name": "Seahorse, Giant",
+      "book": "fg1",
+      "page": 65,
+      "raw": "Seahorse, Giant\tF65"
+    },
+    {
+      "name": "Serpent, Giant Devouring",
+      "book": "fg2",
+      "page": 67,
+      "raw": "Serpent, Giant Devouring\tG67"
+    },
+    {
+      "name": "Serpentine Pseudodragon",
+      "book": "fg2",
+      "page": 67,
+      "raw": "Serpentine Pseudodragon\tG67"
+    },
+    {
+      "name": "Sewer Boar",
+      "book": "fg2",
+      "page": 67,
+      "raw": "Sewer Boar\tG67"
+    },
+    {
+      "name": "Shackile",
+      "book": "fg2",
+      "page": 68,
+      "raw": "Shackile\tG68"
+    },
+    {
+      "name": "Shaddick's Demonic Automata",
+      "book": "fg2",
+      "page": 68,
+      "raw": "Shaddick's Demonic Automata\tG68"
+    },
+    {
+      "name": "Shadow",
+      "book": "core",
+      "page": 114,
+      "raw": "Shadow\tC114"
+    },
+    {
+      "name": "Shadow Fiend (Infernal)*",
+      "book": "fg2",
+      "page": 49,
+      "raw": "Shadow Fiend (Infernal)*\tG49"
+    },
+    {
+      "name": "Shambler",
+      "book": "fg1",
+      "page": 65,
+      "raw": "Shambler\tF65"
+    },
+    {
+      "name": "Shambling Mound, Lesser",
+      "book": "fg2",
+      "page": 68,
+      "raw": "Shambling Mound, Lesser\tG68"
+    },
+    {
+      "name": "Shark, Bull",
+      "book": "core",
+      "page": 115,
+      "raw": "Shark, Bull\tC115"
+    },
+    {
+      "name": "Shark, Great White",
+      "book": "core",
+      "page": 115,
+      "raw": "Shark, Great White\tC115"
+    },
+    {
+      "name": "Shark, Mako",
+      "book": "core",
+      "page": 115,
+      "raw": "Shark, Mako\tC115"
+    },
+    {
+      "name": "Shield Guardian",
+      "book": "fg1",
+      "page": 66,
+      "raw": "Shield Guardian\tF66"
+    },
+    {
+      "name": "Shocker Lizard",
+      "book": "fg1",
+      "page": 67,
+      "raw": "Shocker Lizard\tF67"
+    },
+    {
+      "name": "Shrew, Giant",
+      "book": "core",
+      "page": 115,
+      "raw": "Shrew, Giant\tC115"
+    },
+    {
+      "name": "Shrieker",
+      "book": "core",
+      "page": 116,
+      "raw": "Shrieker\tC116"
+    },
+    {
+      "name": "Skeletaire (Zombraire)",
+      "book": "fg1",
+      "page": 79,
+      "raw": "Skeletaire (Zombraire)\tF79"
+    },
+    {
+      "name": "Skeletal Flayer",
+      "book": "fg2",
+      "page": 69,
+      "raw": "Skeletal Flayer\tG69"
+    },
+    {
+      "name": "Skeletal Legs",
+      "book": "fg2",
+      "page": 69,
+      "raw": "Skeletal Legs\tG69"
+    },
+    {
+      "name": "Skeleton",
+      "book": "core",
+      "page": 116,
+      "raw": "Skeleton\tC116"
+    },
+    {
+      "name": "Skeleton, Clockwork",
+      "book": "fg1",
+      "page": 67,
+      "raw": "Skeleton, Clockwork\tF67"
+    },
+    {
+      "name": "Skeleton, Crimson Bones",
+      "book": "fg1",
+      "page": 67,
+      "raw": "Skeleton, Crimson Bones\tF67"
+    },
+    {
+      "name": "Skeleton, Haunted Bones",
+      "book": "fg1",
+      "page": 68,
+      "raw": "Skeleton, Haunted Bones\tF68"
+    },
+    {
+      "name": "Skeleton, Leaded",
+      "book": "fg1",
+      "page": 68,
+      "raw": "Skeleton, Leaded\tF68"
+    },
+    {
+      "name": "Skeleton, Pitch",
+      "book": "fg1",
+      "page": 68,
+      "raw": "Skeleton, Pitch\tF68"
+    },
+    {
+      "name": "Skragg",
+      "book": "fg1",
+      "page": 69,
+      "raw": "Skragg\tF69"
+    },
+    {
+      "name": "Skum",
+      "book": "fg1",
+      "page": 2,
+      "raw": "Skum\tF2"
+    },
+    {
+      "name": "Snail, Giant",
+      "book": "fg2",
+      "page": 69,
+      "raw": "Snail, Giant\tG69"
+    },
+    {
+      "name": "Snail, Giant Barb",
+      "book": "fg1",
+      "page": 69,
+      "raw": "Snail, Giant Barb\tF69"
+    },
+    {
+      "name": "Snail, Giant Cone",
+      "book": "fg1",
+      "page": 69,
+      "raw": "Snail, Giant Cone\tF69"
+    },
+    {
+      "name": "Snail, Giant Pounder",
+      "book": "fg1",
+      "page": 69,
+      "raw": "Snail, Giant Pounder\tF69"
+    },
+    {
+      "name": "Snake, Clockwork Razor",
+      "book": "fg2",
+      "page": 70,
+      "raw": "Snake, Clockwork Razor\tG70"
+    },
+    {
+      "name": "Snake, Giant Rattlesnake",
+      "book": "core",
+      "page": 117,
+      "raw": "Snake, Giant Rattlesnake\tC117"
+    },
+    {
+      "name": "Snake, Giant Two-Headed",
+      "book": "fg1",
+      "page": 70,
+      "raw": "Snake, Giant Two-Headed\tF70"
+    },
+    {
+      "name": "Snake, Pit Viper",
+      "book": "core",
+      "page": 117,
+      "raw": "Snake, Pit Viper\tC117"
+    },
+    {
+      "name": "Snake, Python",
+      "book": "core",
+      "page": 117,
+      "raw": "Snake, Python\tC117"
+    },
+    {
+      "name": "Snake, Rainbow",
+      "book": "fg2",
+      "page": 70,
+      "raw": "Snake, Rainbow\tG70"
+    },
+    {
+      "name": "Snake, Sea",
+      "book": "core",
+      "page": 118,
+      "raw": "Snake, Sea\tC118"
+    },
+    {
+      "name": "Snake, Spitting Cobra",
+      "book": "core",
+      "page": 118,
+      "raw": "Snake, Spitting Cobra\tC118"
+    },
+    {
+      "name": "Snake, Uktena",
+      "book": "fg2",
+      "page": 70,
+      "raw": "Snake, Uktena\tG70"
+    },
+    {
+      "name": "Snake, Vort",
+      "book": "fg1",
+      "page": 70,
+      "raw": "Snake, Vort\tF70"
+    },
+    {
+      "name": "Snow Orc",
+      "book": "fg1",
+      "page": 54,
+      "raw": "Snow Orc\tF54"
+    },
+    {
+      "name": "Spectre",
+      "book": "core",
+      "page": 118,
+      "raw": "Spectre\tC118"
+    },
+    {
+      "name": "Sphinx",
+      "book": "fg1",
+      "page": 70,
+      "raw": "Sphinx\tF70"
+    },
+    {
+      "name": "Spider, Giant Black Widow",
+      "book": "core",
+      "page": 118,
+      "raw": "Spider, Giant Black Widow\tC118"
+    },
+    {
+      "name": "Spider, Giant Bola",
+      "book": "fg1",
+      "page": 71,
+      "raw": "Spider, Giant Bola\tF71"
+    },
+    {
+      "name": "Spider, Giant Crab",
+      "book": "core",
+      "page": 119,
+      "raw": "Spider, Giant Crab\tC119"
+    },
+    {
+      "name": "Spider, Giant Diving Bell",
+      "book": "fg1",
+      "page": 71,
+      "raw": "Spider, Giant Diving Bell\tF71"
+    },
+    {
+      "name": "Spider, Giant Ice",
+      "book": "fg1",
+      "page": 71,
+      "raw": "Spider, Giant Ice\tF71"
+    },
+    {
+      "name": "Spider, Giant Shrieking Tarantula",
+      "book": "fg1",
+      "page": 71,
+      "raw": "Spider, Giant Shrieking Tarantula\tF71"
+    },
+    {
+      "name": "Spider, Giant Tarantula",
+      "book": "core",
+      "page": 119,
+      "raw": "Spider, Giant Tarantula\tC119"
+    },
+    {
+      "name": "Spider, Giant Trapdoor",
+      "book": "fg1",
+      "page": 72,
+      "raw": "Spider, Giant Trapdoor\tF72"
+    },
+    {
+      "name": "Spider, Humming",
+      "book": "fg2",
+      "page": 71,
+      "raw": "Spider, Humming\tG71"
+    },
+    {
+      "name": "Spiderwolf (Nazgorian)",
+      "book": "fg1",
+      "page": 52,
+      "raw": "Spiderwolf (Nazgorian)\tF52"
+    },
+    {
+      "name": "Spined Devil (Infernal)",
+      "book": "fg1",
+      "page": 42,
+      "raw": "Spined Devil (Infernal)\tF42"
+    },
+    {
+      "name": "Spirit of Vengeance",
+      "book": "fg2",
+      "page": 71,
+      "raw": "Spirit of Vengeance\tG71"
+    },
+    {
+      "name": "Spitting Slug",
+      "book": "fg2",
+      "page": 71,
+      "raw": "Spitting Slug\tG71"
+    },
+    {
+      "name": "Sprite",
+      "book": "core",
+      "page": 119,
+      "raw": "Sprite\tC119"
+    },
+    {
+      "name": "Squid, Giant",
+      "book": "core",
+      "page": 119,
+      "raw": "Squid, Giant\tC119"
+    },
+    {
+      "name": "Stalag",
+      "book": "fg1",
+      "page": 72,
+      "raw": "Stalag\tF72"
+    },
+    {
+      "name": "Steel Spider",
+      "book": "fg1",
+      "page": 72,
+      "raw": "Steel Spider\tF72"
+    },
+    {
+      "name": "Stirge",
+      "book": "core",
+      "page": 120,
+      "raw": "Stirge\tC120"
+    },
+    {
+      "name": "Succubus (Infernal)",
+      "book": "fg1",
+      "page": 41,
+      "raw": "Succubus (Infernal)\tF41"
+    },
+    {
+      "name": "Sun’s Child*",
+      "book": "fg2",
+      "page": 72,
+      "raw": "Sun’s Child*\tG72"
+    },
+    {
+      "name": "Swamp Monster",
+      "book": "fg2",
+      "page": 73,
+      "raw": "Swamp Monster\tG73"
+    },
+    {
+      "name": "Syrinx",
+      "book": "fg2",
+      "page": 73,
+      "raw": "Syrinx\tG73"
+    },
+    {
+      "name": "Syrinx Juggernaut",
+      "book": "fg2",
+      "page": 74,
+      "raw": "Syrinx Juggernaut\tG74"
+    },
+    {
+      "name": "Tapper",
+      "book": "fg1",
+      "page": 73,
+      "raw": "Tapper\tF73"
+    },
+    {
+      "name": "Telethia",
+      "book": "fg2",
+      "page": 74,
+      "raw": "Telethia\tG74"
+    },
+    {
+      "name": "Tendriculos",
+      "book": "fg1",
+      "page": 73,
+      "raw": "Tendriculos\tF73"
+    },
+    {
+      "name": "Tentacle Worm",
+      "book": "core",
+      "page": 120,
+      "raw": "Tentacle Worm\tC120"
+    },
+    {
+      "name": "Tentacled Horror",
+      "book": "fg1",
+      "page": 73,
+      "raw": "Tentacled Horror\tF73"
+    },
+    {
+      "name": "Terror Bird",
+      "book": "fg1",
+      "page": 74,
+      "raw": "Terror Bird\tF74"
+    },
+    {
+      "name": "Thulid",
+      "book": "fg1",
+      "page": 74,
+      "raw": "Thulid\tF74"
+    },
+    {
+      "name": "Thulid, Great Brain",
+      "book": "fg1",
+      "page": 75,
+      "raw": "Thulid, Great Brain\tF75"
+    },
+    {
+      "name": "Thunderbird",
+      "book": "fg2",
+      "page": 75,
+      "raw": "Thunderbird\tG75"
+    },
+    {
+      "name": "Tianothere",
+      "book": "core",
+      "page": 121,
+      "raw": "Tianothere\tC121"
+    },
+    {
+      "name": "Tick, Giant",
+      "book": "fg2",
+      "page": 75,
+      "raw": "Tick, Giant\tG75"
+    },
+    {
+      "name": "Tiger",
+      "book": "core",
+      "page": 121,
+      "raw": "Tiger\tC121"
+    },
+    {
+      "name": "Torok",
+      "book": "fg2",
+      "page": 75,
+      "raw": "Torok\tG75"
+    },
+    {
+      "name": "Treant",
+      "book": "core",
+      "page": 121,
+      "raw": "Treant\tC121"
+    },
+    {
+      "name": "Tree-Fox",
+      "book": "fg2",
+      "page": 76,
+      "raw": "Tree-Fox\tG76"
+    },
+    {
+      "name": "Trobold",
+      "book": "fg2",
+      "page": 76,
+      "raw": "Trobold\tG76"
+    },
+    {
+      "name": "Troglodyte",
+      "book": "core",
+      "page": 122,
+      "raw": "Troglodyte\tC122"
+    },
+    {
+      "name": "Troll",
+      "book": "core",
+      "page": 122,
+      "raw": "Troll\tC122"
+    },
+    {
+      "name": "Troll, Night",
+      "book": "fg2",
+      "page": 77,
+      "raw": "Troll, Night\tG77"
+    },
+    {
+      "name": "Tusker (Eyvique)",
+      "book": "fg2",
+      "page": 77,
+      "raw": "Tusker (Eyvique)\tG77"
+    },
+    {
+      "name": "Tymera",
+      "book": "fg2",
+      "page": 78,
+      "raw": "Tymera\tG78"
+    },
+    {
+      "name": "Tyrannobeak",
+      "book": "fg2",
+      "page": 78,
+      "raw": "Tyrannobeak\tG78"
+    },
+    {
+      "name": "Unicorn (and Alicorn)",
+      "book": "core",
+      "page": 123,
+      "raw": "Unicorn (and Alicorn)\tC123"
+    },
+    {
+      "name": "Urgoblin",
+      "book": "core",
+      "page": 124,
+      "raw": "Urgoblin\tC124"
+    },
+    {
+      "name": "Ushac",
+      "book": "fg2",
+      "page": 79,
+      "raw": "Ushac\tG79"
+    },
+    {
+      "name": "Vampire",
+      "book": "core",
+      "page": 124,
+      "raw": "Vampire\tC124"
+    },
+    {
+      "name": "Vampire Spawn",
+      "book": "fg1",
+      "page": 76,
+      "raw": "Vampire Spawn\tF76"
+    },
+    {
+      "name": "Vega (Infernal)",
+      "book": "fg1",
+      "page": 43,
+      "raw": "Vega (Infernal)\tF43"
+    },
+    {
+      "name": "Velociraptor (Dinosaur, Raptor)",
+      "book": "fg1",
+      "page": 26,
+      "raw": "Velociraptor (Dinosaur, Raptor)\tF26"
+    },
+    {
+      "name": "Vermen",
+      "book": "fg1",
+      "page": 76,
+      "raw": "Vermen\tF76"
+    },
+    {
+      "name": "Vermin Queen",
+      "book": "fg1",
+      "page": 76,
+      "raw": "Vermin Queen\tF76"
+    },
+    {
+      "name": "Vihm (Ratling)",
+      "book": "fg2",
+      "page": 79,
+      "raw": "Vihm (Ratling)\tG79"
+    },
+    {
+      "name": "Violet Fungus",
+      "book": "fg1",
+      "page": 77,
+      "raw": "Violet Fungus\tF77"
+    },
+    {
+      "name": "Vrock (Infernal)",
+      "book": "fg1",
+      "page": 43,
+      "raw": "Vrock (Infernal)\tF43"
+    },
+    {
+      "name": "Wanstrow",
+      "book": "fg2",
+      "page": 80,
+      "raw": "Wanstrow\tG80"
+    },
+    {
+      "name": "Wasp, Giant",
+      "book": "fg2",
+      "page": 80,
+      "raw": "Wasp, Giant\tG80"
+    },
+    {
+      "name": "Water Leaper",
+      "book": "fg2",
+      "page": 81,
+      "raw": "Water Leaper\tG81"
+    },
+    {
+      "name": "Water Termite, Giant",
+      "book": "core",
+      "page": 125,
+      "raw": "Water Termite, Giant\tC125"
+    },
+    {
+      "name": "Weasel, Giant",
+      "book": "core",
+      "page": 125,
+      "raw": "Weasel, Giant\tC125"
+    },
+    {
+      "name": "Werecockroach (Lycanthrope)",
+      "book": "fg1",
+      "page": 47,
+      "raw": "Werecockroach (Lycanthrope)\tF47"
+    },
+    {
+      "name": "Whale, Killer",
+      "book": "core",
+      "page": 126,
+      "raw": "Whale, Killer\tC126"
+    },
+    {
+      "name": "Whale, Narwhal",
+      "book": "core",
+      "page": 126,
+      "raw": "Whale, Narwhal\tC126"
+    },
+    {
+      "name": "Whale, Sperm",
+      "book": "core",
+      "page": 126,
+      "raw": "Whale, Sperm\tC126"
+    },
+    {
+      "name": "Wight",
+      "book": "core",
+      "page": 126,
+      "raw": "Wight\tC126"
+    },
+    {
+      "name": "Will-o’-Wisp",
+      "book": "fg1",
+      "page": 77,
+      "raw": "Will-o’-Wisp\tF77"
+    },
+    {
+      "name": "Wind Wolf*",
+      "book": "fg2",
+      "page": 80,
+      "raw": "Wind Wolf*\tG80"
+    },
+    {
+      "name": "Winged Ape",
+      "book": "fg1",
+      "page": 7,
+      "raw": "Winged Ape\tF7"
+    },
+    {
+      "name": "Wolf, Dire",
+      "book": "core",
+      "page": 127,
+      "raw": "Wolf, Dire\tC127"
+    },
+    {
+      "name": "Wolf, Giant (Winter)",
+      "book": "fg1",
+      "page": 77,
+      "raw": "Wolf, Giant (Winter)\tF77"
+    },
+    {
+      "name": "Wolf, Giant (Worg)",
+      "book": "fg1",
+      "page": 77,
+      "raw": "Wolf, Giant (Worg)\tF77"
+    },
+    {
+      "name": "Wolf, Normal",
+      "book": "core",
+      "page": 127,
+      "raw": "Wolf, Normal\tC127"
+    },
+    {
+      "name": "Wolf Spider, Giant",
+      "book": "fg2",
+      "page": 81,
+      "raw": "Wolf Spider, Giant\tG81"
+    },
+    {
+      "name": "Wolpertinger",
+      "book": "fg2",
+      "page": 81,
+      "raw": "Wolpertinger\tG81"
+    },
+    {
+      "name": "Wolverine",
+      "book": "fg1",
+      "page": 78,
+      "raw": "Wolverine\tF78"
+    },
+    {
+      "name": "Worm Man",
+      "book": "fg2",
+      "page": 82,
+      "raw": "Worm Man\tG82"
+    },
+    {
+      "name": "Wraith",
+      "book": "core",
+      "page": 127,
+      "raw": "Wraith\tC127"
+    },
+    {
+      "name": "Wretchling",
+      "book": "fg2",
+      "page": 82,
+      "raw": "Wretchling\tG82"
+    },
+    {
+      "name": "Wug",
+      "book": "fg1",
+      "page": 78,
+      "raw": "Wug\tF78"
+    },
+    {
+      "name": "Wyvern",
+      "book": "core",
+      "page": 127,
+      "raw": "Wyvern\tC127"
+    },
+    {
+      "name": "Xorn",
+      "book": "fg2",
+      "page": 83,
+      "raw": "Xorn\tG83"
+    },
+    {
+      "name": "Yellow Mold",
+      "book": "core",
+      "page": 128,
+      "raw": "Yellow Mold\tC128"
+    },
+    {
+      "name": "Zombie",
+      "book": "core",
+      "page": 128,
+      "raw": "Zombie\tC128"
+    },
+    {
+      "name": "Zombie, Flesh Eater",
+      "book": "fg1",
+      "page": 78,
+      "raw": "Zombie, Flesh Eater\tF78"
+    },
+    {
+      "name": "Zombie, Leper",
+      "book": "fg1",
+      "page": 78,
+      "raw": "Zombie, Leper\tF78"
+    },
+    {
+      "name": "Zombraire",
+      "book": "fg1",
+      "page": 79,
+      "raw": "Zombraire\tF79"
+    },
+    {
+      "name": "Zoog",
+      "book": "fg2",
+      "page": 83,
+      "raw": "Zoog\tG83"
+    }
+  ]
+}
