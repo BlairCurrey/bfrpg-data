@@ -55,7 +55,7 @@ def test_known_entries(index):
         "raw": by_name["Ape, Carnivorous"]["raw"],
     }
     # dot-leader periods stripped from name, preserved in raw
-    assert by_name["Hawk, Normal"]["raw"].startswith("Hawk, Normal.")
+    assert by_name["Dog, Normal"]["raw"] == "Dog, Normal.\tC69"
     # special-weapon asterisk is part of the printed name and is kept
     assert "Advi, Avenger*" in by_name
     # cross-listed pair are two distinct index entries at the same page
@@ -72,5 +72,5 @@ def test_sorted_alphabetically_by_section(index):
     # allow small deviations from strict lexicographic order (the printed
     # index has a handful, e.g. inverted-name sorting quirks) but the list
     # must be broadly ordered — catches section-detection regressions
-    disorder = sum(1 for a, b in zip(names, names[1:]) if a > b)
+    disorder = sum(1 for a, b in zip(names, names[1:], strict=False) if a > b)
     assert disorder < 15, f"too many out-of-order entries: {disorder}"
