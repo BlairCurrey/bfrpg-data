@@ -65,4 +65,5 @@ official_url = "https://www.basicfantasy.org/downloads/BFRPG-Monster-Index-r7.od
 sha256 = "53a956124646ab5de895ab31a4397d76387120281d4be0ce7b8a76ba8710f126"
 license = "Open Game License v1.0a"
 copyright = "The Basic Fantasy RPG Monster Index Copyright © 2018-2020 James Lemon."
-# The index states its page numbers are correct for: core r107, FG1 r31, FG2 r32.
+# The index states its page numbers are correct for these book releases:
+page_numbers_valid_for = { core = 107, fg1 = 31, fg2 = 32 }
