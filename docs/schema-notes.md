@@ -4,7 +4,7 @@ Design decisions behind `schemas/v1/`, in the order they were made.
 
 ## Record granularity: one record per stat column
 
-A **record** is one statistically distinct monster — one value column of one
+A **record** is one statistically distinct monster: one value column of one
 stat table. The printed sources have three levels:
 
 1. *Family*: a heading with prose and no stat table (`Dragon`, `Elemental*`,
@@ -14,8 +14,8 @@ stat table. The printed sources have three levels:
 3. *Variant*: a value column in a multi-variant table (`Normal`/`Dire`).
 
 Downstream apps overwhelmingly want a flat list they can filter ("all 4 HD
-monsters", "everything in core"), so variants are **separate top-level
-records**, not nested. Grouping survives as `family: {id, name}`:
+monsters", "everything in core"), so variants are separate top-level
+records rather than nested. Grouping survives as `family: {id, name}`:
 
 - Variants of a multi-variant table get the entry heading as family
   (`wolf-normal`, `wolf-dire` → family `wolf`).
@@ -46,19 +46,18 @@ entries (`Elemental, Air (Device)` is its own line).
   wrong id gets an entry in `data/aliases.json` mapping old → new.
 
 The special-weapon marker is *not* part of `name`; it is parsed to
-`flags.special_weapon_required`. It is notation, not a name — the field
-guides print it as a name asterisk (`Wight*`), the 4E core as `(s)`/`(m)` on
-Armor Class — and two spellings of the same monster would otherwise produce
-two ids.
+`flags.special_weapon_required`. It is notation rather than part of the name (the field guides print it as a
+name asterisk, `Wight*`; the 4E core as `(s)`/`(m)` on Armor Class), and two
+spellings of the same monster would otherwise produce two ids.
 
 ## Raw-alongside-parsed
 
-Every interpreted stat is an object with a required `raw` — the exact
-printed string — plus nullable parsed fields. Parsing is lossy and the
+Every interpreted stat is an object with a required `raw` (the exact
+printed string) plus nullable parsed fields. Parsing is lossy and the
 sources are inconsistent (`5d10,Wild 5d10` vs `1d6, Wild 2d4`); when a value
 resists structuring the parsed fields are null and `raw` remains
-authoritative. **The build never fails because a value is weird; it fails
-only when a value is missing.** Audits diff `raw` against re-rendered parsed
+authoritative. The build never fails because a value is weird, only when a value is
+missing. Audits diff `raw` against re-rendered parsed
 values to find parser bugs.
 
 Field-specific notes:
@@ -86,7 +85,7 @@ Bison column). A blank cell is an absent stat, not an empty value.
 ## Cross-book duplicates
 
 When the same monster is printed in two books (the 4E core absorbed several
-Field Guide monsters), the dataset keeps **one record** — the core printing —
+Field Guide monsters), the dataset keeps one record, the core printing,
 with the other books listed in `provenance.duplicated_in` and their index
 entries merged into `index_names`. Record naming consults the index across
 books so both printings compose the same id and can be recognized as one

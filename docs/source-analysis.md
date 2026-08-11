@@ -65,7 +65,7 @@ Known irregularities the parser handles:
 
 - **Beasts of Burden** (core): one table with two vertically stacked variant
   blocks (7 variants), no Treasure Type row.
-- The **Bison** column's No. Appearing cell is blank in print — the stat is
+- The **Bison** column's No. Appearing cell is blank in print, so the stat is
   omitted from that record rather than stored empty.
 - Values spanning columns (`– 1 horn/head butt or 1 trample –`) reach every
   variant via table-span expansion.
@@ -123,7 +123,8 @@ entry-level; resolution handles variant splits, combined entries
 ## Index ↔ book drift
 
 The index r7 states its pages are correct for core r107 / FG1 r31 / FG2 r32,
-all earlier than the current sources. Consequences, all explicit in the data:
+all earlier than the current sources. The consequences are explicit in the
+data:
 
 - Page numbers are "as of" the index's stated releases; each record carries
   `page_valid_for_release` alongside `book_release` so the gap is visible.
@@ -135,5 +136,5 @@ all earlier than the current sources. Consequences, all explicit in the data:
 - Monsters no longer present in any source (Caveman, Gold Dragon) are
   documented in `[removed_from_sources]`.
 
-The build fails if any entry in those tables stops being true — that is the
-signal an upstream release or a newer index resolved the drift.
+The build fails if any entry in those tables stops being true, meaning an
+upstream release or a newer index has resolved the drift.

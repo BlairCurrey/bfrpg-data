@@ -3,7 +3,7 @@
 # the book releases we parse. This is oracle-matching metadata, not monster
 # data: no stats live here, only "index entry name → record id" with a reason.
 # The build fails if an alias stops applying (the record id disappeared or the
-# index entry vanished) — that is the signal an upstream release fixed it.
+# index entry vanished), which usually means an upstream release fixed it.
 
 # Records that legitimately have no Monster Index entry. The build fails on
 # any record missing from the index that is not listed here, and on any listed
