@@ -242,6 +242,57 @@ def emit_sqlite(records: list[dict], meta: dict) -> None:
     con.close()
 
 
+def emit_datapackage(meta: dict) -> None:
+    """Frictionless Data descriptor, so generic data tooling can read dist/."""
+    dp = {
+        "name": "bfrpg-data",
+        "title": "Basic Fantasy RPG Monster Dataset",
+        "version": meta["dataset_version"],
+        "description": (
+            "Monster records extracted from the Basic Fantasy RPG Core Rules, "
+            "Field Guide volumes 1-2, and the BFRPG Monster Index."
+        ),
+        "homepage": "https://github.com/bfrpg-data/bfrpg-data",
+        "licenses": [
+            {
+                "name": "OGL-1.0a",
+                "title": "Open Game License v1.0a",
+                "path": "https://github.com/bfrpg-data/bfrpg-data/blob/main/LICENSE.data",
+            }
+        ],
+        "sources": [
+            {"title": s["title"], "version": f"r{s['release']}"}
+            for s in meta["sources"].values()
+        ],
+        "resources": [
+            {
+                "name": "bestiary",
+                "path": "bestiary.json",
+                "format": "json",
+                "mediatype": "application/json",
+                "description": "All monster records, envelope-wrapped ({meta, data}).",
+            },
+            {
+                "name": "bestiary-ndjson",
+                "path": "bestiary.ndjson",
+                "format": "ndjson",
+                "mediatype": "application/x-ndjson",
+                "description": "One monster record per line.",
+            },
+            {
+                "name": "bfrpg-sqlite",
+                "path": "bfrpg.sqlite",
+                "format": "sqlite",
+                "mediatype": "application/vnd.sqlite3",
+                "description": "Normalized monsters table plus FTS5 full-text index.",
+            },
+        ],
+    }
+    (DIST / "datapackage.json").write_text(
+        json.dumps(dp, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+
+
 def emit_checksums() -> None:
     lines = []
     for p in sorted(DIST.rglob("*")):
@@ -272,6 +323,7 @@ def main() -> int:
     DIST.mkdir(exist_ok=True)
     emit_json(ordered, meta)
     emit_sqlite(ordered, meta)
+    emit_datapackage(meta)
     emit_checksums()
     print(f"built dist/: {len(ordered)} records, dataset {meta['dataset_version']}")
     return 0
