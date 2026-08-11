@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "description": "Published-id alias registry. Once an id ships in a release it is permanent: if a record's id must change (extraction fix, upstream rename), the old id maps to the new one here and is never reissued. build/diff.py fails the release if an id disappears without an alias.",
+    "format": "old_id -> {new_id, since_version, reason}"
+  },
+  "aliases": {}
+}

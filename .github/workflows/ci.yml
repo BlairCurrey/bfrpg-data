@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Cache source ODTs
+        uses: actions/cache@v4
+        with:
+          path: sources/odt
+          key: odt-${{ hashFiles('sources/manifest.toml') }}
+
+      - name: Fetch sources (sha256-verified)
+        run: uv run python extract/fetch.py
+
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: Regenerate index and records
+        run: |
+          uv run python extract/index.py
+          uv run python extract/monsters.py
+
+      - name: Committed data matches extractors
+        run: git diff --exit-code data/
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Build dist
+        run: uv run python build/build.py
+
+      - name: Generate types and packages
+        run: |
+          uv run python build/gen_types.py
+          uv run python build/gen_npm.py
+          uv run python build/gen_pypi.py
+
+      - name: Packages import cleanly
+        run: |
+          node -e "const b = require('./dist/npm/index.js'); if (b.data.length < 600) process.exit(1)"
+          uv run --with pydantic python -c "
+          import sys; sys.path.insert(0, 'dist/pypi/src')
+          from bfrpg_data import load_monsters
+          assert len(load_monsters()) >= 600
+          "

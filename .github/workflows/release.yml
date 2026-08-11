@@ -1,0 +1,97 @@
+name: Release
+
+# Tag-triggered, no local builds ever: push a tag `v<VERSION>` matching the
+# VERSION file and this workflow fetches sources (verifying sha256 against the
+# manifest — upstream republishes silently), extracts, validates, diffs
+# against the previous release, and publishes GitHub Release + npm + PyPI.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+  id-token: write # PyPI trusted publishing
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      - name: Tag matches VERSION
+        run: |
+          test "v$(cat VERSION)" = "${GITHUB_REF_NAME}" || {
+            echo "tag ${GITHUB_REF_NAME} != VERSION $(cat VERSION)"; exit 1; }
+
+      - name: Fetch sources (sha256-verified, fail loudly on mismatch)
+        run: uv run python extract/fetch.py
+
+      - name: Extract and verify committed data
+        run: |
+          uv run python extract/index.py
+          uv run python extract/monsters.py
+          git diff --exit-code data/
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Build and validate dist
+        run: uv run python build/build.py
+
+      - name: Generate types and packages
+        run: |
+          uv run python build/gen_types.py
+          uv run python build/gen_npm.py
+          uv run python build/gen_pypi.py
+
+      - name: Diff against previous release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download --pattern bestiary.json --dir /tmp/prev 2>/dev/null; then
+            uv run python build/diff.py /tmp/prev/bestiary.json
+          else
+            echo "no previous release; empty diff"
+            uv run python build/diff.py --none
+          fi
+
+      - name: Regenerate checksums (post-diff, post-packages)
+        run: |
+          rm -f dist/SHA256SUMS
+          cd dist && find . -type f ! -name SHA256SUMS ! -path './npm/*' ! -path './pypi/*' \
+            -exec sha256sum {} + | sed 's| \./|  |' | sort -k2 > SHA256SUMS
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tar -czf /tmp/monsters.tar.gz -C dist monsters
+          gh release create "${GITHUB_REF_NAME}" \
+            --title "bfrpg-data ${GITHUB_REF_NAME}" \
+            --notes-file dist/RELEASE_NOTES.md \
+            dist/bestiary.json dist/bestiary.ndjson dist/bfrpg.sqlite \
+            dist/diff.json dist/SHA256SUMS dist/schema-bundled.json \
+            /tmp/monsters.tar.gz LICENSE.data ATTRIBUTION.md
+
+      - name: Publish npm
+        working-directory: dist/npm
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --access public
+
+      - name: Build PyPI distribution
+        working-directory: dist/pypi
+        run: uv build
+
+      - name: Publish PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/pypi/dist
