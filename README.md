@@ -163,7 +163,7 @@ Releases are tag-triggered GitHub Actions only (`git tag v<VERSION>`), never
 local builds. Two complete consumers that read the published CDN artifact
 live in `examples/`: [`bestiary-cli`](examples/bestiary-cli) (Node CLI) and
 [`bestiary-web`](examples/bestiary-web) (single-file web viewer with
-sortable/filterable list and detail views).
+sortable/filterable list and detail views — **[live on GitHub Pages](https://blaircurrey.github.io/bfrpg-data/)**).
 
 ## Status and caveats
 

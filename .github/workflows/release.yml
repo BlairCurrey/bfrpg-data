@@ -28,7 +28,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-          registry-url: "https://registry.npmjs.org"
 
       - name: Tag matches VERSION
         run: |
@@ -88,23 +87,41 @@ jobs:
           cd dist && find . -type f ! -name SHA256SUMS ! -path './npm/*' ! -path './pypi/*' \
             -exec sha256sum {} + | sed 's| \./|  |' | sort -k2 > SHA256SUMS
 
-      - name: Create GitHub Release
+      # Idempotent so a failed later step (npm/PyPI) can be fixed and the job
+      # re-run: an existing release gets its notes and assets refreshed
+      # instead of failing the create.
+      - name: Create or update GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           tar -czf /tmp/monsters.tar.gz -C dist monsters
-          gh release create "${GITHUB_REF_NAME}" \
-            --title "bfrpg-data ${GITHUB_REF_NAME}" \
-            --notes-file dist/RELEASE_NOTES.md \
-            dist/bestiary.json dist/bestiary.ndjson dist/bfrpg.sqlite \
-            dist/diff.json dist/SHA256SUMS dist/schema-bundled.json \
-            dist/datapackage.json /tmp/monsters.tar.gz LICENSE.data ATTRIBUTION.md
+          assets=(dist/bestiary.json dist/bestiary.ndjson dist/bfrpg.sqlite
+            dist/diff.json dist/SHA256SUMS dist/schema-bundled.json
+            dist/datapackage.json /tmp/monsters.tar.gz LICENSE.data ATTRIBUTION.md)
+          if gh release view "${GITHUB_REF_NAME}" >/dev/null 2>&1; then
+            gh release edit "${GITHUB_REF_NAME}" \
+              --title "bfrpg-data ${GITHUB_REF_NAME}" \
+              --notes-file dist/RELEASE_NOTES.md
+            gh release upload "${GITHUB_REF_NAME}" --clobber "${assets[@]}"
+          else
+            gh release create "${GITHUB_REF_NAME}" \
+              --title "bfrpg-data ${GITHUB_REF_NAME}" \
+              --notes-file dist/RELEASE_NOTES.md "${assets[@]}"
+          fi
 
-      - name: Publish npm
+      # npm auth is OIDC Trusted Publishing (configured on npmjs.com for this
+      # repo + workflow) — no token, no secret. Requires npm >= 11.5.1, newer
+      # than what Node 22 bundles.
+      - name: Publish npm (trusted publishing)
         working-directory: dist/npm
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --access public
+        run: |
+          npm install -g npm@latest
+          version="$(node -p "require('./package.json').version")"
+          if npm view "bfrpg-data@${version}" version >/dev/null 2>&1; then
+            echo "bfrpg-data@${version} already on npm; skipping (re-run)"
+          else
+            npm publish --access public
+          fi
 
       - name: Build PyPI distribution
         working-directory: dist/pypi
@@ -114,3 +131,4 @@ jobs:
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist/pypi/dist
+          skip-existing: true
