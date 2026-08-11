@@ -1,0 +1,124 @@
+{
+  "id": "nazgorean-spiderwolf",
+  "name": "Nazgorean, Spiderwolf",
+  "sort_name": "nazgorean spiderwolf",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "nazgorean",
+    "name": "Nazgorean"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4**",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 + paralysis",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "+ paralysis"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d4, Lair 2d4",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "320",
+      "value": 320,
+      "note": null
+    }
+  },
+  "description": [
+    "The term Nazgorean refers to any of a group of monstrous otherworldly creatures believed to be from a realm or dimension called Nazgor. Little is known about this realm or its inhabitants, but all that have been encountered so far share a few common traits.",
+    "In general, a being from Nazgor has a grayish cast to its skin, which is usually wet and slimy. It suffers damage when exposed to sunlight and/or dry air. Sunlight alone causes 1d4 points of damage per hour, as does dry air; exposure to both causes 1d8 points of damage per hour unless the being can periodically wet its skin and move into areas of shadow or darkness.",
+    "Nazgoreans are truly alien, so much so that their brains are effectively immune to all forms of sleep, charm, or hold magic. Attempting to read the mind of a Nazgorean (via ESP, for example) causes the character who made the attempt to save vs. Spells or become confused (as the spell) for 2d6 rounds. Those which are apparently sentient cannot learn any normal language, nor is it generally possible for normal characters or creatures to learn their language (if indeed they have one; none have ever been witnessed engaging in any sort of conversation). Finally, they cannot perform magic in any normal way; even magic items that normally work for any character or creature will not function in their hands.",
+    "A Spiderwolf is a species of huge wolf-like monsters having eight legs, six eyes, and no tail. It is hairless, with gray slimy skin. A typical spiderwolf stands 5 feet high at the shoulder and weighs almost 200 pounds. In the wild, this creature travels and hunts in packs.",
+    "A spiderwolf's bite paralyzes; any living creature bitten by a spiderwolf must save vs. Paralyzation or be paralyzed for 1d6 turns. It will then ignore that paralyzed creature and attack another opponent, turning its attention back to any paralyzed victims only after all opposition is quelled."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Nazgorean, Spiderwolf",
+    "variant_label": null,
+    "page": 52,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Nazgorian, Spiderwolf",
+      "Spiderwolf (Nazgorian)"
+    ],
+    "duplicated_in": []
+  }
+}

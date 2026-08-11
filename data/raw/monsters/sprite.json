@@ -1,0 +1,126 @@
+{
+  "id": "sprite",
+  "name": "Sprite",
+  "sort_name": "sprite",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1d4 Hit Points *",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": {
+        "n": 1,
+        "sides": 4
+      },
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 dagger or 1 spell",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or by spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "3d6, Wild 3d6, Lair 5d8",
+      "dungeon": {
+        "n": 3,
+        "sides": 6
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 5,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 4 (with Elf bonuses)",
+      "class_name": "Magic-User",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": "(with Elf bonuses)"
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "S",
+      "types": [
+        "S"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "13",
+      "value": 13,
+      "note": null
+    }
+  },
+  "description": [
+    "Sprites are reclusive fey creatures, looking like tiny elves just a foot tall with dragonfly-like wings. They go out of their way to fight evil and ugliness and to protect their homelands. Sprites fight their opponents with spell-like abilities and pint-sized weaponry. They prefer ambushes and other trickery over direct confrontation.",
+    "Five sprites acting together can cast remove curse, or its reversed form bestow curse, once per day. The latter spell is often used as an attack."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Sprite",
+    "variant_label": null,
+    "page": 119,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Sprite"
+    ],
+    "duplicated_in": []
+  }
+}

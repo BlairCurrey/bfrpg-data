@@ -1,0 +1,119 @@
+{
+  "id": "armorollo",
+  "name": "Armorollo",
+  "sort_name": "armorollo",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 claw",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "claw"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4+3, Wild 1d10+3",
+      "dungeon": {
+        "n": 1,
+        "sides": 4,
+        "mod": 3
+      },
+      "wild": {
+        "n": 1,
+        "sides": 10,
+        "mod": 3
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The Armorollo is most commonly found in the open grassland. When curled up an armorollo resembles a rock, as its top portion is covered in thick rock-colored plates. The armorollo is a pack creature and are never found in groups of less than 4. An armorollo moves by rolling across the ground at high speed, springing open at the last moment to attack with its sharp claws. The armorollo can also emit a large cloud of thick white smoke once per day (filling 30 cubic feet) that serves to conceal its movements. Lastly, the armorollo emits a piercing shriek that helps find its prey by following the echo.",
+    "Multiple armorollos will work together to attack. Some will stop to emit smoke, others will shriek, and the remainder attack through the smoke guided by the shriek. When fighting as a group, armorollos have a +3 attack bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Armorollo",
+    "variant_label": null,
+    "page": 8,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Armorollo"
+    ],
+    "duplicated_in": []
+  }
+}

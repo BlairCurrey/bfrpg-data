@@ -1,0 +1,101 @@
+{
+  "id": "thulid-great-brain",
+  "name": "Thulid, Great Brain",
+  "sort_name": "thulid great brain",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "1'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 1.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 9",
+      "class_name": "Magic-User",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "A Great Brain looks like a monstrous, immobile brain ringed by many dexterous but weak tentacles, which it uses both as manipulators and to drag itself around. The exact relationship of the great brain to thulids is unknown. A great brain does not speak, but if it has need for it, can telepathically communicate with any creature of greater than animal intelligence.",
+    "Although slow and physically weak, a great brain possesses great magical power, and it shares the thulid's ability to use a mental blast with the same effects.",
+    "Up to three times per day, a great brain can attempt to enslave any one living creature within 30 feet, which must save vs. Spells or be utterly dominated by the brain. An enslaved creature obeys the brain’s telepathic commands. Such a creature can attempt a new save vs. Spells every 24 hours to break free, or can be freed by a remove curse spell. The control is also broken if the brain dies or is separated from the slave by more than a mile. A great brain can also teleport once per day with no risk of failure. They can psychically sense living creatures in a 100 foot radius, and can use the following spells at will: charm monster, hold monster, confusion, and telekinesis."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Thulid, Great Brain",
+    "variant_label": null,
+    "page": 75,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Thulid, Great Brain"
+    ],
+    "duplicated_in": []
+  }
+}

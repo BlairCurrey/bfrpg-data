@@ -1,0 +1,119 @@
+{
+  "id": "ogre-mage",
+  "name": "Ogre Mage",
+  "sort_name": "ogre mage",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5+2**",
+      "value": 5,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon (+3 to hit) or spells",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6+3 (large weapon), by weapon +3,or spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6,
+            "mod": 3
+          },
+          "label": "(large weapon), by weapon +3,or spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Lair 1d6",
+      "dungeon": 1,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 6",
+      "class_name": "Magic-User",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "450",
+      "value": 450,
+      "note": null
+    }
+  },
+  "description": [
+    "An Ogre Mage is a humanoid standing between 9 and 10 feet tall, has 1d4 horns, and 2 large tusks. It is highly intelligent and speaks Common and ogrish, among other languages.",
+    "An ogre mage is very strong (18 Strength), granting it +3 to hit and damage with melee weapons.",
+    "An ogre mage may cast fly, invisibility, darkness, and polymorph self at-will (one choice per round) as often as desired. Once per day it can cast charm person and sleep. Also once per day it may produce a special cone of cold which is 60 feet long and 12 feet diameter at the base, inflicting 12d4 points of damage (save vs. Spells for half damage). An ogre magi regenerates 1 hp per round."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ogre Mage",
+    "variant_label": null,
+    "page": 54,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ogre Mage"
+    ],
+    "duplicated_in": []
+  }
+}

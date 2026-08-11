@@ -1,0 +1,112 @@
+{
+  "id": "thunderbird",
+  "name": "Thunderbird",
+  "sort_name": "thunderbird",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5*",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite + lightning",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d8 bite, 5d6 lightning",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d8 bite, 5d6 lightning"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 90'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 90.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "405",
+      "value": 405,
+      "note": null
+    }
+  },
+  "description": [
+    "As rare as giant eagles are, a Thunderbird is even more rare. Equally large as giant eagles, it is about 10 feet tall with a 20 foot wingspan and has coloration that includes various hues of electric-blue. The very air around a thunderbird crackles and sparks with static electricity. A thunderbird is intelligent and often speaks Common along with any local languages.",
+    "A thunderbird typically attacks from a great height, diving earthward at tremendous speed (use charging rules). In addition to the normal attack routine, while diving a bolt of lightning trails the thunderbird, striking its target for 5d6 points of electrical damage. Those within 10 feet of the target take half that damage. The target and those nearby get a save vs. Dragon Breath for half the received damage (i.e. half or one-quarter damage respectively). When it cannot dive, it uses its powerful talons and slashing beak to strike at its target’s head and eyes. Anyone striking a thunderbird with a metallic weapon will take 1d6 points of electrical damage in return (no save). A thunderbird is completely immune to any electrical-based damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Thunderbird",
+    "variant_label": null,
+    "page": 75,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Thunderbird"
+    ],
+    "duplicated_in": []
+  }
+}

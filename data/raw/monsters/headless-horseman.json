@@ -1,0 +1,107 @@
+{
+  "id": "headless-horseman",
+  "name": "Headless Horseman",
+  "sort_name": "headless horseman",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "According to armor worn",
+      "value": null,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "According to armor worn"
+    },
+    "hit_dice": {
+      "raw": "7+**",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "+"
+    },
+    "attacks": {
+      "raw": "1 weapon (also see Mount)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 or by weapon (also see Mount)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "or by weapon (also see Mount)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' (also see Mount)",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(also see Mount)"
+    },
+    "no_appearing": {
+      "raw": "1 (plus Mount)",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "1 (plus Mount)"
+    },
+    "save_as": {
+      "raw": "Fighter: 7+",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": "+"
+    },
+    "morale": {
+      "raw": "special",
+      "value": null,
+      "note": "special"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "800+ (plus XP of Mount)",
+      "value": 800,
+      "note": "+ (plus XP of Mount)"
+    }
+  },
+  "description": [
+    "A Headless Horseman is a powerful undead warrior. A headless horseman appears in knightly garb, similar to what it wore in life. Of course, as the name indicates it is headless, but a jack-o-lantern, helmet, or other decoration could be worn above the neck. Upon sighting a headless horseman, characters of less than 5th level must save vs. Spells or be stricken with fear, running away until out of sight.",
+    "Each headless horseman is a Fighter with a level equivalent to its HD, and attacks appropriately. The headless horseman can be Turned by Clerics (as a vampire, but roll at -4). As with all undead, it is immune to sleep, charm, and hold spells, as well as cold, acid, poison, and electricity.",
+    "A headless horseman is always accompanied by its mount, usually an undead (skeleton or zombie) warhorse or similar creature. Occasionally, a more powerful mount might accompany a higher-level headless horseman, perhaps even an undead dragon. This undead mount is fearless and can only be Turned if the headless horseman itself is successfully Turned first."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Headless Horseman",
+    "variant_label": null,
+    "page": 37,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Headless Horseman"
+    ],
+    "duplicated_in": []
+  }
+}

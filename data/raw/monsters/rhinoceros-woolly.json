@@ -1,0 +1,113 @@
+{
+  "id": "rhinoceros-woolly",
+  "name": "Rhinoceros, Woolly",
+  "sort_name": "rhinoceros woolly",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "rhinoceros",
+    "name": "Rhinoceros"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12 (+10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 10,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 butt or 1 trample",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8 or 2d12",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "or 2d12"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d8",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 8
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,875",
+      "value": 1875,
+      "note": null
+    }
+  },
+  "description": [
+    "The rhinoceros is infamous for its bad temper and willingness to charge intruders.",
+    "The statistics presented here are based on the African black rhino, which is 6 to 14 feet long, 3 to 6 feet high at the shoulder, and weighs up to 6,000 pounds. These statistics can describe any herbivore of similar size and similar natural weapons (antlers, horns, tusks, or the like).",
+    "The woolly rhinoceros is a prehistoric beast with long fur, found in primitive “lost world” areas in colder territories. They behave much as the black rhino does."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Rhinoceros",
+    "variant_label": "Woolly",
+    "page": 111,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Rhinoceros, Woolly"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "cockroach-giant",
+  "name": "Cockroach, Giant",
+  "sort_name": "cockroach giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "cockroach-giant-and-balroach",
+    "name": "Cockroach, Giant, and Balroach"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 2d4, Lair 2d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1*",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "*"
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Cockroach is a massive and particularly disgusting version of the common cockroach. It can reach up to 2 feet in length (not including antennae) and weighs about 40 pounds. A giant cockroach feeds on decomposing material and will defend its nest and territory. While a giant cockroach saves as a 1st-level Fighter in most situations, it saves as a 10th-level Cleric vs. Poison, and is immune to most disease-based attacks.",
+    "The dreaded Balroach is a variety of giant cockroach larger than a horse. While it is an omnivore and scavenger rather than a predator, it will also fiercely defend its lair.",
+    "The balroach is immune to all poisons, diseases, or similar types of afflictions. Besides its powerful mandibulae, its disgusting appearance and horrible smell offers itself protection; any being that comes within 20 feet of a balroach must save vs. Poison or suffer from a severe nausea, causing a -4 penalty to all attack rolls, saving throws and ability checks, and a -20% penalty to all Thief abilities."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Cockroach, Giant, and Balroach",
+    "variant_label": "Giant",
+    "page": 19,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Cockroach, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

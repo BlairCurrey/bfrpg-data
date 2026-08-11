@@ -1,0 +1,115 @@
+{
+  "id": "tree-fox",
+  "name": "Tree-Fox",
+  "sort_name": "tree fox",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 claw, 1d4 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "claw, 1d4 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Climb 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "climb",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The feral Tree-Fox is a rather squirrel-like mammal in overall shape, though substantially larger. They are not actually related to squirrels, but more closely to that of foxes or other canines. There is a wide variety of tree-fox coloration and overall appearance. Their claws are used for climbing and make for effective attacks as well. Tree-foxes will form small packs to improve their hunting effectiveness. They are sometimes domesticated by forest dwellers for use as guardians or pets.",
+    "Some tree-fox breeds are so large as to have 2 or more hit dice and stronger attacks, and these varieties appear more wolf-like, so much as to be called \"tree-wolves\". Thankfully they are quite rare."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Tree-Fox",
+    "variant_label": null,
+    "page": 76,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Tree-Fox"
+    ],
+    "duplicated_in": []
+  }
+}

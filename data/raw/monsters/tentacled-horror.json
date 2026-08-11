@@ -1,0 +1,107 @@
+{
+  "id": "tentacled-horror",
+  "name": "Tentacled Horror",
+  "sort_name": "tentacled horror",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10+20* (AB +9)",
+      "value": 10,
+      "modifier": 20,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +9)"
+    },
+    "attacks": {
+      "raw": "5 tentacles + crush",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6(x5) + 3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "(x5) + 3d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "A Tentacled Horror is roughly 50 feet in diameter and is composed of hundreds of thick wriggling tentacles. It has no discernible body beyond the mass of pseudopods and moves by undulating across the ground. It speaks no languages.",
+    "A tentacled horror lacks subtlety in combat, simply moving in and flailing away with its numerous tentacles. A successful hit with three or more tentacles indicates a crush attack for an additional 3d6 points of damage. Those who witness a tentacle horror for the first time must make a save vs. Spells or flee in stark terror for 1d20 rounds.",
+    "A tentacled horror is incredibly resilient; non-magical weapons only deal 1 point of damage, while magic weapons, fire, electricity, and acid only deal half damage. It is immune to sleep, charm, and hold spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Tentacled Horror",
+    "variant_label": null,
+    "page": 73,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Tentacled Horror"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "boglin",
+  "name": "Boglin",
+  "sort_name": "boglin",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1* to 5*",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 1,
+        "max": 5
+      },
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon or spell",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon or spell"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon, or per spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon, or per spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4 (see below)",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "1d4 (see below)"
+    },
+    "save_as": {
+      "raw": "Magic-User: 2 to 10 (see below)",
+      "class_name": "Magic-User",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": "to 10 (see below)"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "R",
+      "types": [
+        "R"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1 HD 37; 2 HD 100; 3 HD 175;4 HD 280; 5 HD 405",
+      "value": 1,
+      "note": "HD 37; 2 HD 100; 3 HD 175;4 HD 280; 5 HD 405"
+    }
+  },
+  "description": [
+    "Occasionally a goblin is born different, developing a bluish tint to its skin during its childhood; such a creature is called a Boglin. An adult boglin has the abilities of a Magic-user of a level equal to twice the monster's hit dice. In any given goblin lair, there is a 10% chance that 1d4 boglins are present. Larger goblin societies, such as a goblin city or major fortress, will almost always have at least 1d4 boglins. They are almost never encountered alone.",
+    "A boglin receives a bonus of +4 on saves vs. any sort of magic."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Boglin",
+    "variant_label": null,
+    "page": 13,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Boglin"
+    ],
+    "duplicated_in": []
+  }
+}

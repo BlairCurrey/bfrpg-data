@@ -1,0 +1,133 @@
+{
+  "id": "linnorm",
+  "name": "Linnorm",
+  "sort_name": "linnorm",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7**",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite/2 claws or breath",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        },
+        {
+          "count": 2,
+          "label": "claws or breath"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8+poison/1d10/1d10 or breath",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "+poison"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "or breath"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "A Linnorm, like a wyvern, is distantly related to a dragon. A linnorm resembles a large, horned snake with a pair of clawed forelimbs. A linnorm can breathe an 80-foot long, 30-foot wide cloud of fetid gas, much like a dragon's breath, for 7d8 points of damage. The bite of the linnorm is poisonous; those bitten must save vs. Poison or die. A linnorm is immune to all poisons."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Linnorm",
+    "variant_label": null,
+    "page": 47,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Linnorm"
+    ],
+    "duplicated_in": []
+  }
+}

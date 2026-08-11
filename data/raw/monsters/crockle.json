@@ -1,0 +1,119 @@
+{
+  "id": "crockle",
+  "name": "Crockle",
+  "sort_name": "crockle",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or grapple",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite or grapple"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8 bite, 1d10 initial strike, 1d6 per round unless save vs.Death Ray to break grapple",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "bite, 1d10 initial strike, 1d6 per round unless save vs.Death Ray to break grapple"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "5' Swim 50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 5.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A Crockle is a crocodile-like creature that lives near water and can grow up to 30 feet long. A crockle attacks creatures near the water by jumping out and grabbing it. If a creature strays within 20 feet of the edge of a crockle's body of water, it will leap out and grapple it, dealing 1d10 damage (save vs. Death Ray to avoid). On successive rounds a save must be made or the grappled creature takes an additional 1d6 damage and is dragged towards the water. A creature dragged into the water may still make a save, but at a -2 as it is harder to escape underwater. The victim also takes drowning damage until it dies or escapes."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Crockle",
+    "variant_label": null,
+    "page": 18,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Crockle"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "nazgorean-gray-render",
+  "name": "Nazgorean, Gray Render",
+  "sort_name": "nazgorean gray render",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "nazgorean",
+    "name": "Nazgorean"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10 (AB +9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +9)"
+    },
+    "attacks": {
+      "raw": "2 claws / 1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6/2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,300",
+      "value": 1300,
+      "note": null
+    }
+  },
+  "description": [
+    "The term Nazgorean refers to any of a group of monstrous otherworldly creatures believed to be from a realm or dimension called Nazgor. Little is known about this realm or its inhabitants, but all that have been encountered so far share a few common traits.",
+    "In general, a being from Nazgor has a grayish cast to its skin, which is usually wet and slimy. It suffers damage when exposed to sunlight and/or dry air. Sunlight alone causes 1d4 points of damage per hour, as does dry air; exposure to both causes 1d8 points of damage per hour unless the being can periodically wet its skin and move into areas of shadow or darkness.",
+    "Nazgoreans are truly alien, so much so that their brains are effectively immune to all forms of sleep, charm, or hold magic. Attempting to read the mind of a Nazgorean (via ESP, for example) causes the character who made the attempt to save vs. Spells or become confused (as the spell) for 2d6 rounds. Those which are apparently sentient cannot learn any normal language, nor is it generally possible for normal characters or creatures to learn their language (if indeed they have one; none have ever been witnessed engaging in any sort of conversation). Finally, they cannot perform magic in any normal way; even magic items that normally work for any character or creature will not function in their hands.",
+    "A Gray Render stands about 9 feet tall in spite of its hunched posture and is about 4 feet wide, weighing about 4,000 pounds. It has a very amphibian, toad-like look, and is gray in color. Its forelimbs are rather small compared to its body, but have viciously sharp claws. A gray render has no eyes; instead, it depends on sound to locate prey (treat as 90 foot Darkvision). Thus, a silent opponent is as good as invisible to the monster. A gray render is never found in groups. When hunting, it hides and waits for prey to wander close.",
+    "A gray render that successfully bites establishes a hold, tearing the flesh for 2d6 points of damage each round until it or its prey is dead. Its jaws are so powerful that it is effectively impossible to break the hold through strength alone."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Nazgorean, Gray Render",
+    "variant_label": null,
+    "page": 51,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Nazgorian, Gray Render",
+      "Gray Render (Nazgorian)"
+    ],
+    "duplicated_in": []
+  }
+}

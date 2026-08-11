@@ -1,0 +1,119 @@
+{
+  "id": "infernal-imp",
+  "name": "Infernal, Imp",
+  "sort_name": "infernal imp",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19†",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tail stinger",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "tail stinger"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Cleric: 2",
+      "class_name": "Cleric",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "An Imp is a diminutive, dark, bat-winged humanoid standing about 2 feet tall with a dagger-like tail stinger. It is able to change at-will into the form of a massive spider, raven, or giant rat, all with a devilish look. In all forms the imp has Darkvision with a range of 60 feet.",
+    "In its natural form, an imp attacks with its poisonous stinger; those struck must save vs. Poison or die suffering tremendous pain. In its other forms (see the relevant monster entry), it cannot use its poison attack. In addition to physical attacks, an imp has several magical qualities available in any of its forms. It can detect magic at-will, become invisible at-will, and once per day can charm person (as a 7th-level caster).",
+    "An imp is immune to poison, cold, fire, and electrical attacks. Silver or magical weapons, or spells, are required to strike an imp. So long as it has at least 1 hp remaining, it regenerates 1 hp each round; if reduced below 1 hp an imp will die like any other creature. An imp has a bonus of +4 on all saving throws against magic (including wands)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Infernal, Imp*",
+    "variant_label": null,
+    "page": 40,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Infernal, Imp",
+      "Imp (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

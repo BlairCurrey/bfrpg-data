@@ -1,0 +1,116 @@
+{
+  "id": "wolpertinger",
+  "name": "Wolpertinger",
+  "sort_name": "wolpertinger",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or 1 charge",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 claw, 1d4 bite, 2d4 charge",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "claw, 1d4 bite, 2d4 charge"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special",
+      "types": null,
+      "note": "Special"
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "A Wolpertinger is a winged hybrid creature, usually incorporating features of rabbits, deer, squirrels, and wolves. Sometimes small wolpertingers are encountered that pose little danger; however, larger specimens about the size of a large dog or wolf may be found, and these larger individuals are what is being described here. A wolpertinger has wickedly-sharp fangs, claws, and antlers that may be used to attack. The antlers are only used when charging (following normal charging rules for double damage), and then it will attack with claws and biting after such a charge.",
+    "Sometimes fey of the more wicked variety will utilize wolpertingers as mounts, otherwise groups of wolpertingers are usually encountered deep within densely-forested regions. A wolpertinger flies rather slow and clumsily, with flight being used primarily for short distances to get over impassable terrain; arial encounters would therefore be rather rare.",
+    "A wolpertinger's pelt is similar to high-quality rabbit or mink fur, but due to its rarity commands a price of over 100 gp just for the rough pelt. Worked fur garments are therefore even more valuable. Its antlers are often worked into objects such as knife handles or even as embellishments on bier steins."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Wolpertinger",
+    "variant_label": null,
+    "page": 81,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Wolpertinger"
+    ],
+    "duplicated_in": []
+  }
+}

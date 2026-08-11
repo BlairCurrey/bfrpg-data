@@ -1,0 +1,152 @@
+{
+  "id": "guard-fern",
+  "name": "Guard Fern",
+  "sort_name": "guard fern",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "3 thorn / 1 acid / 1 leaves",
+      "parsed": [
+        {
+          "count": 3,
+          "label": "thorn"
+        },
+        {
+          "count": 1,
+          "label": "acid"
+        },
+        {
+          "count": 1,
+          "label": "leaves"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/1d4/3d8/1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 3,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "0' (immobile)",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 0.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(immobile)"
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "A Guard Fern is a huge, bushy plant. It is typically cultivated and placed to guard narrow features, such as a hallway or gap in a wall. Guard ferns are immune to acids, and have a fire-retardant structure that reduces all fire-based damage by half (a successful saving throw means it takes no damage).",
+    "The guard fern is immobile but can attack in all directions. It reacts to any vibration and heat sources.",
+    "It has three attacks that intensify as targets move closer. At sixty to thirty feet, it can fire a spray of large, sharp thorns, each dealing 1d4 points of damage; each human-sized person might be hit by 1d4 thorns. At five to thirty feet, it sprays a shower of acid, dealing 3d8 points of damage with a save vs. Dragon Breath reducing damage by half. It can perform both of these attacks three times in any direction before it must grow more thorns or replenish the acid, regaining one attack in each category each day. Finally, it can lash out with sharp leaves at a single creature within five feet, dealing 1d8 points of damage on a hit.",
+    "Even if chopped to bits, a guard fern will grow back in 1d6+4 weeks. Only burning one or digging up the roots will kill it for good."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Guard Fern",
+    "variant_label": null,
+    "page": 36,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Guard Fern"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "bone-chimera",
+  "name": "Bone Chimera",
+  "sort_name": "bone chimera",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 (special, see below)",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(special, see below)"
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 bites, 2 claws or 2 tails",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 bite,1d6 claw, 1d10 tail",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "bite,1d6 claw, 1d10 tail"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60’",
+      "modes": null,
+      "note": "60’"
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bone Chimera is an abominable undead monster composed of the skeletons of several different species. It has two heads, five legs (all of different lengths), and a pair of tails. In spite of this odd arrangement it is an effective combatant, able to swiftly move about the battlefield and fight fiercely. One can attack opponents in front with its bites and claws, while assaulting opponents behind with its tails; however, it cannot attack a single opponent with its bite and claws and its tails.",
+    "Bone chimeras are immune to sleep, charm, and hold magic (as are all undead monsters), and like normal animated skeletons they suffer half damage from edged weapons and one point only (plus any magical bonus) from small missile weapons like arrows or sling stones. They may be Turned as if ghouls."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bone Chimera",
+    "variant_label": null,
+    "page": 13,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bone Chimera"
+    ],
+    "duplicated_in": []
+  }
+}

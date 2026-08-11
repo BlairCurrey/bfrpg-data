@@ -1,0 +1,111 @@
+{
+  "id": "illusion-trapper",
+  "name": "Illusion Trapper",
+  "sort_name": "illusion trapper",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "5d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 5,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None (see below)",
+      "types": null,
+      "note": "None (see below)"
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "The Illusion Trapper is a very proficient hunter. It digs a 40 foot diameter funnel-shaped pit and casts hallucinatory terrain to match the surrounding terrain. Creatures that come near the pit must save vs. Paralysis each round they remain in the area or slip on the loose soil and fall to the bottom. The illusion trapper attacks from its covering with its large mandibles, and on a successful hit attaches to the target. It will not open its mandibles until it or its prey is dead. Any creature bitten by the illusion trapper must save vs. Poison or be paralyzed for 3d6 rounds. Paralyzed creatures automatically take 5d4 points of damage each round that it remains in the trapper's grip.",
+    "While it does not keep any treasure itself, there is a chance of items left behind from previous victims."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Illusion Trapper",
+    "variant_label": null,
+    "page": 39,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Illusion Trapper"
+    ],
+    "duplicated_in": []
+  }
+}

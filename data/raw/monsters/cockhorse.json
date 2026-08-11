@@ -1,0 +1,111 @@
+{
+  "id": "cockhorse",
+  "name": "Cockhorse",
+  "sort_name": "cockhorse",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 peck",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d8 peck",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d8 peck"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d6, Lair 4d8",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "A Cockhorse is a domesticated creature that is a magical combination of a horse and chicken. It has the body and front legs of a horse, with the back legs, tail, and head of a chicken. Due to being half-chicken these creatures are not very bright and overly trusting. It will only harm others if attacked. It can carry 400 pounds as a light load and 750 as a heavy load."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Cockhorse",
+    "variant_label": null,
+    "page": 17,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Cockhorse"
+    ],
+    "duplicated_in": []
+  }
+}

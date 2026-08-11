@@ -1,0 +1,226 @@
+{
+  "id": "geminate-serpent-pleasant",
+  "name": "Geminate Serpent, Pleasant",
+  "sort_name": "geminate serpent pleasant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "geminate-serpent",
+    "name": "Geminate Serpent"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "22",
+      "value": 22,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10** (+9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 bite or 1 breath or 1 constrict*",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d8 bite, breath, 1d6 constrict*",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 8
+          },
+          "label": "bite, breath, 1d6 constrict*"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50’",
+      "modes": null,
+      "note": "50’"
+    },
+    "no_appearing": {
+      "raw": "Lair 1d3+1",
+      "dungeon": null,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 3,
+        "mod": 1
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10 (As Hit Dice)",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": true,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H+K",
+      "types": null,
+      "note": "H+K"
+    },
+    "xp": {
+      "raw": "1,480",
+      "value": 1480,
+      "note": null
+    }
+  },
+  "description": [
+    "A Geminate Serpent is a very long, double-headed snake. Its heads are similar to those of a dragon; the two are commonly mistaken if the whole creature is not seen. These creatures are of Elvish origin and live just as long if not longer. Similarly to many other creatures that live a long time, a geminate serpent can be categorized based on its age, ranging from 1 to 7.",
+    "A geminate serpent uses its long body to restrain its victims in combat; it can carry and crush one creature per 20 feet of its body length. Creatures crushed take subduing damage, and are taken to its lair unconscious for the young to meet. Creatures that are caught have their armor, weapons, and shiny or dangerous-looking items removed, such as books from robed fellows. These items are then stored in the serpent’s treasure pile. Creatures caught are kept in a hole that is as deep as half the parents’ length. Once every two days a creature is removed to fight the child by itself under the supervision of the parent. Those who are winning will be dropped back into the hole with the others, or eaten if none have been eaten or killed by the child within 3 days.",
+    "Geminate serpents live to breed and will always have a child in its lair. An adult female of this species will take care of its young until they are in their second or third stage of age categorization. During this time the parents will take turns hunting for food, bringing back unconscious creatures if possible. If there is only one parent the child will accompany them on hunts for non-intelligent creatures. If a geminate serpent is with its young it will have a morale of 12 and will never leave its side, even if it means its own death.",
+    "Each geminate serpent may use its breath weapon as many times a day as its hit dice. It may however only use its breath weapon every other round. It can use a non-empowered version (basically just fog) for use as cover as often as it likes. Breath from geminate serpents has unusual effects, and will affect those with hit dice less than or equal to its own hit dice unless otherwise stated, or a save vs. Dragon Breath is made; creatures with at least five hit dice less than the hit dice of the Serpent do not get a save. The breaths will stay in the area until the number of turns equal to the age category of the serpent has passed. The breath weapons are long lines emitting from the mouth of the serpent with the specified lengths and widths. Each geminate serpent is immune to its own breath weapon, as well as all spells or poisons that replicate that particular effect.",
+    "All geminate serpents speak their own language, Serpentine; in addition, one has a chance of knowing Elvish dependent on its age category, as specified in the tables below for each type.",
+    "A Pleasant Geminate Serpent is a cruel being with the unique ability to hide in plain sight; any victim that looks upon this creature can see it and are usually overcome with fear until the victim looks away. A victim that looks away will not remember seeing the creature, or that it even exists. The pleasant geminate serpent then simply slithers up to its prey and picks them up. The breath weapon has a similar effect and will wipe the memories of all creatures caught for the length of time specified in the table below; the breath also fills the minds of those affected with pleasant memories of time forgotten. Any victim who successfully saves against the breath weapon twice becomes immune to it."
+  ],
+  "tables": [
+    {
+      "title": "Pleasant Geminate Serpent Age Table",
+      "rows": [
+        [
+          "Age Category",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        [
+          "Length",
+          "50’",
+          "60’",
+          "70’",
+          "80’",
+          "80’",
+          "90’",
+          "100’"
+        ],
+        [
+          "Hit Dice",
+          "8",
+          "9",
+          "10",
+          "10",
+          "11",
+          "11",
+          "12"
+        ],
+        [
+          "Attack Bonus",
+          "+8",
+          "+8",
+          "+9",
+          "+9",
+          "+10",
+          "+10",
+          "+11"
+        ],
+        [
+          "Breath Type",
+          "Forget",
+          "Forget",
+          "Forget",
+          "Forget",
+          "Forget",
+          "Forget",
+          "Forget"
+        ],
+        [
+          "Length",
+          "-",
+          "30’",
+          "40’",
+          "40’",
+          "50’",
+          "60’",
+          "60’"
+        ],
+        [
+          "Width",
+          "-",
+          "20’",
+          "20’",
+          "30’",
+          "30’",
+          "40’",
+          "50’"
+        ],
+        [
+          "Time (Turns)",
+          "-",
+          "½",
+          "1",
+          "1",
+          "1½",
+          "2",
+          "2"
+        ],
+        [
+          "Bite",
+          "2d8",
+          "2d10",
+          "5d4",
+          "3d8",
+          "3d8",
+          "4d6",
+          "5d6"
+        ],
+        [
+          "Constrict",
+          "3d4",
+          "3d4",
+          "2d8",
+          "3d6",
+          "3d6",
+          "3d8",
+          "4d6"
+        ],
+        [
+          "Talk",
+          "5%",
+          "30%",
+          "40%",
+          "50%",
+          "60%",
+          "70%",
+          "75%"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Geminate Serpent, Pleasant",
+    "variant_label": null,
+    "page": 34,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Geminate Serpent, Pleasant"
+    ],
+    "duplicated_in": []
+  }
+}

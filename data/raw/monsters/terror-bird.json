@@ -1,0 +1,116 @@
+{
+  "id": "terror-bird",
+  "name": "Terror Bird",
+  "sort_name": "terror bird",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6, Lair 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "A Terror Bird is a flightless prehistoric bird. It weighs around 800 pounds and is armed with a massive beak; it is for this reason that it is often called an \"axe beak”. It hunts in small packs, and aggressively pursues weaker prey."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Terror Bird",
+    "variant_label": null,
+    "page": 74,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Terror Bird"
+    ],
+    "duplicated_in": []
+  }
+}

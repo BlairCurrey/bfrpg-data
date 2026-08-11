@@ -1,0 +1,123 @@
+{
+  "id": "wolf-dire",
+  "name": "Wolf, Dire",
+  "sort_name": "wolf dire",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "wolf",
+    "name": "Wolf"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4,Wild 2d4,Lair 2d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "Wolves are pack hunters known for their persistence and cunning. They prefer to surround and flank a foe when they can.",
+    "Dire wolves are efficient pack hunters that will kill anything they can catch. Dire wolves are generally mottled gray or black, about 9 feet long and weighing some 800 pounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Wolf",
+    "variant_label": "Dire",
+    "page": 127,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Wolf, Dire"
+    ],
+    "duplicated_in": []
+  }
+}

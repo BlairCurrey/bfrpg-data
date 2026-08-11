@@ -1,0 +1,104 @@
+{
+  "id": "green-slime",
+  "name": "Green Slime",
+  "sort_name": "green slime",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "hit only by fire or cold",
+      "value": null,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "hit only by fire or cold"
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 special",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "special"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "1'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 1.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "Green slime devours flesh and organic materials on contact and is even capable of dissolving metal given enough time. Bright green, wet, and sticky, it clings to walls, floors, and ceilings in patches, reproducing as it consumes organic matter. It drops from walls and ceilings when it detects movement (and possible food) below. Green slime cannot grow in sunlight; even the indirect sunlight of a dense forest will stunt it and prevent it from spreading, and direct sunlight will kill green slime outright within a turn.",
+    "On the first round of contact, the slime can be scraped off a creature (most likely destroying the scraping device), but after that it must be frozen, burned, or cut away (dealing the same damage to both the victim and the slime). A cure disease spell will destroy a patch of green slime. It does not harm stone or enchanted metal, but can dissolve normal metal or enchanted wood in a turn and normal wood in 2d4 rounds.",
+    "If not destroyed or scraped off within 6+1d4 rounds, the victim will be completely transformed into green slime; such a character or creature cannot be retrieved by any magic short of a wish."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Green Slime*",
+    "variant_label": null,
+    "page": 94,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Green Slime"
+    ],
+    "duplicated_in": []
+  }
+}

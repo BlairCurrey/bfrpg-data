@@ -1,0 +1,126 @@
+{
+  "id": "ape-carnivorous",
+  "name": "Ape, Carnivorous",
+  "sort_name": "ape carnivorous",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 2d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "These powerful creatures resemble gorillas but are far more aggressive; though they are actually omnivores, they prefer meat, and they kill and eat anything they can catch. An adult male carnivorous ape is 5-1/2 to 6 feet tall and weighs 300 to 400 pounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Ape, Carnivorous",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Ape, Carnivorous"
+    ],
+    "duplicated_in": []
+  }
+}

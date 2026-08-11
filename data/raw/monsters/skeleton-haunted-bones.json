@@ -1,0 +1,117 @@
+{
+  "id": "skeleton-haunted-bones",
+  "name": "Skeleton, Haunted Bones",
+  "sort_name": "skeleton haunted bones",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (see below)",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(see below)"
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "punch or weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 2d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "A Haunted Bones is the undead skeletal remains of a fallen warrior possessed by a malicious spirit. Unlike an ordinary mindless skeleton, a haunted bones is controlled by a malevolent intelligence residing within it. It appears as a skeleton clad in the armor and rotten clothes from its former life, moving with an unearthly speed and precision and fighting with deadly skill.",
+    "Like an ordinary skeleton, it takes only half damage from edged weapons, and only a single point from arrows, bolts, and sling stones (plus any magical bonus). As with all undead, it can be Turned by a Cleric (as a ghoul), and is immune to sleep, charm, and hold spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Skeleton, Haunted Bones",
+    "variant_label": null,
+    "page": 68,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Skeleton, Haunted Bones"
+    ],
+    "duplicated_in": []
+  }
+}

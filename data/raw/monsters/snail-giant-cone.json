@@ -1,0 +1,119 @@
+{
+  "id": "snail-giant-cone",
+  "name": "Snail, Giant Cone",
+  "sort_name": "snail giant cone",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 dart",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "dart"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + paralysis",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ paralysis"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Wild 1d3, Lair 1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Cone Snail is extremely well-camouflaged and highly toxic. It has a natural long and narrow hypodermic tube (a modified tooth) to inject poison, and can launch it up to 20 feet. Stricken victims must save vs. Poison or be paralyzed for 2d6 hours. It swallows prey whole once succumbed. Each snail has but a single tooth to launch, and if this attack is not successful, the creature will retreat inside its shell. This gives it a bonus of +6 to its AC. The snail will then simply wait for any enemy combatants to give up and leave. A giant cone snail generally will not attack groups of creatures which outnumber it, but may lay in wait for a single opponent to become isolated and thus vulnerable."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Snail, Giant Cone",
+    "variant_label": null,
+    "page": 69,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Snail, Giant Cone"
+    ],
+    "duplicated_in": []
+  }
+}

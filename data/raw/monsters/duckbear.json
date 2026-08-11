@@ -1,0 +1,113 @@
+{
+  "id": "duckbear",
+  "name": "Duckbear",
+  "sort_name": "duckbear",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 peck, 1 hug",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 claw, 1d10 peck, 3d6 hug",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "claw, 1d10 peck, 3d6 hug"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4, Lair 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "Contrary to its name, a Duckbear is not a bear with features of a duck. Rather, a duckbear has the body of a bear with the head of a pigeon. Its whole body is covered with dull gray feathers with a band of shiny colorful feathers around its neck. Both male and female duckbears stand around 9 feet tall and weigh up to 1,600 pounds. A duckbear, much like its pigeon counterpart, is fairly stupid and only attacks an intruder encroaching on its lair or if attacked first. If a group of duckbears outnumber their opponents their morale is boosted to 12."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Duckbear",
+    "variant_label": null,
+    "page": 27,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Duckbear"
+    ],
+    "duplicated_in": []
+  }
+}

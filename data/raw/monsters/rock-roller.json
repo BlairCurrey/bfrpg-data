@@ -1,0 +1,110 @@
+{
+  "id": "rock-roller",
+  "name": "Rock Roller",
+  "sort_name": "rock roller",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 bite, 1d6 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "bite, 1d6 + special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "180' (60')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 180.0,
+          "encounter_feet": 60.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "Rock Rollers are creatures that resemble living boulders. They are mostly mouth with jewel-like eyes and are about the size of a full-grown human.",
+    "A rock roller hunts by hiding itself high on a cliff or wall and then rolling down at its intended prey. After a successful hit the victim must make a Dexterity check; on a failed check the victim is knocked to the ground and winded, and must spend the next round to stand up and catch their breath. The victim cannot move nor attack that round.",
+    "A rock roller is immune to any form of charm magic."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Rock Roller",
+    "variant_label": null,
+    "page": 64,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Rock Roller"
+    ],
+    "duplicated_in": []
+  }
+}

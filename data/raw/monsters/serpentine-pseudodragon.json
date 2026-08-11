@@ -1,0 +1,115 @@
+{
+  "id": "serpentine-pseudodragon",
+  "name": "Serpentine Pseudodragon",
+  "sort_name": "serpentine pseudodragon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 50’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Fly 50’"
+    },
+    "no_appearing": {
+      "raw": "1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "The Serpentine Pseudodragon is a small reptilian creature with several prominent dragon-like features, including wings, horns, claws, a crest of spikes down its spine, and a near-human level of intelligence. Unlike the more common pseudodragon, this variety has but a single pair of legs. Its neck and torso can each stretch up to a foot long and the 4 foot long tail is often patterned and tapers to an end. It can communicate with nearby humanoids through limited telepathy, expressing emotions and general concepts. It can mimic a wide range of calls of other creatures, needing only to hear them a few times to learn.",
+    "The serpentine pseudodragon is a very gentle animal despite its highly lethal bite (save vs. Poison or die), normally striking only in self-defense. A serpentine pseudodragon feeds primarily on mice and small insects and is nocturnal. A serpentine pseudodragon prefers to inhabit warm and humid climates such as tropical rain forests and jungles, as its normal coloration, which varies anywhere between emerald green and bright red, allows it to camouflage itself best among the wide variety of life that such climates normally teem with. A serpentine pseudodragon is highly valued by wizards and collectors as it is quite rare, and while lethal in a standard dose, its poison can also be used as a strong painkiller and has some potent hallucinogenic properties.",
+    "Some subspecies of the serpentine pseudodragon are coated in colorful feathers with intricate patterns that rival even the brightest of birds of paradise. These subspecies possess limited speech and are known to be mischievous to the point of being almost unmanageable. Many prefer to live among humanoids in tropical areas, and they can be seen around the world as exotic pets for wealthy sailors and bountiful pirates. The feathered variety lack their more reptilian kin's poisonous bite but make up for it with the ability to spit its saliva up to 40 feet, causing paralysis for an hour upon a failed save vs. Paralysis."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Serpentine Pseudodragon",
+    "variant_label": null,
+    "page": 67,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Serpentine Pseudodragon"
+    ],
+    "duplicated_in": []
+  }
+}

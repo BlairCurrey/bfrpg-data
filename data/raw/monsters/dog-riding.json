@@ -1,0 +1,115 @@
+{
+  "id": "dog-riding",
+  "name": "Dog, Riding",
+  "sort_name": "dog riding",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "dog",
+    "name": "Dog"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4+1 + hold",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 1
+          },
+          "label": "+ hold"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "domestic only",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "domestic only"
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "Normal dogs include most medium and large breeds, including wild dogs. After biting an opponent, a dog can hold on, doing 1d4 damage automatically every round, until killed or until the victim spends an attack breaking free (which requires a save vs. Death Ray, adjusted by the character's Strength bonus).",
+    "Riding dogs are a large breed, used primarily by Halflings for transport. They may be trained for war, and equipped with barding to improve their Armor Class. They can maintain a hold in the same way that normal dogs do. A light load for a riding dog is up to 150 pounds; a heavy load, up to 300 pounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Dog",
+    "variant_label": "Riding",
+    "page": 69,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Dog, Riding"
+    ],
+    "duplicated_in": []
+  }
+}

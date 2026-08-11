@@ -1,0 +1,109 @@
+{
+  "id": "tyrannobeak",
+  "name": "Tyrannobeak",
+  "sort_name": "tyrannobeak",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "23",
+      "value": 23,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "18 (AB +12)",
+      "value": 18,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +12)"
+    },
+    "attacks": {
+      "raw": "2 claws, 1 beak",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8 claw, 4d6 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "claw, 4d6 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' (10') Leap 10’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": "Leap 10’"
+    },
+    "no_appearing": {
+      "raw": "Wild 1d3",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 18",
+      "class_name": "Fighter",
+      "level": 18,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "4,000",
+      "value": 4000,
+      "note": null
+    }
+  },
+  "description": [
+    "The Tyrannobeak is a massive member of the terror-bird family (Phorusrhacidae) of bipedal flightless birds. Despite its enormous size (20-foot height and 5-ton weight), a tyrannobeak is a swift runner and can leap prodigiously. The tyrannobeak is a top-level predator, able to take down the largest of prey. When possible, a tyrannobeak typically first attacks by leaping (counts as a charge attack) with both claws and a bite, but once properly in melee can only make one claw attack per round in addition to a bite. If the tyrannobeak is actively chasing a fleeing opponent, then it can only manage biting attack.",
+    "When two tyrannobeaks are encountered it will be a mated pair. If a third is present, then it will be an immature individual (roll d% and apply to HD and attacks, rounding as necessary). While several eggs are laid, the young aggressively attack each other until only the dominant alpha remains. The adults protect and instruct this alpha youth until it reaches adulthood."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Tyrannobeak",
+    "variant_label": null,
+    "page": 78,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Tyrannobeak"
+    ],
+    "duplicated_in": []
+  }
+}

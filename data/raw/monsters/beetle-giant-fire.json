@@ -1,0 +1,120 @@
+{
+  "id": "beetle-giant-fire",
+  "name": "Beetle, Giant Fire",
+  "sort_name": "beetle giant fire",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+2",
+      "value": 1,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8, Wild 2d6, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 2,
+        "sides": 6
+      },
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "These luminous nocturnal insects are prized by miners and adventurers. They have two glands, one above each eye, that produce a red glow. The glands’ luminosity persists for 1d6 days after removal from the beetle, illuminating a roughly circular area with a 10-foot radius.",
+    "Giant fire beetles are about 2 feet long. They are normally timid but will fight if cornered. Like most beetles, they have more or less the same visual acuity in all directions, and thus suffer no penalty to Armor Class when attacked from behind."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Beetle, Giant Fire",
+    "variant_label": null,
+    "page": 60,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Beetle, Giant Fire"
+    ],
+    "duplicated_in": []
+  }
+}

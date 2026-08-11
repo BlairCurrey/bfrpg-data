@@ -1,0 +1,114 @@
+{
+  "id": "hippopotamus",
+  "name": "Hippopotamus",
+  "sort_name": "hippopotamus",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 trample",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 or 4d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "or 4d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Swim 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d10",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "A Hippopotamus is a massive herbivore dwelling in tropical and sub-tropical swamps, lakes, and rivers. While it feeds on various herbs and weeds, it is territorial, aggressive, and hot-tempered, and is likely to attack anyone who encroaches into its territory. Not only can it trample its foes with its enormous weight, but a hippopotamus also has long, sharp teeth that can deliver a devastating bite."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Hippopotamus",
+    "variant_label": null,
+    "page": 38,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Hippopotamus"
+    ],
+    "duplicated_in": []
+  }
+}

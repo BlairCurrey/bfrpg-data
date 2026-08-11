@@ -1,0 +1,125 @@
+{
+  "id": "squid-giant",
+  "name": "Squid, Giant",
+  "sort_name": "squid giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "8 tentacles/1 bite",
+      "parsed": [
+        {
+          "count": 8,
+          "label": "tentacles"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 per tentacle/1d10",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "per tentacle"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 40'",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "These voracious creatures can have bodies more than 20 feet long and attack almost anything they meet. Their tentacles are studded with barbs and sharp-edged suckers. In order to bite a creature, the giant squid must hit with at least two tentacles first.",
+    "If a giant squid fails a morale check, it will squirt out a cloud of black “ink” 30' in diameter and then jet away at twice normal speed for 3d8 rounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Squid, Giant",
+    "variant_label": null,
+    "page": 119,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Squid, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

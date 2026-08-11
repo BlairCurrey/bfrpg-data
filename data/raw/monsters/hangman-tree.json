@@ -1,0 +1,104 @@
+{
+  "id": "hangman-tree",
+  "name": "Hangman Tree",
+  "sort_name": "hangman tree",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 limbs plus strangle",
+      "parsed": [
+        {
+          "count": 4,
+          "label": "limbs plus strangle"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 per limb or strangle",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "per limb or strangle"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "0",
+      "modes": null,
+      "note": "0"
+    },
+    "no_appearing": {
+      "raw": "Wild 1",
+      "dungeon": null,
+      "wild": 1,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "Hangman trees are horrible, semi-animate creatures that fertilize themselves with dead bodies. A hangman tree has four animated limbs that can wrap around the necks of living creatures that pass beneath, strangling for 1d6 points of damage per round. These limbs are arranged evenly around the tree in most cases, and generally no more than one limb can attack any single creature at a time.",
+    "The roots of this tree are also animated; they do not attack, but they do pull dead bodies below the surface of the ground for “digestion.”"
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Hangman Tree",
+    "variant_label": null,
+    "page": 95,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Hangman Tree"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "blade-spirit-greater",
+  "name": "Blade Spirit, Greater",
+  "sort_name": "blade spirit greater",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "blade-spirit",
+    "name": "Blade Spirit"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "19 ‡",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12 (AB +10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "2 weapons",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "weapons"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon +6",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special",
+      "types": null,
+      "note": "Special"
+    },
+    "xp": {
+      "raw": "1,875",
+      "value": 1875,
+      "note": null
+    }
+  },
+  "description": [
+    "Blade Spirits are restless souls of warriors fallen on the battlefield. The body of a blade spirit appears as a rotting or desiccated form or sometimes seems to be assembled from various corpses, always carrying a distinctive melee weapon. The weapon itself is possessed with the undead spirit, which animates the form in order to continue its battles.",
+    "A blade spirit deals damage according to its weapon type with +4 added to the damage. Like most undead, a blade spirit is immune to poison, charm and hold spells. It may be Turned by a Cleric (as a wraith), but not destroyed permanently except as described below. A blade spirit can only be harmed by magical weapons.",
+    "Upon the defeat of a blade spirit, the animated body falls apart and the possessed sword goes dormant for 1d10 days. A remove curse spell cast on the weapon during this time will drive the spirit out of the weapon permanently; otherwise the spirit will begin reassembling a body.",
+    "A common blade spirit may make 3 weapon attacks every two rounds; this means one attack on every odd-numbered round, and two on every even-numbered round.",
+    "A Greater Blade Spirit is simply a more powerful spirit pursuing even greater ambitions. It deals more damage (+6 damage) and has magical weapons determined by the Game Master. They can be Turned by a Cleric (as a vampire), and the dispel evil spell is required to permanently destroy the spirit."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Blade Spirit*",
+    "variant_label": "Greater",
+    "page": 11,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Blade Spirit, Greater"
+    ],
+    "duplicated_in": []
+  }
+}

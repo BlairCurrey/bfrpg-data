@@ -1,0 +1,113 @@
+{
+  "id": "golem-stone",
+  "name": "Golem, Stone",
+  "sort_name": "golem stone",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "golem",
+    "name": "Golem"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "25 ‡",
+      "value": 25,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "14** (+11)",
+      "value": 14,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 11,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d8 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 8
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "2,730",
+      "value": 2730,
+      "note": null
+    }
+  },
+  "description": [
+    "Golems are magically created automatons of great power. Constructing one involves the employment of mighty magic and elemental forces. The animating force for a golem is an elemental spirit. The process of creating the golem binds the spirit to the artificial body and subjects it to the will of the golem’s creator.",
+    "Being mindless, golems generally do nothing without orders from their creators. They follow instructions explicitly and are incapable of any strategy or tactics. A golem’s creator can command it if the golem is within 60 feet and can see and hear its creator. If not actively commanded, a golem usually follows its last instruction to the best of its ability, though if attacked it returns the attack. The creator can give the golem a simple command to govern its actions in his or her absence. The golem’s creator can order the golem to obey the commands of another person (who might in turn place the golem under someone else’s control, and so on), but the golem’s creator can always resume control over his creation by commanding the golem to obey him alone.",
+    "Golems have immunity to most magical and supernatural effects, except when otherwise noted. They can only be hit by magical weapons.",
+    "This golem has a humanoid body made from stone. A stone golem is 9 feet tall and weighs around 2,000 pounds. Its body is frequently stylized to suit its creator. For example, it might look like it is wearing armor, with a particular symbol carved on the breastplate, or have designs worked into the stone of its limbs.",
+    "Stone golems are formidable opponents, being physically powerful and difficult to harm. A stone golem can use a slow effect, as the spell, once every other round; a save vs. Spells is allowed to resist. The effect has a range of 10 feet and a duration of 2d6 rounds.",
+    "A stone to flesh spell may be used to weaken the monster. The spell does not actually change the golem’s structure, but for one full round after being affected, the golem is vulnerable to normal weapons. The stone golem is allowed a save vs. Spells to resist this effect."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Golem, Stone*",
+    "variant_label": null,
+    "page": 93,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Golem, Stone"
+    ],
+    "duplicated_in": []
+  }
+}

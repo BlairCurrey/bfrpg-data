@@ -1,0 +1,135 @@
+{
+  "id": "owlbear-fire-breathing",
+  "name": "Owlbear, Fire-breathing",
+  "sort_name": "owlbear fire breathing",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite(1 hug) or 1 breath",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8/1d8/1d8(2d8) or 4d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "(2d8) or 4d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Lair 1d4, Wild 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C x 2",
+      "types": null,
+      "note": "C x 2"
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "A Fire-breathing Owlbear is the larger, more bestial cousin of the owlbear, sharing most of the same physical features. In addition to the large wings allowing flight, its coat tends to be closer to rust in color and its beak a bright orange. A full-grown fire-breathing owlbear stands nearly 10 feet tall and weighs over 2,000 pounds.",
+    "A fire-breathing owlbear usually relies on its powerful claws and ferocious beak in combat. Like a normal bear, it must hit with both claws to deal hug damage. What makes it most fearsome is its breath attack. Each round, roll to determine which attack form is used (1d6, 1-2 indicates breath of fire). If the beast breathes fire, its victim may save vs. Dragon Breath for half damage. It may use this attack a total of 4 times per combat. After an hour of rest, the breath weapon is usable once again."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Owlbear, Fire-breathing",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Owlbear, Fire-breathing"
+    ],
+    "duplicated_in": []
+  }
+}

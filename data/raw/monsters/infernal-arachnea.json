@@ -1,0 +1,120 @@
+{
+  "id": "infernal-arachnea",
+  "name": "Infernal, Arachnea",
+  "sort_name": "infernal arachnea",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (11) (s)",
+      "value": 16,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": "(s)"
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or kiss or dagger",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite or kiss or dagger"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + +3 poison bite, 1d6 + heals creature kiss, 1d4 + 2HP/round dagger",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ +3 poison bite, 1d6 + heals creature kiss, 1d4 + 2HP"
+        },
+        {
+          "dice": null,
+          "label": "round dagger"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 6",
+      "class_name": "Magic-User",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "I",
+      "types": [
+        "I"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "Arachnea appears as a strikingly beautiful nude or elegantly-dressed young woman, or as a giant black widow spider. She can cast spells in either form and is highly intelligent. She will attempt to seduce or cast charm person on her target to lure in for a kiss (woman form) or bite (spider form). She takes one round to change forms. She is highly magical in nature and can only be hit by magical or silvered weapons. She may utilize the following spell-like abilities at-will in either form: charm person, teleport, hold person, web, suggestion, darkness 15' radius, ESP, and clairaudience (as the potion). She can also summon 1d6 giant poisonous spiders to her aid.",
+    "When in spider form, she has AC 16 and attacks with a bite, with a poison that does 1d6+3 damage per round for 6 rounds (save vs. Poison to avoid).",
+    "When in her beautiful human form she has AC 11. She generally avoids combat, instead preferring to use charm and suggestion to manipulate others to do her bidding. Her kiss will drain 1d6 HP per round from a charmed or willing individual. The hit points drained from a kiss will heal her an equal amount and can even give her additional temporary hit points over and above her normal maximum (lasts up to 1 hour after draining). If it is impossible to avoid a fight, she may use a dagger that is poisoned with her own venom. The venom is weakened when used this way and only causes 2 points of damage for 3 rounds; a save vs. Poison will halt such damage, though subsequent hits will require a new save.",
+    "If she loses more than half of her HP she will try to cast teleport on her next round and escape."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Infernal, Arachnea*",
+    "variant_label": null,
+    "page": 46,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Infernal, Arachnea",
+      "Arachnea (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

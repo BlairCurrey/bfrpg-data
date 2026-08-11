@@ -1,0 +1,134 @@
+{
+  "id": "tiger",
+  "name": "Tiger",
+  "sort_name": "tiger",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6/2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d3, Lair 1d3",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "These great cats stand more than 3 feet tall at the shoulder and are about 9 feet long. They weigh from 400 to 600 pounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Tiger",
+    "variant_label": null,
+    "page": 121,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Tiger"
+    ],
+    "duplicated_in": []
+  }
+}

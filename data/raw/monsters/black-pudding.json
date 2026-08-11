@@ -1,0 +1,113 @@
+{
+  "id": "black-pudding",
+  "name": "Black Pudding",
+  "sort_name": "black pudding",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10* (+9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 pseudopod",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "pseudopod"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "3d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Black puddings are amorphous creatures that live only to eat. They inhabit underground areas throughout the world, scouring caverns, ruins, and dungeons in search of organic matter, living or dead. They attack any creatures they encounter, lashing out with pseudopods or simply engulfing opponents with their bodies, which secrete acids that help them catch and digest their prey.",
+    "If attacked with normal or magical weapons, or with lightning or electricity, a black pudding suffers no injury, but will be split into two puddings; the GM should divide the original black pudding's hit dice between the two however he or she sees fit, with the limitation that neither pudding may have less than two hit dice. A two hit die black pudding is simply unharmed by such attacks, but cannot be split further.",
+    "Cold or ice based attacks do not harm a black pudding, but such an attack will paralyze the pudding for one round per die of damage the attack would normally cause. Other attack forms will affect a black pudding normally; the preferred method of killing one usually involves fire.",
+    "The typical black pudding measures 10 feet across and 2 feet thick, and weighs about 10,000 pounds. Black puddings of smaller sizes may be encountered, possibly as a result of the splitting described above."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Black Pudding*",
+    "variant_label": null,
+    "page": 60,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Black Pudding"
+    ],
+    "duplicated_in": []
+  }
+}

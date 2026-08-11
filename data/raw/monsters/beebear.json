@@ -1,0 +1,108 @@
+{
+  "id": "beebear",
+  "name": "Beebear",
+  "sort_name": "beebear",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7*",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or 1 sting",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 2d6 bite, save vs. Poison or change into a beebear sting",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 2d6 bite, save vs. Poison or change into a beebear sting"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 5’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Fly 5’"
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "735",
+      "value": 735,
+      "note": null
+    }
+  },
+  "description": [
+    "A Beebear is a bear that has been affected by a failed polymorph spell. As a result, it has black and yellow stripes and a minute pair of wings, granting it a very limited flight capability. A beebear is very loud and can be heard up to 30 feet away. Those stung by a beebear must make a save vs. Poison or be turned into a beebear. A remove curse or polymorph spell can reverse this effect. After stinging a victim, the beebear takes 1d8 points of damage and is unable to sting for the same amount of days as health lost. Brightly-colored clothing attracts these creatures as well as confuses them, as they think it is a flower. This results in the beebear sitting on anyone wearing bright colors and mauling them."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Beebear",
+    "variant_label": null,
+    "page": 11,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Beebear"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "poludnitsa",
+  "name": "Poludnitsa",
+  "sort_name": "poludnitsa",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 scythe",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "scythe"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Lair 1d6",
+      "dungeon": 1,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Poludnitsa, sometimes called \"Lady Midday\", is a cruel fey who appears as a young, beautiful woman dressed in white and holding a scythe. She enjoys engaging in conversation, asking complicated and difficult riddles. If one answers correctly, she might tell them a great secret (spoken in riddles, of course). If a wrong answer is given, however, she will cause the one answering to suffer a heat stroke; the victim must save vs. Spells or take a -4 penalty to all attack rolls and ability checks for the next 2d6 hours.",
+    "A poludnitsa is usually mischievous rather than outright evil, but if threatened she will attempt to behead her foes with her scythe."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Poludnitsa",
+    "variant_label": null,
+    "page": 58,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Poludnitsa"
+    ],
+    "duplicated_in": []
+  }
+}

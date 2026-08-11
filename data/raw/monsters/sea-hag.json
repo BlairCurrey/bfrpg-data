@@ -1,0 +1,130 @@
+{
+  "id": "sea-hag",
+  "name": "Sea Hag",
+  "sort_name": "sea hag",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4+1",
+      "value": 4,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 daggers",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "daggers"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4+4/1d4+4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Swim 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "A Sea Hag is a horrible creature with an equally hideous appearance. The sea hag is found in the water of seas or overgrown lakes, and appears as an old crone whose bent shape belies her power and swiftness.",
+    "A sea hag is not subtle and prefers a direct approach to combat. It usually remains in hiding until it can affect as many foes as possible with its horrific appearance. The sight of a sea hag is so revolting that anyone who sets eyes upon one must succeed on a save vs. Spells or instantly be weakened, reducing his or her Strength by 2d6 points for 1d6 turns. This damage cannot reduce a victim’s Strength score below 0, but anyone reduced to 0 falls to the ground helpless. Creatures that are affected by this power or that successfully save against it cannot be affected again for 24 hours.",
+    "A sea hag will attack with two daggers in melee combat. It gains +4 to damage due to its supernatural strength.",
+    "Three times per day, a sea hag can focus its evil gaze upon any single creature within 10 feet. The target must succeed on a save vs. Poison or be paralyzed for three days (75%) or die (25%). Remove curse or dispel evil can restore sanity sooner. Creatures with immunity to fear effects are not affected."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Sea Hag",
+    "variant_label": null,
+    "page": 65,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Sea Hag"
+    ],
+    "duplicated_in": []
+  }
+}

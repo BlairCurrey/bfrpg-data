@@ -1,0 +1,120 @@
+{
+  "id": "grimlock",
+  "name": "Grimlock",
+  "sort_name": "grimlock",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 battleaxe",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "battleaxe"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d10+10, Lair 1d6 x10",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 10,
+        "mod": 10
+      },
+      "lair": null,
+      "note": "Lair 1d6 x10"
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "A Grimlock is a muscular humanoid with gray skin. It is blind, but its exceptional senses of smell and hearing allow it to notice foes nearby. As a result, it usually shuns ranged weapons and rushes to attack, brandishing stone battleaxes.",
+    "A grimlock can sense all foes within 40 feet as a sighted creature would. Beyond that range, treat all targets as having total concealment. A grimlock is susceptible to sound- and scent-based attacks, however, and is affected normally by loud noises, sonic spells (such as silence 15' radius) and overpowering odors. Negating a grimlock’s sense of smell or hearing reduces its ability to fight. If both of these senses are negated, a grimlock is effectively blinded. It is immune to gaze attacks, visual effects, illusions, and other attacks that rely on sight."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Grimlock",
+    "variant_label": null,
+    "page": 36,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Grimlock"
+    ],
+    "duplicated_in": []
+  }
+}

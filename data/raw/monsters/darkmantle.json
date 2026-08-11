@@ -1,0 +1,120 @@
+{
+  "id": "darkmantle",
+  "name": "Darkmantle",
+  "sort_name": "darkmantle",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+2*",
+      "value": 1,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 constriction",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "constriction"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "While at rest, a Darkmantle looks much like a stalactite. Using a muscular 'foot' it attaches itself to the ceiling, its tentacles wrapped about its body. A darkmantle weighs about 30 pounds and can change its skin color to match the surrounding stone. It effectively has 90’ Darkvision, achieved through a form of echolocation. Magical silence effectively blinds a darkmantle.",
+    "A darkmantle attacks by dropping onto its prey and wrapping its tentacles around the victim's head to constrict and suffocate, doing 1d4 points of damage. A darkmantle that misses its initial attack will usually fly back to its perch and try again. After successfully attacking, the darkmantle automatically inflicts 1d4 points of damage each round. While attached to an individual, a darkmantle takes half damage from attacks; the other half is inflicted upon the individual it covers. Once per day a darkmantle can cast darkness (the reverse of light, with a 6-turn duration). It most often uses this ability just before attacking."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Darkmantle",
+    "variant_label": null,
+    "page": 22,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Darkmantle"
+    ],
+    "duplicated_in": []
+  }
+}

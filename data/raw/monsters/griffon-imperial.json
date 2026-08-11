@@ -1,0 +1,118 @@
+{
+  "id": "griffon-imperial",
+  "name": "Griffon, Imperial",
+  "sort_name": "griffon imperial",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 3d6 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 3d6 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10') Fly 120' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 120.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Lair 1d4",
+      "dungeon": 1,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,075",
+      "value": 1075,
+      "note": null
+    }
+  },
+  "description": [
+    "The Imperial Griffon is a rare and majestic creature resembling a tiger with the head, foreclaws, and wings of an eagle. From nose to tail an adult imperial griffon can measure as much as 15 feet long and is a fearsome sight to behold. Depending on the climate it is found in, an imperial griffon can be colored anywhere from lighter browns to white as snow. Broad, muscular, feathered wings emerge from the creature’s back and can span around 40 feet or more. A mature imperial griffon weighs around 900 pounds.",
+    "An imperial griffon will nest in caves, cliff faces, and mountains, either in extremely cold climates or very humid ones. It swoops from the skies to prey on pretty much anything smaller or weaker than itself. Imperial griffons have a particular taste for horses, favoring them over all other prey. While small family groups may nest near each other, they are otherwise solitary animals, tending to hunt alone.",
+    "Despite the difficulty of keeping such dangerous creatures with voracious appetites, some have trained imperial griffons as loyal and hardy mounts. As a mount, an imperial griffon can carry up to 700 pounds normally, or 1,400 pounds when heavily loaded."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Griffon, Imperial",
+    "variant_label": null,
+    "page": 44,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Griffon, Imperial"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "skeleton-gellybone",
+  "name": "Skeleton, Gellybone",
+  "sort_name": "skeleton gellybone",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (see below)",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(see below)"
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 claw",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "claw"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4+3",
+      "dungeon": {
+        "n": 2,
+        "sides": 4,
+        "mod": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "Gellybones are skeletons that have passed through a special magical procedure that transforms their bones into a gelatinous material. They take only half damage from blunt weapons, and only a single point from arrows, bolts, or sling stones (plus any magical bonus). As with all undead, they can be Turned by a Cleric, and are immune to sleep, charm, or hold magic. As they are mindless, no form of mind reading is of any use against them."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Skeleton, Gellybone",
+    "variant_label": null,
+    "page": 32,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Gellybone"
+    ],
+    "duplicated_in": []
+  }
+}

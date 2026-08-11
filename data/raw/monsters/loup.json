@@ -1,0 +1,115 @@
+{
+  "id": "loup",
+  "name": "Loup",
+  "sort_name": "loup",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d8 bite, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d8 bite, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Leap 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "leap",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "A Loup is a wolf-like humanoid, standing around 7 feet tall with thick black fur all over its body. It is a clever being, capable of utilizing cunning traps and often ambushing its prey. Loups are descended from wolves and are able to communicate with wolves as well as speak Common. A loup scarcely leaves its lair without being accompanied by at least 2d8 wolves.",
+    "A loup enjoys the hunt and will usually chase after its prey for sport, often capturing humans and other creatures to release and hunt at its leisure. Small children are a particular favorite of loups for they provide the greatest entertainment."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Loup",
+    "variant_label": null,
+    "page": 53,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Loup"
+    ],
+    "duplicated_in": []
+  }
+}

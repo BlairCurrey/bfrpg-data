@@ -1,0 +1,113 @@
+{
+  "id": "whale-narwhal",
+  "name": "Whale, Narwhal",
+  "sort_name": "whale narwhal",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12 (+10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 10,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 horn",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "horn"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 60'",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special",
+      "types": null,
+      "note": "Special"
+    },
+    "xp": {
+      "raw": "1,875",
+      "value": 1875,
+      "note": null
+    }
+  },
+  "description": [
+    "Narwhals are aquatic mammals resembling large dolphins with a single (or rarely, double) tusk protruding straight forward from the mouth. The tusk is helical in shape, and they are sometimes cut short and sold as “unicorn horns.” However, they have no particular magical value. Narwhals are found in cold northern seas. They are not particularly aggressive."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Whale, Narwhal",
+    "variant_label": null,
+    "page": 126,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Whale, Narwhal"
+    ],
+    "duplicated_in": []
+  }
+}

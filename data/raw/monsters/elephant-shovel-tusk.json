@@ -1,0 +1,113 @@
+{
+  "id": "elephant-shovel-tusk",
+  "name": "Elephant, Shovel Tusk",
+  "sort_name": "elephant shovel tusk",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10 (AB +9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +9)"
+    },
+    "attacks": {
+      "raw": "1 tusk or trample",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "tusk or trample"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 or 4d10",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "or 4d10"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d12",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 12
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,300",
+      "value": 1300,
+      "note": null
+    }
+  },
+  "description": [
+    "The Shovel Tusk Elephant is a prehistoric relative of the modern elephants; they have a variety of forms depending on the exact era and region. All varieties have extended lower jaws tipped with a shovel-like plate or tusk. Shovel tusk elephants vary in size; the statistics given are for a larger specimen such as a bull."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Elephant, Shovel Tusk",
+    "variant_label": null,
+    "page": 30,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Elephant, Shovel Tusk"
+    ],
+    "duplicated_in": []
+  }
+}

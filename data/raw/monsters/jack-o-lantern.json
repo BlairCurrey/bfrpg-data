@@ -1,0 +1,117 @@
+{
+  "id": "jack-o-lantern",
+  "name": "Jack O'Lantern",
+  "sort_name": "jack o lantern",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 breath",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "breath"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 20'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 3",
+      "class_name": "Magic-User",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U",
+      "types": [
+        "U"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Jack O’Lanterns is a strange sentient pumpkin (or other such gourds or squash) with a lit candle inside it. That it was created by a mad wizard is obvious. Each individual jack o'lantern has a distinctive personality that is generally mirrored by the expression carved into its face. They are always encountered within a mile or two of the pumpkin patch where they originally grew. When a jack o'lantern is at rest or otherwise inert, it is impossible to tell from a normal fruit, as each can close its carved eyes, mouth, and other apertures and appear entirely ordinary.",
+    "A jack o’lantern can project fire from its openings; this breath weapon is in the form of a cone five feet wide at the base with a range of five feet in front of the creature. Anyone caught in the blaze suffers 2d6 points of fire damage; a save vs. Dragon Breath allows the victim to suffer only half damage. Furthermore, they can fly (as the spell, at a rate of 20 feet per round) at will.",
+    "This monster is a construct similar to a golem, and thus is immune to poison, fire, charm, and sleep. It takes double damage from ice or cold. Water or wind-based attacks may snuff the monster's candle, if it fails a saving throw vs. Death Ray. If a jack o'lantern's candle is snuffed, it becomes instantly dormant; re-lighting the candle will restore it to life."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Jack O'Lantern",
+    "variant_label": null,
+    "page": 44,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Jack O'Lantern"
+    ],
+    "duplicated_in": []
+  }
+}

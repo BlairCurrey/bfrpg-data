@@ -1,0 +1,130 @@
+{
+  "id": "kobold",
+  "name": "Kobold",
+  "sort_name": "kobold",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13 (11)",
+      "value": 13,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1d4 Hit Points",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": {
+        "n": 1,
+        "sides": 4
+      },
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Unarmored 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "4d4, Wild 6d10, Lair 6d10",
+      "dungeon": {
+        "n": 4,
+        "sides": 4
+      },
+      "wild": {
+        "n": 6,
+        "sides": 10
+      },
+      "lair": {
+        "n": 6,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "P, Q each; C in lair",
+      "types": null,
+      "note": "P, Q each; C in lair"
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "Kobolds are small, dog-faced reptilian humanoids. A kobold is 2 to 2½ feet tall and weighs 35 to 45 pounds. They prefer ranged combat, closing only when they can see that their foes have been weakened. Whenever they can, kobolds set up ambushes near trapped areas. They aim to drive enemies into the traps, where other kobolds wait to pour flaming oil over them, shoot them, or drop poisonous vermin onto them. Kobolds have Darkvision with a range of 60', and suffer a -1 penalty to attack rolls in bright sunlight or within the radius of light spells. Kobolds typically wear leather armor in battle.",
+    "One out of every six kobolds will be a warrior of 1 Hit Dice (25 XP). Kobolds gain a +1 bonus to their morale if they are led by a warrior. In kobold lairs, one out of every twelve will be a chieftain of 2 Hit Dice (75 XP) with an Armor Class of 14 (11) and having a +1 bonus to damage due to strength. In lairs of 30 or greater, there will be a kobold king of 3 Hit Dice (145 XP) who wears chain mail with an Armor Class of 15 (11) and a movement of 10', and who has a +1 bonus to damage. In the lair, kobolds never fail a morale check as long as the kobold king is alive. In addition, a lair has a chance equal to 1 on 1d6 of a shaman being present (or 1-2 on 1d6 if a kobold king is present). A shaman is equivalent to a regular kobold statistically, but has Clerical abilities at level 1d4+1.",
+    "Kobolds are cunning foes. They see all larger races as enemies, and are thus likely to be hostile when encountered. However, they are naturally cowardly, and prefer to avoid combat, leading enemies into ambushes or traps rather than facing them directly. Sometimes kobold tribes build and inhabit extensive dungeon areas filled with deadly traps which only they know how to avoid."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Kobold",
+    "variant_label": null,
+    "page": 99,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Kobold"
+    ],
+    "duplicated_in": []
+  }
+}

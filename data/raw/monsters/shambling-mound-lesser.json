@@ -1,0 +1,117 @@
+{
+  "id": "shambling-mound-lesser",
+  "name": "Shambling Mound, Lesser",
+  "sort_name": "shambling mound lesser",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3**",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 slams",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "slams"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "205",
+      "value": 205,
+      "note": null
+    }
+  },
+  "description": [
+    "Shambling Mounds, also called shamblers, appear to be heaps of rotting vegetation 6 feet tall and weighing about 500 pounds. They are actually intelligent carnivorous plants. A shambler’s brain and sensory organs are located in its upper body.",
+    "A shambling mound is immune to lightning, and in fact gains a hit die each time it is attacked by lightning, up to a maximum 3 additional hit dice; these hit dice are lost at a rate of one per hour, while hit points granted in this way are lost first when the monster takes damage. Further, it is resistant to both cold and fire, suffering no damage on a successful savings throw or half damage if the save fails.",
+    "If a shambling mound hits with both its attacks against the same creature, that creature is engulfed by the monster. The victim can no longer attack or cast spells, and suffers 1d6 points of damage each round due to suffocation. It can only engulf man-sized or smaller creatures and may only engulf one such creature at a time. It will expel any such creature from its body 1d4 rounds after the victim dies. Attacks against a shambling mound which has engulfed a victim require a savings throw vs. Death Ray for the victim each time the monster is hit; if the save fails, the victim suffers half (rounded down) of the damage done to the monster (which still takes full damage). The victim does benefit from the monster's resistance to fire or cold, but takes full damage from lightning attacks."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Shambling Mound, Lesser",
+    "variant_label": null,
+    "page": 68,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Shambling Mound, Lesser"
+    ],
+    "duplicated_in": []
+  }
+}

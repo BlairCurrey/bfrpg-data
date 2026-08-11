@@ -1,0 +1,123 @@
+{
+  "id": "orc-snow",
+  "name": "Orc, Snow",
+  "sort_name": "orc snow",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (11)",
+      "value": 14,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "punch or weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 3d6, Lair 10d6, Horde 10d20",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 10,
+        "sides": 6
+      },
+      "note": "Horde 10d20"
+    },
+    "save_as": {
+      "raw": "Fighter: 1 (but see below)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(but see below)"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "A Snow Orc is a white-haired relative of the normal orc, well-suited to cold mountain lairs. It appears even more bestial than its normal orcish brethren. Its feet are very wide and allows it to traverse snow with ease. A snow orc is so hairy that it can walk in a blizzard without additional clothes, though it prefers to wear armor and long capes.",
+    "A snow orc is never affected by cold weather, and treats snowy or icy terrain as road terrain for the sake of movement. While cold-based magic does affect it, a snow orc saves against cold magic as a 10th-level Fighter rather than 1st-level. Like other orcs it has Darkvision to a range of 60 feet. It speaks the orcish tongue, but may also speak Common, Goblin, or even Giant."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Orc, Snow",
+    "variant_label": null,
+    "page": 54,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Orc, Snow",
+      "Snow Orc"
+    ],
+    "duplicated_in": []
+  }
+}

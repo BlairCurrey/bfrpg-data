@@ -1,0 +1,114 @@
+{
+  "id": "snake-vort",
+  "name": "Snake, Vort",
+  "sort_name": "snake vort",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+2",
+      "value": 1,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Vort, otherwise known as a crested serpent, is a large snake ranging from 7 to 9 feet in length. It is dark in color with a contrasting brightly-colored crest on its head.",
+    "A crested serpent is venomous. Small animals bitten by a crested serpent must save vs. Poison or die; larger creatures (anything kobold size or larger) will be rendered unconscious for 2d4 turns if the save is failed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Snake, Vort",
+    "variant_label": null,
+    "page": 70,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Snake, Vort"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "barghest",
+  "name": "Barghest",
+  "sort_name": "barghest",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 †",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6+3*",
+      "value": 6,
+      "modifier": 3,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws (humanoid) or 1 bite (dog)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6 or 2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or 2d4"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' or 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "or",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 8
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "A Barghest is an evil shape-changing fiend that hungers for the souls of mortals. A barghest may appear as a huge demonic black dog, or in a humanoid form nearly seven feet tall, resembling a wingless gargoyle.",
+    "A barghest never uses weapons, even in its humanoid form, preferring to feel the blood of its enemies run down its claws. Barghest are tenacious; if a barghest fails a morale check and flees, it will return in 1d6 turns to attack again.",
+    "Anyone who meets the gaze of a barghest will feel the heat of the monster's stare; such characters must save vs. Paralysis or be paralyzed in terror for 1d6+1 turns (or until the barghest is slain). A character is deemed to have met the gaze of the barghest if he or she faces it in combat, or if the character is surprised by the monster. Fighting a barghest with gaze averted results in a penalty of -4 on all attack rolls. Those who succeed at the saving throw are immune to the monster's gaze for the remainder of the combat (at least one full turn at the minimum).",
+    "Although it is not undead, a barghest is inherently unholy and can be Turned by Clerics (as a wight). They can only be harmed by silver or magical weapons.",
+    "A barghest generally speaks Common as well as the languages of infernals, goblins, hobgoblins, and bugbears, and can communicate with wolves. One can sometimes be found ruling over goblins or hobgoblins, but most commonly a barghest haunts a lonely stretch of road, preying on travelers."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Barghest*",
+    "variant_label": null,
+    "page": 9,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Barghest"
+    ],
+    "duplicated_in": []
+  }
+}

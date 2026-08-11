@@ -1,0 +1,126 @@
+{
+  "id": "bog-crone",
+  "name": "Bog Crone",
+  "sort_name": "bog crone",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5+2**",
+      "value": 5,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4+2/1d4+2",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 2
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 2
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Swim 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C; E, N in lair",
+      "types": null,
+      "note": "C; E, N in lair"
+    },
+    "xp": {
+      "raw": "450",
+      "value": 450,
+      "note": null
+    }
+  },
+  "description": [
+    "Bog Crones are loathsome and repugnant fey who dwell in marshlands, swamps, and other watery environs. It stands near 7 feet tall hunched over. It has sickly blue-white skin, long wet black hair, and jaundiced eyes. As a race they are cunning and cruel, preferring trickery over direct combat. A bog crone is a master potion maker, and its huts and caves are usually festooned with potions of all varieties. As its name suggests, a bog crone prefers to live in swampy, overgrown environs. It is also aquatic and can breathe underwater. It speaks Common and Elvish.",
+    "A bog crone uses the terrain of its marshy homes to its advantage. It is capable of moving in near-complete silence while in swampy terrain, surprising opponents on 1-4 on 1d6. A favored tactic of a bog crone is to surprise a single opponent and drag them away into a deep pool of water, where it then drowns the individual. A bog crone exudes an aura of unwholesomeness. Near its lair animals grow sick and die, plants wither, and water turns foul. This aura of evil even effects magic; any healing spell cast upon a target that is standing within 30 feet of the crone only heals half the normal amount."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Bog Crone",
+    "variant_label": null,
+    "page": 12,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Bog Crone"
+    ],
+    "duplicated_in": []
+  }
+}

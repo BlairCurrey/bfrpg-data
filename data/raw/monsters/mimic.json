@@ -1,0 +1,111 @@
+{
+  "id": "mimic",
+  "name": "Mimic",
+  "sort_name": "mimic",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7**",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 slam",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "slam"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "3d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "A master of deception, a Mimic can assume the general shape of any object or creature that fills roughly 150 cubic feet. A mimic’s body is hard and has a rough texture, no matter what appearance it might present. Anyone who closely examines the mimic can easily detect the ruse. A mimic can speak Common. In combat a mimic will often surprise an unsuspecting adventurer by lashing out with a heavy pseudopod.",
+    "A mimic exudes a thick slime that acts as a powerful adhesive, holding fast any creatures or items that touch it. A weapon that strikes an adhesive-coated mimic is stuck fast unless the wielder succeeds on an open doors check to pull the weapon free. Strong alcohol dissolves the adhesive in 3 rounds. A mimic can dissolve its adhesive at will, and the substance will break down 5 rounds after the creature dies."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Mimic",
+    "variant_label": null,
+    "page": 48,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Mimic"
+    ],
+    "duplicated_in": []
+  }
+}

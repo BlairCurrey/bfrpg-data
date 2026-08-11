@@ -1,0 +1,151 @@
+{
+  "id": "chimera",
+  "name": "Chimera",
+  "sort_name": "chimera",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (+8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 8,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/3 heads + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/2d4/2d4/3d4 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 3,
+            "sides": 4
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10') Fly 60' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Wild 1d4, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "Chimeras are strange creatures having a lion's body with the heads of a lion, a goat, and a dragon, and the wings of a dragon. A chimera is about 5 feet tall at the shoulder, nearly 10 feet long, and weighs about 4,000 pounds. A chimera’s dragon head might be black, blue, green, red, or white, and has the same type of breath weapon as that sort of dragon. Regardless of type, the dragon's head breathes a 50' long cone with a 10' wide end, for 3d6 points of damage; victims may save vs. Dragon Breath for one-half damage.",
+    "Chimeras are cruel and voracious. They can speak Dragon but seldom bother to do so, except when toadying to more powerful creatures."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Chimera",
+    "variant_label": null,
+    "page": 65,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Chimera"
+    ],
+    "duplicated_in": []
+  }
+}

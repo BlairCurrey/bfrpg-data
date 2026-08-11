@@ -1,0 +1,127 @@
+{
+  "id": "flederkatze",
+  "name": "Flederkatze",
+  "sort_name": "flederkatze",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19 ‡",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws / 1 bite + poison",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2/1d2/1d3 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 2",
+      "class_name": "Magic-User",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "A Flederkatze (“flitter-cats”) is a magical creature that appears to be a mix of feline and bat-like features. It has dark fur with leathery wings sprouting from its back. Its head is cat-like but with bat-like ears. A flederkatze can fold its wings close to its body, appearing to be a normal cat unless closely inspected. A flederkatze has exceptional hearing, including a form of echolocation with a 120 foot range; normal invisibility is easily detected, but magical silence effectively negates this power. Its actual eyesight is quite poor (roughly 30 feet), and it suffers discomfort in bright sunlight (-1 attack penalty in bright or magical light).",
+    "A flederkatze attacks with claws and bite like other felines. Its bite contains a toxin that causes 1 additional point of damage each round for 10 rounds as the poison travels through the body. Each round the affected can roll a save vs. Poison to halt any further damage, although subsequent bites will produce the wounding effect anew (resetting the 10-round duration). Only one such point of poison damage is applied each round, even if multiple bites are scored without successfully saving. In addition to physical attacks, a flederkatze can detect magic at will, become invisible at will, and once per day can bestow curse (reverse of remove curse) as a 7th level caster (usually utilizing the “-4 to attack rolls and saves” version).",
+    "Silver or magical weapons are required to strike a flederkatze. So long as it has at least 1 hp remaining, the creature regenerates 1 hp each round; if reduced to less than 1 hp a flederkatze dies. It saves against magic (including wands) with a +4 bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Flederkatze*",
+    "variant_label": null,
+    "page": 32,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Flederkatze"
+    ],
+    "duplicated_in": []
+  }
+}

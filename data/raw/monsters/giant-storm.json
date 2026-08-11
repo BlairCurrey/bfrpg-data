@@ -1,0 +1,120 @@
+{
+  "id": "giant-storm",
+  "name": "Giant, Storm",
+  "sort_name": "giant storm",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19 (13)",
+      "value": 19,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "15** (+11)",
+      "value": 15,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 11,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 giant weapon or 1 lightning bolt",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "8d6 or 15d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 8,
+            "sides": 6
+          },
+          "label": "or 15d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 50' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 50.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d3, Lair 1d3",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 15",
+      "class_name": "Fighter",
+      "level": 15,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E plus 1d20x1000 gp",
+      "types": null,
+      "note": "E plus 1d20x1000 gp"
+    },
+    "xp": {
+      "raw": "3,100",
+      "value": 3100,
+      "note": null
+    }
+  },
+  "description": [
+    "Adult storm giants are about 21 feet tall and weigh about 12,000 pounds. They can live to be 600 years old. Most storm giants have pale skin and dark hair. Very rarely, storm giants have violet skin. Violet-skinned storm giants have deep violet or blue-black hair with silvery gray or purple eyes.",
+    "Storm giants generally dress in short, loose tunic belted at the waist, sandals or bare feet, and a headband. They wear a few pieces of simple but finely crafted jewelry, anklets (favored by barefoot giants), rings, or circlets being most common. They live quiet, reflective lives and spend their time musing about the world, composing and playing music, and tilling their land or gathering food.",
+    "Storm giants prefer to attack first with their lightning bolts (which work just as the spell does, and can be used once per five rounds; a save vs. Spells reduces damage to half). Also, 10% of storm giants have the abilities of a Magic-User of level 2 to 12 (2d6). In battle, they wear well-crafted and well-cared-for plate mail.",
+    "Unlike most other giants, storm giants have been known to befriend humans, elves, or dwarves."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Giant, Storm",
+    "variant_label": null,
+    "page": 87,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Giant, Storm"
+    ],
+    "duplicated_in": []
+  }
+}

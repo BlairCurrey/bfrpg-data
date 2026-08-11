@@ -1,0 +1,116 @@
+{
+  "id": "will-o-wisp",
+  "name": "Will-o’-Wisp",
+  "sort_name": "will o wisp",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "29",
+      "value": 29,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "1 shock",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "shock"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 50'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U",
+      "types": [
+        "U"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "A Will-o’-Wisp is a faintly-glowing sphere of light that is yellow or white. It is easily mistaken for a lantern, especially in the foggy marshes and swamps where it typically resides. A will-o’-wisp’s body is a globe of spongy material about 1 foot across and weighs about 3 pounds. Its body sheds as much light as a torch. It has no vocal apparatus, but can vibrate to create a voice with a ghostly sound.",
+    "A will-o’-wisp usually avoids combat. When it is forced to fight, it emits small electrical shocks. A will-o’-wisp is immune to all spells except magic missile. A startled or frightened will-o’-wisp can extinguish its glow, effectively becoming invisible."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Will-o’-Wisp",
+    "variant_label": null,
+    "page": 77,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Will-o’-Wisp"
+    ],
+    "duplicated_in": []
+  }
+}

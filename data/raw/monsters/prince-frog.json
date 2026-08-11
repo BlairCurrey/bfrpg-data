@@ -1,0 +1,132 @@
+{
+  "id": "prince-frog",
+  "name": "Prince Frog",
+  "sort_name": "prince frog",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/1d6 + paralysis",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ paralysis"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Leap 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "leap",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "The creature humorously called a Prince Frog is not truly a frog at all. It is about the size of a large dog and is frog-shaped. A prince frog comes in a variety of bold, striking colors, usually two-toned. Prince frogs prefer damp, warm conditions; swamps and jungles are their native habitats.",
+    "It is the creature's eyes that led to its name. A prince frog has six eyes on stalks, arranged in a hexagonal pattern around the top of its head; these stalks are distinctly wider at the bottom than at the tip, giving the appearance of a crown. A prince frog can direct its eyes any way it wishes. Many eyes combined with an excellent sense of hearing means that a prince frog cannot generally be surprised. In addition, it is able to detect invisible continuously.",
+    "A prince frog is an aggressive hunter, willing to take on prey larger than itself. Its success at this can be attributed to its poisonous skin, the secretions of which cause any creature coming in contact with one to save vs. Poison or become comatose for 2d4 turns. During this period the victim will have strange and horrifying dreams. A comatose victim cannot be awakened by normal means until the duration has expired.",
+    "This poisonous effect should normally be checked for anytime a prince frog successfully attacks a character; in addition, the secretions remain fully potent for 1d4 turns after being separated from the creature. This means that weapons used to successfully attack a prince frog may cause the same effect if touched, though a bonus of +2 is allowed on the saving throw.",
+    "Some believe that a prince frog is a form of a Nazgorean monster, but its bright colors have caused most sages to discount this theory."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Prince Frog",
+    "variant_label": null,
+    "page": 58,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Prince Frog"
+    ],
+    "duplicated_in": []
+  }
+}

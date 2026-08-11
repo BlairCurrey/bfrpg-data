@@ -1,0 +1,102 @@
+{
+  "id": "leoporid-great",
+  "name": "Leoporid, Great",
+  "sort_name": "leoporid great",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 antler or 1 rake (against large only)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 antler, 2d6 rake",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "antler, 2d6 rake"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80’ (5’)",
+      "modes": null,
+      "note": "80’ (5’)"
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Great Leoporid, sometimes known as a jackalope king, is essentially a massive jackrabbit species found in plains regions. Each has elk-like antlers which may be used in charging attacks (following normal charging rules). Against large opponents the great leoporid will leap and use its rear clawed feet to rake for considerable damage.",
+    "Domestication of a leoporid is a very long and difficult process. Riding one requires considerable skill and is a rough ride, but the great speeds make up for the discomfort. Unlike other horse-sized creatures, a great leoporid can turn quickly (having a 5 foot maneuver rating). Domesticated great leoporids are highly prized as courier mounts in plains regions. A light load for a great leoporid is up to 250 pounds; a heavy load is up to 500 pounds. However, in either case specially-designed saddles and bags are necessary (those designed for equines will not fit)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Leoporid, Great",
+    "variant_label": null,
+    "page": 50,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Leoporid, Great"
+    ],
+    "duplicated_in": []
+  }
+}

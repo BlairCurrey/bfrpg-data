@@ -1,0 +1,126 @@
+{
+  "id": "otter-giant",
+  "name": "Otter, Giant",
+  "sort_name": "otter giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "otter-common-and-giant",
+    "name": "Otter (Common and Giant)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16 (see below)",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(see below)"
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Swim 50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3+1",
+      "dungeon": {
+        "n": 1,
+        "sides": 3,
+        "mod": 1
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "L",
+      "types": [
+        "L"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "An Otter is a small or medium-sized semi-aquatic mammal with a long body. They are fast, maneuverable swimmers, and are playful and social.",
+    "A Giant Otter is similar in most ways but is much larger, being 10 to 15 feet in length, with a vicious bite. It is fairly intelligent and sometimes has small valuables in its den."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Otter (Common and Giant)",
+    "variant_label": "Giant",
+    "page": 55,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Otter, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

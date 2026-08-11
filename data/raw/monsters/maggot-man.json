@@ -1,0 +1,107 @@
+{
+  "id": "maggot-man",
+  "name": "Maggot-man",
+  "sort_name": "maggot man",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 (m)",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "4* (or more)",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(or more)"
+    },
+    "attacks": {
+      "raw": "1 fist + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 fist + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "fist + special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 8",
+      "class_name": "Magic-User",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U, V in lair",
+      "types": null,
+      "note": "U, V in lair"
+    },
+    "xp": {
+      "raw": "945 (MU-8 equivalent level)",
+      "value": 945,
+      "note": "(MU-8 equivalent level)"
+    }
+  },
+  "description": [
+    "Usually encountered wearing voluminous hooded robes, the Maggot-man is a strange form of the semi-undead remains of a powerful necromancer. Should the hood be removed or otherwise its true form revealed, it appears as a terrifying writhing mass of maggots in human form. A character that sees the true form must save vs. Spells (at -2 penalty) or else react as if struck by a cause fear spell, forcing the affected to flee for 2 turns. Anyone affected that is unable to flee will cower in place. Even those who successfully save are unnerved by the sight, and will have a -2 penalty to attacks or actions.",
+    "Even in undeath a maggot-man remains very intelligent and can cast spells as a Magic-User equivalent to twice its hit dice. If the GM utilizes the optional Necromancer supplement, then the maggot-man will usually be a Necromancer instead. In addition to spells the maggot-man attacks by striking its opponent. Anyone struck by a maggot-man has a 2 in 6 chance (1-2 on 1d6) of being afflicted by a special form of rot grub (see the Basic Fantasy RPG Core Rules). Anyone that subsequently dies from the rot grub will rise as a zombie under the control of the maggot-man for a short time as maggots strip the flesh off of the bones (2d4 days). If the maggot-man is defeated while such a rot-grub zombie endures, then the maggot-man will inhabit that body. The maggot-man will usually have one such infected zombie hidden away somewhere nearby as a contingency, though this requires a fairly regular supply of fresh corpses to maintain.",
+    "A maggot-man can only be hit by magical weapons or spells. As with all undead, it can be Turned by a Cleric (as a vampire), and is immune to sleep, charm, or hold spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Maggot-man*",
+    "variant_label": null,
+    "page": 53,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Maggot-man*"
+    ],
+    "duplicated_in": []
+  }
+}

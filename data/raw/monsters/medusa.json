@@ -1,0 +1,119 @@
+{
+  "id": "medusa",
+  "name": "Medusa",
+  "sort_name": "medusa",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4**",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 snakebite + gaze",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6+poison + petrification",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+poison + petrification"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Wild 1d4, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "320",
+      "value": 320,
+      "note": null
+    }
+  },
+  "description": [
+    "A medusa appears to be a human female with vipers growing from her head instead of hair. The gaze of a medusa will petrify any creature who meets it unless a save vs. Petrification is made. In general, any creature surprised by the medusa will meet its gaze. Those who attempt to fight the monster while averting their eyes suffer penalties of -4 on attack rolls and -2 to AC. It is safe to view a medusa's reflection in a mirror or other reflective surface; anyone using a mirror to fight a medusa suffers a penalty of -2 to attack and no penalty to AC. If a medusa sees its own reflection, it must save vs. Petrification itself; a petrified medusa is no longer able to petrify others, but the face of a medusa continues to possess the power to petrify even after death otherwise. Medusae instinctively avoid mirrors or other reflective surfaces, even drinking with their eyes closed, but if an attacker can manage to surprise the monster with a mirror she may see her reflection.",
+    "Further, the snakes growing from her head are poisonous (save vs. Poison or die in one turn). They attack as a group, not individually, once per round for 1d6 damage (plus the poison).",
+    "A medusa often wears garments that enhance its body while hiding its face behind a hood or veil. A typical medusa is 5 to 6 feet tall and about the same weight as a human.",
+    "Medusae are shy and reclusive, owing no doubt to the fact that, once the lair of one is found, any humans living nearby will not rest until she is slain. They are hateful creatures, however, and will seek to destroy as many humans as they can without being discovered."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Medusa",
+    "variant_label": null,
+    "page": 105,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Medusa"
+    ],
+    "duplicated_in": []
+  }
+}

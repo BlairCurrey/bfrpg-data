@@ -1,0 +1,131 @@
+{
+  "id": "pixie",
+  "name": "Pixie",
+  "sort_name": "pixie",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 dagger",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "dagger"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 10d4, Lair 10d4",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 10,
+        "sides": 4
+      },
+      "lair": {
+        "n": 10,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 (with Elf bonuses)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(with Elf bonuses)"
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "R, S",
+      "types": [
+        "R",
+        "S"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "Pixies are winged fairies often found in forested areas. They wear bright clothing, often including a cap and shoes with curled and pointed toes. A pixie stands about 2-1/2 feet tall and weighs about 30 pounds.",
+    "A pixie can become invisible at will, as many times per day as it wishes, and can attack while remaining invisible. Anyone attacking an invisible pixie does so with an attack penalty of -4 unless the attacker can somehow detect invisible creatures. Pixies may ambush their foes while invisible; if they do so, they surprise on 1-5 on 1d6.",
+    "Pixies are whimsical, enjoying nothing so much as a good joke or prank, especially at the expense of a “big person” like a human or demi-human.",
+    "Pixies can only fly for 3 turns maximum before requiring rest of at least one turn, during which time the pixie may walk at normal speed but may not fly."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Pixie",
+    "variant_label": null,
+    "page": 110,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Pixie"
+    ],
+    "duplicated_in": []
+  }
+}

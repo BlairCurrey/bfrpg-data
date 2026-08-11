@@ -1,0 +1,132 @@
+{
+  "id": "bronze-bird",
+  "name": "Bronze Bird",
+  "sort_name": "bronze bird",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 beak/1 wings or 1 feather throw",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d6 or 1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or 1d4"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 120' Swim 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 120.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d10, Lair 10d10",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 10
+      },
+      "lair": {
+        "n": 10,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special, see below",
+      "types": null,
+      "note": "Special, see below"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bronze Bird resembles a crane or similar water fowl. It dwells in regions of extreme heat such as volcanic lake shores. Each feather shines like polished metal, and indeed its body contains significant amounts of magical metals. The metal does not hinder it, and the bronze bird can move, fly, and otherwise behave normally.",
+    "The metal feathers of the bronze bird are the source of its high armor class. It attacks with its beak for 1d4 points of damage, and flails its wings lined with razor sharp feathers for 1d6 points of damage. Instead of striking with a wing, a bronze bird may choose to throw a dagger-like feather up to 30 feet, dealing 1d4 points of damage; in flight the range is 90 feet if thrown from above. One can only throw 2 such feather-daggers (one from each wing); the feathers grow back in 1d8 days. A bronze bird is immune to normal fire, receives a +1 bonus to saves against very hot or magical fire, and takes 1 less hit point of damage per die from such attacks.",
+    "Once removed from the bird, the feathers become completely non-magical. The feathers of a bronze bird are generally worth as much as 2d6 x 10 GP."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Bronze Bird",
+    "variant_label": null,
+    "page": 14,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Bronze Bird"
+    ],
+    "duplicated_in": []
+  }
+}

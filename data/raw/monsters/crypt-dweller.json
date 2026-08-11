@@ -1,0 +1,113 @@
+{
+  "id": "crypt-dweller",
+  "name": "Crypt Dweller",
+  "sort_name": "crypt dweller",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13 ‡",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1-2",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "1-2"
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Crypt Dweller is an undead creature improperly buried or placed into a grave that has been desecrated or defiled. It resembles a zombie, and is often mistaken for one. A crypt dweller attacks with clawed hands, or sometimes with a weapon if one was entombed with the creature. Its main defense is that it can only be damaged by magical weapons or spells.",
+    "Strikes from normal weapons will only make the crypt dweller pause slightly, making it lose initiative on the following round. Like all undead, it can be Turned by Clerics (as a wight), and are immune to sleep, charm, and hold spells. No form of mind reading or mental contact is of any use against it. A crypt dweller always fights until destroyed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Crypt Dweller*",
+    "variant_label": null,
+    "page": 21,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Crypt Dweller"
+    ],
+    "duplicated_in": []
+  }
+}

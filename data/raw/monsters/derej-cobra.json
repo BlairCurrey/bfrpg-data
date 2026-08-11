@@ -1,0 +1,110 @@
+{
+  "id": "derej-cobra",
+  "name": "Derej Cobra",
+  "sort_name": "derej cobra",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 (special, see below)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "(special, see below)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Special",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "Special"
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "A Derej Cobra's poison increases in virulence every time it hits. A derej cobra rolls 1d4 points of damage for its first hit, 1d6 for its second hit, and so on up to 1d12; after 1d12, the damage becomes 2d6, then 2d8, then 2d10. This increased damage potential is reduced 1 die level per turn after combat ends, to a minimum of 1d4."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Derej Cobra",
+    "variant_label": null,
+    "page": 24,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Derej Cobra"
+    ],
+    "duplicated_in": []
+  }
+}

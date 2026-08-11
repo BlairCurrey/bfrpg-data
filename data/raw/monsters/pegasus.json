@@ -1,0 +1,126 @@
+{
+  "id": "pegasus",
+  "name": "Pegasus",
+  "sort_name": "pegasus",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 hooves",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "hooves"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80' (10') Fly 160' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 80.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 160.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d12",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 12
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "The pegasus is a magnificent winged horse. Though highly prized as aerial steeds, pegasi are wild and shy creatures not easily tamed. A typical pegasus stands 6 feet high at the shoulder, weighs 1,500 pounds, and has a wingspan of 20 feet. A light load for a pegasus is up to 400 pounds; a heavy load, up to 900 pounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Pegasus",
+    "variant_label": null,
+    "page": 110,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Pegasus"
+    ],
+    "duplicated_in": []
+  }
+}

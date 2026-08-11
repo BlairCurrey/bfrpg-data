@@ -1,0 +1,109 @@
+{
+  "id": "gorgon",
+  "name": "Gorgon",
+  "sort_name": "gorgon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 gore or 1 breath",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 or petrification",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "or petrification"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "Gorgons are magical monsters resembling bulls made of iron. Their breath can turn living creatures to stone; it covers an area 60' long by 10' wide, and can be used as many times per day as the monster has hit dice, but no more often than every other round. A save vs. Petrification is allowed to resist.",
+    "A typical gorgon stands over 6 feet tall at the shoulder, measures 8 feet from snout to tail, and weighs about 4,000 pounds. Gorgons are nothing if not aggressive. They attack intruders on sight, attempting to gore or petrify them. There is no way to calm these furious creatures, and they are impossible to domesticate."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Gorgon",
+    "variant_label": null,
+    "page": 93,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Gorgon"
+    ],
+    "duplicated_in": []
+  }
+}

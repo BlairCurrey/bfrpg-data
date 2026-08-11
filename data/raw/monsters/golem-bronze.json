@@ -1,0 +1,113 @@
+{
+  "id": "golem-bronze",
+  "name": "Golem, Bronze",
+  "sort_name": "golem bronze",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "golem",
+    "name": "Golem"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "20 ‡",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "20** (+13)",
+      "value": 20,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 13,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 fist + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d10 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 10
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 80.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter:10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "5,650",
+      "value": 5650,
+      "note": null
+    }
+  },
+  "description": [
+    "Golems are magically created automatons of great power. Constructing one involves the employment of mighty magic and elemental forces. The animating force for a golem is an elemental spirit. The process of creating the golem binds the spirit to the artificial body and subjects it to the will of the golem’s creator.",
+    "Being mindless, golems generally do nothing without orders from their creators. They follow instructions explicitly and are incapable of any strategy or tactics. A golem’s creator can command it if the golem is within 60 feet and can see and hear its creator. If not actively commanded, a golem usually follows its last instruction to the best of its ability, though if attacked it returns the attack. The creator can give the golem a simple command to govern its actions in his or her absence. The golem’s creator can order the golem to obey the commands of another person (who might in turn place the golem under someone else’s control, and so on), but the golem’s creator can always resume control over his creation by commanding the golem to obey him alone.",
+    "Golems have immunity to most magical and supernatural effects, except when otherwise noted. They can only be hit by magical weapons.",
+    "These golems resemble statues made of bronze; unlike natural bronze statues, they never turn green from verdigris. A bronze golem is 10 feet tall and weighs about 4,500 pounds. A bronze golem cannot speak or make any vocal noise, nor does it have any distinguishable odor. It moves with a ponderous but smooth gait. Each step causes the floor to tremble unless it is on a thick, solid foundation.",
+    "The interior of a bronze golem is molten metal. Creatures hit by one in combat suffer an additional 1d10 damage from the heat (unless resistant to heat or fire). If one is hit in combat, molten metal spurts out, spraying the attacker for 2d6 damage. A save vs. Death Ray is allowed to avoid the metal spray.",
+    "When a bronze golem enters combat, there is a cumulative 1% chance each round that its elemental spirit will break free. Such a golem will go on a rampage, attacking the nearest living creature or smashing some object smaller than itself if no creature is within reach, then moving on to cause more destruction. The golem’s creator, if within 60 feet, can try to regain control by speaking firmly and persuasively to the golem; he or she must make a save vs. Spells to succeed at this, and at least 1 round of time is required for each check. It takes 1 round of inactivity by the golem to reset the chance it will go berserk to 0%."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Golem, Bronze*",
+    "variant_label": null,
+    "page": 91,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Golem, Bronze"
+    ],
+    "duplicated_in": []
+  }
+}

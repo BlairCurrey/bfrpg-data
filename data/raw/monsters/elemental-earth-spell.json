@@ -1,0 +1,111 @@
+{
+  "id": "elemental-earth-spell",
+  "name": "Elemental, Earth (Spell)",
+  "sort_name": "elemental earth spell",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "elemental",
+    "name": "Elemental"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "22 ‡",
+      "value": 22,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "16* (+12)",
+      "value": 16,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 12,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "-- 20' (10') --",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": "--  --"
+    },
+    "no_appearing": {
+      "raw": "-- special --",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "-- special --"
+    },
+    "save_as": {
+      "raw": "Fighter: 16",
+      "class_name": "Fighter",
+      "level": 16,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "-- 10 --",
+      "value": null,
+      "note": "-- 10 --"
+    },
+    "treasure_type": {
+      "raw": "-- None --",
+      "types": null,
+      "note": "-- None --"
+    },
+    "xp": {
+      "raw": "3,385",
+      "value": 3385,
+      "note": null
+    }
+  },
+  "description": [
+    "Elementals are incarnations of the elements that compose existence.",
+    "It is possible to summon an elemental by one of three means: By the use of a staff, or of a device, or by casting a spell. For each elemental type, separate statistics are provided for each of these three categories.",
+    "Due to their highly magical nature, elementals cannot be harmed by non-magical weapons.",
+    "Earth elementals resemble crude, headless humanoid statues, with clublike hands and feet. They cannot cross a body of water wider than their own height. Earth elementals take double damage when attacked by fire (including fire elementals). They do an additional 1d8 points of damage against creatures, vehicles, or structures which rest on the ground."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Elemental, Earth*",
+    "variant_label": "Spell",
+    "page": 78,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Elemental, Earth (Spell)"
+    ],
+    "duplicated_in": []
+  }
+}

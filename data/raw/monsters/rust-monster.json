@@ -1,0 +1,107 @@
+{
+  "id": "rust-monster",
+  "name": "Rust Monster",
+  "sort_name": "rust monster",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5*",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 antenna",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "antenna"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "405",
+      "value": 405,
+      "note": null
+    }
+  },
+  "description": [
+    "The hide of these creatures varies in color from a yellowish tan underside to a rust-red upper back. A rust monster’s prehensile antennae can rust metals on contact. The typical rust monster measures 5 feet long and 3 feet high, weighing 200 pounds.",
+    "A rust monster's touch transforms metal objects into rust (or verdigris, or other oxides as appropriate). Non-magical metal attacked by a rust monster, or that touches the monster (such as a sword used to attack it), is instantly ruined. A non-magical metal weapon used to attack the monster does half damage before being destroyed. Magic weapons or armor lose one “plus” each time they make contact with the rust monster; this loss is permanent.",
+    "The metal oxides created by this monster are its food; a substantial amount of metal dropped in its path may cause it to cease pursuit of metal-armored characters. Use a morale check to determine this."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Rust Monster*",
+    "variant_label": null,
+    "page": 113,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Rust Monster"
+    ],
+    "duplicated_in": []
+  }
+}

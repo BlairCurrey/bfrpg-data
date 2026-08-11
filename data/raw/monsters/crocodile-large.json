@@ -1,0 +1,124 @@
+{
+  "id": "crocodile-large",
+  "name": "Crocodile, Large",
+  "sort_name": "crocodile large",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "crocodile",
+    "name": "Crocodile"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' (10') Swim 30' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "Crocodiles are aggressive predators 11 to 12 feet long. They lie mostly submerged in rivers or marshes, with only their eyes and nostrils showing, waiting for prey to come within reach; when in their natural element, they surprise on 1-4 on 1d6.",
+    "Large Crocodiles: These huge creatures are from 12-20 feet long. Large crocodiles fight and behave like their smaller cousins.",
+    "Giant Crocodiles: These huge creatures usually live in salt water and are generally more than 20 feet long. Giant crocodiles fight and behave like their smaller cousins."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Crocodile",
+    "variant_label": "Large",
+    "page": 66,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Crocodile, Large"
+    ],
+    "duplicated_in": []
+  }
+}

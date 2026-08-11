@@ -1,0 +1,108 @@
+{
+  "id": "sewer-boar",
+  "name": "Sewer Boar",
+  "sort_name": "sewer boar",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 charge",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 bite, 1d12 charge",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "bite, 1d12 charge"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Charge 90’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Charge 90’"
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6, Lair 2D8",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": null,
+      "note": "Lair 2D8"
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "670",
+      "value": 670,
+      "note": null
+    }
+  },
+  "description": [
+    "A Sewer Boar is a boar that lives in sewers, mud hollows, and marshes. It can grow up to 10 feet long and 5 feet tall. The sewer boar has thick brown fur and is covered in a layer of extraordinarily thick blubber; it is so thick that any non-magical weapon will be stuck in the hide unless a Strength check is made. The sewer boar takes half-damage from all weapons except spears, which are the only ones that can pierce the flesh deep enough to cause significant harm. A sewer boar can charge 90 feet and in doing so deals damage to all in its path unless a save vs. Death Ray is made to get out of the way."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Boar, Sewer",
+    "variant_label": null,
+    "page": 67,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Sewer Boar"
+    ],
+    "duplicated_in": []
+  }
+}

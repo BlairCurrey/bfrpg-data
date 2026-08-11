@@ -1,0 +1,123 @@
+{
+  "id": "doppleganger",
+  "name": "Doppleganger",
+  "sort_name": "doppleganger",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 fist",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "fist"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d6, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "Dopplegangers are strange beings that are able to take on the shapes of those they encounter; they can also read minds (as the spell, ESP, but with no limit of duration). In its natural form, the creature looks more or less humanoid, but slender and frail, with gangly limbs and half-formed features. The flesh is pale and hairless. Its large, bulging eyes are yellow with slitted pupils. A doppleganger is hardy, with a natural agility not in keeping with its frail appearance. In its natural form a doppleganger is about 5½ feet tall and weighs about 150 pounds.",
+    "Dopplegangers make excellent use of their natural mimicry to stage ambushes, bait traps, and infiltrate humanoid society. Although not usually evil, they are interested only in themselves and regard all others as playthings to be manipulated and deceived.",
+    "When in its natural form, a doppleganger strikes with its powerful fists. In the shape of a warrior or some other armed person, it attacks with whatever weapon is appropriate. In such cases, it uses its mind reading power to employ the same tactics and strategies as the person it is impersonating."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Doppleganger",
+    "variant_label": null,
+    "page": 69,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Doppleganger"
+    ],
+    "duplicated_in": []
+  }
+}

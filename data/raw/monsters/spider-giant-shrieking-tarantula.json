@@ -1,0 +1,113 @@
+{
+  "id": "spider-giant-shrieking-tarantula",
+  "name": "Spider, Giant Shrieking Tarantula",
+  "sort_name": "spider giant shrieking tarantula",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7*",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "735",
+      "value": 735,
+      "note": null
+    }
+  },
+  "description": [
+    "A Shrieking Tarantula is a rare, aberrant form of the regular giant tarantula. It is about the size of a horse and has red leg-joints. A shrieking tarantula is somewhat intelligent but is driven by its hunting instincts.",
+    "Its bite is deadly; those bitten must save vs. Poison or be forced to dance wildly. The dance lasts 2d10 rounds, during which time the victim has a -4 penalty on attacks and further saving throws. Thieves or characters with similar Thief-like abilities may not utilize such skills while dancing. Onlookers must save vs. Spells or begin dancing themselves; such “secondary” victims suffer the same penalties as above, but they will only dance for 2d4 rounds. During each round that those bitten are dancing, they must save vs. Poison again or take 1d4 points of damage. The secondary victims do not suffer this effect. Neutralize poison will cure the original victim, and dispel magic will stop the dance for all victims in the area of effect, whether original or secondary.",
+    "In addition to its normal attack, the shrieking tarantula may flick a cloud of urticating hairs from its abdomen at an enemy. This fills an area of a 20 foot radius, and persists for one round. Creatures caught within the area of effect suffer a painful, itching rash, and for the next turn must save vs. Poison each round. A failed save indicates that the victim spends that entire round scratching and screaming. These hairs may be used only once, as it takes a week to regrow.",
+    "Finally, the shrieking tarantula can emit a shriek; those within 10 feet must save vs. Paralyzation or be stunned and unable to act for 1 round. When hunting, the spider often stuns its prey before binding it in silken thread, thus rendering its prey helpless so it can be be fed upon later."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Spider, Giant Shrieking Tarantula",
+    "variant_label": null,
+    "page": 71,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Spider, Giant Shrieking Tarantula"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "dragon-ice",
+  "name": "Dragon, Ice",
+  "sort_name": "dragon ice",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "dragon",
+    "name": "Dragon"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "14** (+10)",
+      "value": 14,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 10,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or 1 breath, 1 tail",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 6d6 bite 14d8 breath 2d6 tail",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 6d6 bite 14d8 breath 2d6 tail"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 80'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 14",
+      "class_name": "Fighter",
+      "level": 14,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "G, H",
+      "types": [
+        "G",
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "2730",
+      "value": 2730,
+      "note": null
+    }
+  },
+  "description": [
+    "Dragons are large (sometimes very large) winged reptilian monsters. Unlike wyverns, dragons have four legs as well as two wings; this is how experts distinguish “true” dragons from other large reptilian monsters. All dragons are long-lived, and they grow slowly for as long as they live. For this reason, they are described as having seven “age categories,” ranging from 3 less to 3 more hit dice than the average. For convenience, a table is provided following the description of each dragon type; this table shows the variation in hit dice, damage from their various attacks, and other features peculiar to dragons.",
+    "Additional details about dragons can be found in the Basic Fantasy RPG Core Rules.",
+    "An exceedingly rare breed of dragon from the frozen north, the Ice Dragon is clad in extremely thick and almost transparent scales, colored like lightly-frosted glass that is paler on the stomach and chest. It is around 15 feet to 20 feet tall and 80 feet to 120 feet long, with a wingspan of 200 feet. An ice dragon is notoriously spiky, developing clear, horn-like growths across the length of its body as well as long, serrated claws. An ice dragon is deviously intelligent and is usually neutral in outlook, although prone to disdain of the lesser races, having been described as cold and calculating by those that have survived encounters with it.",
+    "An ice dragon prefers to stalk its quarry for lengthy amounts of time, hunting humanoids for entertainment and often deliberately leaving dead beasts such as griffons and bears in its path. It subconsciously alters the local weather, causing freak snowstorms and blizzards wherever it ranges. While walking on snow, it leaves no footprints. It can also disguise itself completely by burrowing underneath snow or ice, often using this to ambush its prey, surprising on 1-5 on 1d6.",
+    "An ice dragon is also an adept spell caster, able to cast spells of up to 5th level, similar to an age category 6 gold dragon. In addition to this, once per encounter, it can project an illusion of itself to a distance up to 400 feet; it can also replicate sound, smell, and touch. The illusion will disappear after its target takes over 30 points of damage.",
+    "A young ice dragon has never been sighted, leading some to believe that they are extremely ancient white dragons or perhaps a dying species, which would explain the rarity of sightings. It is also believed that it hibernates for very long periods of time, possibly even hundreds of years, under ice sheets and inside of glaciers."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dragon, Ice",
+    "variant_label": null,
+    "page": 24,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dragon, Ice"
+    ],
+    "duplicated_in": []
+  }
+}

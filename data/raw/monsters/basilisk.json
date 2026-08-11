@@ -1,0 +1,130 @@
+{
+  "id": "basilisk",
+  "name": "Basilisk",
+  "sort_name": "basilisk",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6**",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite/1 gaze",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        },
+        {
+          "count": 1,
+          "label": "gaze"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10/petrification",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        },
+        {
+          "dice": null,
+          "label": "petrification"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d6, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "610",
+      "value": 610,
+      "note": null
+    }
+  },
+  "description": [
+    "A basilisk is an eight-legged reptilian monster that petrifies living creatures with a mere gaze. A basilisk usually has a dull brown body with a yellowish underbelly. Some specimens sport a short, curved horn atop the nose. An adult basilisk’s body grows to about 6 feet long, not including its tail, which can reach an additional length of 5 to 7 feet. The creature weighs about 300 pounds.",
+    "Any living creature which meets the gaze of the basilisk must save vs. Petrification or be turned to stone instantly. In general, any creature surprised by the basilisk will meet its gaze. Those who attempt to fight the monster while averting their eyes suffer penalties of -4 to attack and -2 to AC. It is possible to use a mirror to fight the monster, in which case the penalties are -2 to attack and no penalty to AC. If a basilisk sees its own reflection in a mirror it must save vs. Petrification or be turned to stone; a petrified basilisk loses its power to petrify. Basilisks instinctively avoid mirrors or other reflective surfaces, even drinking with their eyes closed, but if an attacker can manage to surprise the monster with a mirror it may see its reflection."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Basilisk",
+    "variant_label": null,
+    "page": 57,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Basilisk"
+    ],
+    "duplicated_in": []
+  }
+}

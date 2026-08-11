@@ -1,0 +1,121 @@
+{
+  "id": "giant-hill",
+  "name": "Giant, Hill",
+  "sort_name": "giant hill",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (13)",
+      "value": 15,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 giant weapon (club)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 2d4, Lair 2d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E plus 1d8x1000 gp",
+      "types": null,
+      "note": "E plus 1d8x1000 gp"
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "The smallest of giants, adult hill giants stand between ten and twelve feet in height and weigh about 1,100 pounds. Hill giants can live to be 200 years old. Skin color among hill giants ranges from light tan to deep ruddy brown. They have brown or black hair and eyes the same color. They wear layers of crudely prepared hides, which they seldom wash or repair, preferring to simply add more hides as the old ones wear out.",
+    "Whether attacking with a weapon or st, hill giants deal 2d8 damage. Hill giants are brutish and aggressive. They are sometimes found leading groups of ogres or bugbears. Hill giants often keep dire wolves as pets."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Giant, Hill",
+    "variant_label": null,
+    "page": 86,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Giant, Hill"
+    ],
+    "duplicated_in": []
+  }
+}

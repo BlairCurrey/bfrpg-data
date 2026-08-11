@@ -1,0 +1,129 @@
+{
+  "id": "orog",
+  "name": "Orog",
+  "sort_name": "orog",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (11)",
+      "value": 15,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10+1 or by weapon +1",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10,
+            "mod": 1
+          },
+          "label": "or by weapon +1"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8, Wild 2d10, Lair 4d10",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 2,
+        "sides": 10
+      },
+      "lair": {
+        "n": 4,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "S, T, U each: A in lair",
+      "types": null,
+      "note": "S, T, U each: A in lair"
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "Orogs are a fierce militaristic race of humanoids related to orcs. They are sometimes referred to as great orcs and are believed to be the descendants of orc/ogre hybrids. An orog resembles an orc but is larger and more muscular, standing between 6 and 7 feet tall and weighing 250 pounds on average. An orog is highly intelligent and often leads a group of orcs or serve orcish leaders as special bodyguards. They sometimes hire themselves out as mercenaries for other humanoids and giants.",
+    "An orog has Darkvision to 60 feet. It speaks the language of orcs as well as Common and possibly Goblin, Dwarven, or Elvish.",
+    "An orog sometimes marches into battle carrying a special standard representing their clan. While fighting under a standard all orogs and allied orcs gain a +1 bonus to attack rolls and morale.",
+    "The statistics given above is for a standard orog in chain mail armor and wielding a two-handed weapon. One out of every eight orogs will be a seasoned veteran of 5 HD (360 XP) with a +2 bonus to damage. Normal orogs led by a seasoned veteran gain a +1 bonus to their morale. In lairs of 16 or more orogs, there will be a chieftain of 7 HD (670 XP), AC 17 (11), and has a +3 bonus to damage. In their lair orogs never fail a morale check as long as the chieftain is alive."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Orog",
+    "variant_label": null,
+    "page": 58,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Orog"
+    ],
+    "duplicated_in": []
+  }
+}

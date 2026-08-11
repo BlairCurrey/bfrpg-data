@@ -1,0 +1,118 @@
+{
+  "id": "hell-steed",
+  "name": "Hell Steed",
+  "sort_name": "hell steed",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 to 16",
+      "value": null,
+      "range": {
+        "min": 14,
+        "max": 16
+      },
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3** to 5**",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 3,
+        "max": 5
+      },
+      "special_ability_stars": 4,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 hooves, 1 bite or 1 breath",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 hoof, 1d10 bite, 1d6 per HD breath",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "hoof, 1d10 bite, 1d6 per HD breath"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80' (10') Fly 160' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 80.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 160.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1 (+1 Dread Horseman)",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "1 (+1 Dread Horseman)"
+    },
+    "save_as": {
+      "raw": "Fighter: 3 to 5",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": "to 5"
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "205 to 450",
+      "value": 205,
+      "note": "to 450"
+    }
+  },
+  "description": [
+    "Hell Steeds are horses born from Hell; these beasts are often used as war mounts for dread horsemen. This horse has a withered, skeletal look about it, and a hide colored blood red, bone white, or ash black. Its hooves, mane, and tail are all made out of hellish green fire and it breathes such flames. A hell steed can also fly as if running on the air itself, leaving a trail of flaming green hoof prints in its wake. As an undead, it is immune to sleep, charm, and hold magic, and can be Turned by a Cleric, of the appropriate HD level.",
+    "Aggressive and territorial, a hell steed will attack anything that it believes to be a threat or competitor. In combat it mainly attacks with its hooves and a bite. It can also breathe fire in a 15 foot long by 15 foot wide cone for 1d6 damage per HD; those in the area-of-effect may save vs. Dragon Breath for half damage. The hell steed may breathe fire a number of times per day equal to its Hit Dice."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Hell Steed",
+    "variant_label": null,
+    "page": 44,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Hell Steed"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "dinosaur-raptor-velociraptor",
+  "name": "Dinosaur, Raptor (Velociraptor)",
+  "sort_name": "dinosaur raptor velociraptor",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "dinosaur-raptor",
+    "name": "Dinosaur, Raptor"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4 or 1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or 1d4"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 2d4, Lair 2d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Deinonychus is a medium-sized feathered dinosaur, weighting approximately 150 pounds and reaching about 11 feet in length from nose to tail. Deinonychus is an avid predator and a skilled pack-hunter, that attacks by biting or leaping and using its formidable claws. Against large prey a deinonychus will bite and hold on in order to use its claws for automatic damage each round; however while holding its AC drops to 11.",
+    "The Velociraptor is a small feathered dinosaur, weighing about 30 pounds and similar in size to a turkey. It acts and attacks in a similar manner to the deinonychus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Dinosaur, Raptor",
+    "variant_label": "Velociraptor",
+    "page": 26,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Dinosaur, Raptor (Velociraptor)",
+      "Velociraptor (Dinosaur, Raptor)"
+    ],
+    "duplicated_in": []
+  }
+}

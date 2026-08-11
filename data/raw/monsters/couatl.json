@@ -1,0 +1,127 @@
+{
+  "id": "couatl",
+  "name": "Couatl",
+  "sort_name": "couatl",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9+** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "+   (AB +8)"
+    },
+    "attacks": {
+      "raw": "1 bite / 1 constrict or spells/powers",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 + poison/2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "+ poison"
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2 Wild, Lair 1d6",
+      "dungeon": null,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": "1d2 Wild"
+    },
+    "save_as": {
+      "raw": "Fighter: 9+",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": "+"
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B, I",
+      "types": [
+        "B",
+        "I"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "The powerful and legendary Couatl is a large serpent with a pair of feathered wings; since it is a shape-changer, one rarely sees this form. It can speak Common, communicate freely with reptiles and avians, or may use telepathic communication with intelligent creatures. A couatl has keen senses, including paranormal, which gives it the equivalent of Darkvision with a 90 foot range. A couatl is a benevolent force of goodness, and is rarely aggressive unless first attacked.",
+    "When pressed into direct physical combat, a couatl will bite for 1d3 points of damage plus a deadly poison (save vs. Poison or die instantly). In addition, the couatl wraps about its foe, causing 2d4 points of damage from constriction each round. However, a couatl prefers to attack from the air, using spells or other powers.",
+    "A couatl casts spells as either a Magic-user (40%), Cleric (40%), or sometimes as both (20%), equivalent to their hit dice (9th level). In addition, any couatl can, at will, cast detect evil, detect invisibility, detect magic, ESP, and read languages. A couatl can also become invisible and insubstantial (incorporeal). In this form, it moves at half speed in any direction, and can move through solid objects freely. A couatl can teleport twice per day.",
+    "A couatl can polymorph itself freely, and will not hesitate to change into another, more effective form in combat."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Couatl",
+    "variant_label": null,
+    "page": 20,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Couatl"
+    ],
+    "duplicated_in": []
+  }
+}

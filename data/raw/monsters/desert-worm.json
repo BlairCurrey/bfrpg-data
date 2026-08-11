@@ -1,0 +1,103 @@
+{
+  "id": "desert-worm",
+  "name": "Desert Worm",
+  "sort_name": "desert worm",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40’ Burrow 30’",
+      "modes": null,
+      "note": "40’ Burrow 30’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Desert Worm is a large carnivorous creature, with a round mouth ringed with several rows of sharp teeth. A desert worm has no eyes nor olfactory organs, but it can sense movement on the ground within 20 feet. It spends most of its life burrowing beneath the sands. A desert worm will eventually leave a potential victim alone if it no longer senses any movement within that area. On a natural 20 attack roll, a victim of up to dwarf size will be swallowed whole, suffering 1d6 points of damage per round thereafter. Only one such victim may be swallowed at a time. A swallowed creature can cut its way out by dealing 5 or more points of damage with a small edged weapon such as a dagger."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Desert Worm",
+    "variant_label": null,
+    "page": 25,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Desert Worm"
+    ],
+    "duplicated_in": []
+  }
+}

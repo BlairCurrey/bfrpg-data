@@ -1,0 +1,127 @@
+{
+  "id": "salamander-sand",
+  "name": "Salamander, Sand",
+  "sort_name": "salamander sand",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "salamander",
+    "name": "Salamander"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18 (m)",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "7* (+4)",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 4,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + petrification",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ petrification"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Wild 2d4, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "L",
+      "types": [
+        "L"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "735",
+      "value": 735,
+      "note": null
+    }
+  },
+  "description": [
+    "Salamanders are large, lizard-like elemental creatures. They arrive through the conjuring of nature forces by high-level Magic-Users. Due to their highly magical nature, they cannot be harmed by non-magical weapons.",
+    "Sand Salamanders come from the Element of Earth. A sand salamander resembles a giant sea turtle with six flippers and a serpentine neck and head, with scales of varying shades of gray or brown.",
+    "The sand salamander's most feared attack is its bite; anyone bitten by one must save vs. Petrify or be turned to stone. In addition to attacking, a sand salamander can temporarily transform any stone within a 20 feet radius into sand. Characters in the affected area must save vs. Paralysis each round in order to move through the sand, and if the save is successful, the character is still reduced to half his or her normal movement.",
+    "A sand salamander is immune to piercing attacks and suffers half damage from cutting attacks. It is intelligent and can speak the language of the Element of Earth; many may also know Elvish, Common, or Dragon."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Salamander, Sand*",
+    "variant_label": null,
+    "page": 65,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Salamander, Sand*"
+    ],
+    "duplicated_in": []
+  }
+}

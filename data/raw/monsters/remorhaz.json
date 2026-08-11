@@ -1,0 +1,121 @@
+{
+  "id": "remorhaz",
+  "name": "Remorhaz",
+  "sort_name": "remorhaz",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7* to 14* (AB +11)",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 7,
+        "max": 14
+      },
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +11)"
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "4d6 (7-8 HD), 5d6 (9-12 HD), or6d6 (13-14 HD)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 4,
+            "sides": 6
+          },
+          "label": "(7-8 HD), 5d6 (9-12 HD), or6d6 (13-14 HD)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Burrow 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "burrow",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: by HD",
+      "class_name": "Fighter",
+      "level": null,
+      "as_hit_dice": false,
+      "note": ": by HD"
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D (see below)",
+      "types": null,
+      "note": "D (see below)"
+    },
+    "xp": {
+      "raw": "7 HD 735; 8 HD 945; 9 HD 1150;10 HD 1,390; 11 HD 1,670;12 HD 1,975; 13 HD 2,285;14 HD 2,615",
+      "value": 7,
+      "note": "HD 735; 8 HD 945; 9 HD 1150;10 HD 1,390; 11 HD 1,670;12 HD 1,975; 13 HD 2,285;14 HD 2,615"
+    }
+  },
+  "description": [
+    "A Remorhaz is light blue in color but pulses with a reddish glow from the heat its body produces. It is a little more than 20 feet long and about 5 feet wide, and weighs about 10,000 pounds. A remorhaze hides under the snow and ice until it hears movement above it, attacking with surprise.",
+    "On an attack roll of 20, the remorhaz swallows prey of small or medium size whole. Once inside, the opponent takes 2d8 points of bludgeoning damage plus 8d6 points of fire damage per round from the remorhaz’s gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 15). Once the victim exits, muscular action closes the hole; another swallowed opponent must cut his or her own way out.",
+    "An enraged remorhaz generates heat so intense that anything touching its body takes points of 8d6 fire damage. Creatures striking a remorhaz with natural or unarmed attacks are subject to this damage, but creatures striking with melee weapons are not. This heat can melt or char weapons; any non-magical weapon will be destroyed on a hit. Magical weapons are allowed a save vs. Dragon Breath to avoid destruction, adding any relevant attack bonus to the roll. Treasure recovered will probably be heat resistant, for obvious reasons."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Remorhaz",
+    "variant_label": null,
+    "page": 62,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Remorhaz"
+    ],
+    "duplicated_in": []
+  }
+}

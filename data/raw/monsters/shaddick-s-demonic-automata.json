@@ -1,0 +1,114 @@
+{
+  "id": "shaddick-s-demonic-automata",
+  "name": "Shaddick's Demonic Automata",
+  "sort_name": "shaddick s demonic automata",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12**",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "6 blades or spell",
+      "parsed": [
+        {
+          "count": 6,
+          "label": "blades or spell"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d12 blade, by spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 12
+          },
+          "label": "blade, by spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "A",
+      "types": [
+        "A"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "2,075",
+      "value": 2075,
+      "note": null
+    }
+  },
+  "description": [
+    "Demonic Automata were created by the mad wizard Shaddick in an attempt to create artificial life separate from the gods. A demonic automaton is an entity of nightmares, a towering construct made of burnished metal in the shape of a man. It will repulse any who behold it to such an extent that they must make a save vs. Magic Wands or start madly babbling until calmed by a casting of remove fear. Once this save has been passed they are immune to this effect.",
+    "A demonic automaton has numerous blades sprouting from its back on long spindle-like arms. These blades are used to slice at anything that gets near the automata. A demonic automaton hates all life and will fight until destroyed.",
+    "Three times per day a demonic automaton can call upon the power of Shaddick, giving it the ability to cast a Magic-User spell of up to third level."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Shaddick's Demonic Automata",
+    "variant_label": null,
+    "page": 68,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Shaddick's Demonic Automata"
+    ],
+    "duplicated_in": []
+  }
+}

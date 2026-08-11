@@ -1,0 +1,164 @@
+{
+  "id": "zoog",
+  "name": "Zoog",
+  "sort_name": "zoog",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1/2",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 dagger or 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "3d4",
+      "dungeon": {
+        "n": 3,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 1",
+      "class_name": "Magic-User",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "P, J in lair",
+      "types": null,
+      "note": "P, J in lair"
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "A Zoog is a small rodent-like being with sharp teeth and small tentacles in its mouth. They despise cats and will work diligently to eliminate any feline creatures or beings in the area. Zoogs congregate in family units and are quite intelligent. They use tools, and one can often find zoogs that have magical ability (up to 1d6 levels of Magic-User with +1 hit point per level added). A zoog climbs trees much like a squirrel may.",
+    "\"In the tunnels of that twisted wood, whose low prodigious oaks twine groping boughs and shine dim with the phosphorescence of strange fungi, dwell the furtive and secretive zoogs;\"",
+    "-H.P. Lovecraft, Dream-Quest of Unknown Kadath",
+    "Open Game License",
+    "Designation of Open Game Content: The entire text of The Basic Fantasy Field Guide 2 (except the Open Game License, as explained below) is Open Game Content, released under the Open Game License, Version 1.0a (reproduced below) as described in Section 1(d) of the License. Artwork incorporated in this document is not Open Game Content, and remains the property of the copyright holder.",
+    "Designation of Product Identity: Product identity is not Open Game Content. The following is designated as product identity pursuant to OGL v1.0a(1)(e) and (7): (A) product and product line names, including Basic Fantasy Role-Playing Game; (B) all artwork, logos, symbols, graphic designs, depictions, likenesses, formats, poses, concepts, themes and graphic, photographic and other visual representations, including the “eye” logo, which is the personal trademark of Chris Gonnerman for his various products; (C) logos and trademarks, including any trademark or registered trademark clearly identified as product identity by the owner of the product identity, and which specifically excludes the open game content.",
+    "More information on the Open Game License can be found at:",
+    "http://www.wizards.com/d20",
+    "The terms of the Open Game License Version 1.0a are as follows:",
+    "The following text is the property of Wizards of the Coast, Inc. and is Copyright 2000 Wizards of the Coast, Inc (\"Wizards\"). All Rights Reserved.",
+    "1. Definitions: (a)\"Contributors\" means the copyright and/or trademark owners who have contributed Open Game Content; (b)\"Derivative Material\" means copyrighted material including derivative works and translations (including into other computer languages), potation, modification, correction, addition, extension, upgrade, improvement, compilation, abridgment or other form in which an existing work may be recast, transformed or adapted; (c) \"Distribute\" means to reproduce, license, rent, lease, sell, broadcast, publicly display, transmit or otherwise distribute; (d)\"Open Game Content\" means the game mechanic and includes the methods, procedures, processes and routines to the extent such content does not embody the Product Identity and is an enhancement over the prior art and any additional content clearly identified as Open Game Content by the Contributor, and means any work covered by this License, including translations and derivative works under copyright law, but specifically excludes Product Identity. (e) \"Product Identity\" means product and product line names, logos and identifying marks including trade dress; artifacts; creatures characters; stories, storylines, plots, thematic elements, dialogue, incidents, language, artwork, symbols, designs, depictions, likenesses, formats, poses, concepts, themes and graphic, photographic and other visual or audio representations; names and descriptions of characters, spells, enchantments, personalities, teams, personas, likenesses and special abilities; places, locations, environments, creatures, equipment, magical or supernatural abilities or effects, logos, symbols, or graphic designs; and any other trademark or registered trademark clearly identified as Product identity by the owner of the Product Identity, and which specifically excludes the Open Game Content; (f) \"Trademark\" means the logos, names, mark, sign, motto, designs that are used by a Contributor to identify itself or its products or the associated products contributed to the Open Game License by the Contributor (g) \"Use\", \"Used\" or \"Using\" means to use, Distribute, copy, edit, format, modify, translate and otherwise create Derivative Material of Open Game Content. (h) \"You\" or \"Your\" means the licensee in terms of this agreement.",
+    "2. The License: This License applies to any Open Game Content that contains a notice indicating that the Open Game Content may only be Used under and in terms of this License. You must affix such a notice to any Open Game Content that you Use. No terms may be added to or subtracted from this License except as described by the License itself. No other terms or conditions may be applied to any Open Game Content distributed using this License.",
+    "3. Offer and Acceptance: By Using the Open Game Content You indicate Your acceptance of the terms of this License.",
+    "4. Grant and Consideration: In consideration for agreeing to use this License, the Contributors grant You a perpetual, worldwide, royalty-free, non-exclusive license with the exact terms of this License to Use, the Open Game Content.",
+    "5. Representation of Authority to Contribute: If You are contributing original material as Open Game Content, You represent that Your Contributions are Your original creation and/or You have sufficient rights to grant the rights conveyed by this License.",
+    "6. Notice of License Copyright: You must update the COPYRIGHT NOTICE portion of this License to include the exact text of the COPYRIGHT NOTICE of any Open Game Content You are copying, modifying or distributing, and You must add the title, the copyright date, and the copyright holder's name to the COPYRIGHT NOTICE of any original Open Game Content you Distribute.",
+    "7. Use of Product Identity: You agree not to Use any Product Identity, including as an indication as to compatibility, except as expressly licensed in another, independent Agreement with the owner of each element of that Product Identity. You agree not to indicate compatibility or co-adaptability with any Trademark or Registered Trademark in conjunction with a work containing Open Game Content except as expressly licensed in another, independent Agreement with the owner of such Trademark or Registered Trademark. The use of any Product Identity in Open Game Content does not constitute a challenge to the ownership of that Product Identity. The owner of any Product Identity used in Open Game Content shall retain all rights, title and interest in and to that Product Identity.",
+    "8. Identification: If you distribute Open Game Content You must clearly indicate which portions of the work that you are distributing are Open Game Content.",
+    "9. Updating the License: Wizards or its designated Agents may publish updated versions of this License. You may use any authorized version of this License to copy, modify and distribute any Open Game Content originally distributed under any version of this License.",
+    "10. Copy of this License: You MUST include a copy of this License with every copy of the Open Game Content You Distribute.",
+    "11. Use of Contributor Credits: You may not market or advertise the Open Game Content using the name of any Contributor unless You have written permission from the Contributor to do so.",
+    "12. Inability to Comply: If it is impossible for You to comply with any of the terms of this License with respect to some or all of the Open Game Content due to statute, judicial order, or governmental regulation then You may not Use any Open Game Material so affected.",
+    "13. Termination: This License will terminate automatically if You fail to comply with all terms herein and fail to cure such breach within 30 days of becoming aware of the breach. All sublicenses shall survive the termination of this License.",
+    "14. Reformation: If any provision of this License is held to be unenforceable, such provision shall be reformed only to the extent necessary to make it enforceable.",
+    "15. COPYRIGHT NOTICE",
+    "Open Game License v 1.0 Copyright 2000, Wizards of the Coast, Inc.",
+    "System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Rich Baker, Andy Collins, David Noonan, Rich Redman, Bruce R. Cordell, John D. Rateliff, Thomas Reid, James Wyatt, based on original material by E. Gary Gygax and Dave Arneson.",
+    "Castles & Crusades: Players Handbook, Copyright 2004, Troll Lord Games; Authors Davis Chenault and Mac Golden.",
+    "Castles & Crusades: Monsters Product Support, Copyright 2005, Troll Lord Games.",
+    "Basic Fantasy Role-Playing Game Copyright © 2006-2016 Chris Gonnerman.",
+    "The Basic Fantasy Field Guide Copyright © 2010-2017 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors.",
+    "Dragophant (and Alpha) Copyright © 2015 arcbolt21.",
+    "Ghostcap Bloom © 2016 aRealDead1",
+    "Leprechaun Copyright © 2015 Alan Vetter.",
+    "Dracomanders, Hivelings, Lightning Salamander, Paper Tiger, Shambling Mound Copyright © 2015-2017 Chris Gonnerman.",
+    "Malebranche, Pipe Beast Copyright © 2013 Dave Gerard.",
+    "Drax'xion Copyright © 2015 Dreamakuma.",
+    "Advi (Avenger, Charity, Diligence), Battle Bear, Bone Chimera, Cacophony, Curse, Dreadnought, Dream Bear, Dreamless, Dynamo, Fool’s Idol, Forest Fairy, Frost Fairy, Giant Devouring Serpent, Giant Snail, Gold Slime, Golem (Purifier), Long Bear, Mountain Fairy, Ocean Fairy, Monk-ee, Moonlight Butterfly, Moonshiner, Shaddick's Demonic Automata, Sun’s Child, Telethia, Volcano Fairy, Wind Wolf Copyright © 2017 James Frost.",
+    "Dread Horseman, Dread Scarecrow, Hell Steed, Living Scarecrow © 2014-2015 Eric Gallagher.",
+    "Giant Flying Brain Copyright © 2015 Gotgrund.",
+    "Crystalline Egret, Mithridatium Bush, Spitting Slug Copyright © 2016 Joseph Hankel.",
+    "Alokin, Octobat, Rock Bats, Rock Rollers, Worm Man Copyright © 2015 John Fredericks.",
+    "Bone Viper © 2017 Roy Hassell.",
+    "Catoblepas, Phoenix Copyright © 2015 LibraryLass.",
+    "Migou Bear Copyright © 2017 LimeOdyssey.",
+    "Bloodshroud, Gellybone, Gorophont, Grave Dancer, Living Candlestick, Living Graveyard, Lobizon, Sand Salamander, Wind Salamander Copyright © 2015, 2017 Martín Serena.",
+    "Aeromi, Amarok, Bruhl, Common Hybrid, & Lagoon Deep Ones, Cragodile, Dragonhawke, Elchman, Eyvique (Tusker), Fyrenewt, Ghost Bear, Gila, Giant Tick, Great Leoporid, Jotenkin, Maggot-man, Mink (and Giant), Nehnite, Norker, Northern Owlbear, Polar Boar, Quill-Bear, Rakun, Sasquatch, Thunderbird, Timber-Wolf, Tree-Fox, Tymera, Tyrannobeak, Uktena, Ursine Behemoth, Vihm, Wolpertinger, Zoog Copyright © 2015-2017 R. Kevin Smoot.",
+    "Armorer, Beebear, Crockle, Cockhorse, Deadringer, Duckbear, Geminate Serpents, Gummy Bear, Living Furniture, Loup, Octopeople, The Quizmaster, Rainbow Snake, Resonated, Sewer Boar, Shackile, Swamp Monster © 2017 Joseph Meagor.",
+    "Bartleby's Wondrous Automaton, Bazeley's Clockwork Armature, Bazeley's Marvellous Spheres, Golem (Chain), Clockwork Razor Snake, Corpse Abomination, Cthaeh, Dancing Shadow, Diabolus, Dufflepud, Grave Sentinel, Hawksian Griffon, Humming Spider, Ice Dragon, Imperial Griffon, Moon Goblin, Owlwolf, Rabbit Snake, Serpentine Pseudodragon, Skeletal Flayer, Skeletal Legs, Spirit of Vengeance, Syrinx (and Juggernaut), Torok, Wanstrow, Water Leaper, Wretchlin © 2016-2017 Harrison Moran.",
+    "Giant Wasp, Hezrou, Ushac, Xorn Copyright © 2016 mwest.",
+    "Infernal, Arachnea Copyright © 2016 Paul R. Cottrell.",
+    "Giant Wolf Spider Copyright © 2016 PuppetMaster.",
+    "Bog Ogre, Fell Maticore, Trobold Copyright © 2017 Recklessfireball.",
+    "Amalgam, Black Knight, Dwarrow, Grawl, Eldri Infernal, Janni, Night Troll, Orog, Raggidy, Sand Giant, Shadow Fiend Infernal Copyright © 2013, 2017 Ross Williams.",
+    "Hob Copyright © 2015 Shadowmane.",
+    "Cheiropteran, Chupacabra, Golems (Crystal, Gold, Household, Lead, Rope, Straw, Tin), Pangotherium Copyright © 2016 Stuart Marshall.",
+    "The Basic Fantasy Field Guide 2 Copyright © 2015-2023 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Zoog",
+    "variant_label": null,
+    "page": 83,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Zoog"
+    ],
+    "duplicated_in": []
+  }
+}

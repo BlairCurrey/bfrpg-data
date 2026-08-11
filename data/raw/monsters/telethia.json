@@ -1,0 +1,121 @@
+{
+  "id": "telethia",
+  "name": "Telethia",
+  "sort_name": "telethia",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7**",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 2 bites or special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 3d6 bite, special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 3d6 bite, special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 120'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 120.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4, Lair 3d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 3,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "A Telethia is a large dual-headed beast of magical nature with two pairs of blue glistening wings on a powerful, iridescent body. It ranges from 10 to 20 feet’ in length (plus a tail of about 10 feet) and has a wingspan of 50 feet. It has vicious claws on all four legs and a muscular jaw set in each head. A telethia can live for up to 400 years.",
+    "What makes a telethia truly frightening is not its vicious claws or multiple jaws but rather its ability to read the mind of its foes. It can use ESP (as the spell, but continuously), and once per day can copy the memorized spells of a chosen target; those spells remain available to the telethia for the remainder of the day.",
+    "Although a telethia is intelligent it is not sapient. It usually hunts in the day before returning to its lair as the sun sets. They form communities around a dominant male having AC 22 and 12 HD. Normal telethia fight with +2 morale when near their leader."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Telethia",
+    "variant_label": null,
+    "page": 74,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Telethia"
+    ],
+    "duplicated_in": []
+  }
+}

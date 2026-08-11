@@ -1,0 +1,135 @@
+{
+  "id": "rhagodessa-giant",
+  "name": "Rhagodessa, Giant",
+  "sort_name": "rhagodessa giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 legs/1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "legs"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "grab/grab/2d8",
+      "parsed": [
+        {
+          "dice": null,
+          "label": "grab"
+        },
+        {
+          "dice": null,
+          "label": "grab"
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d6, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U",
+      "types": [
+        "U"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "The rhagodessa is related to both spiders and scorpions, though it is not properly either. Rhagodessas have “pedipalps,” an elongated extra pair of legs in front that have sticky pads on them for capturing prey.",
+    "Giant rhagodessas are the size of a pony. Those found in desert terrain are generally marked in yellow, red, and brown, while those found underground may be black or white in color (those found in the deepest caverns are always white). Like spiders, they can climb walls, but they are unable to cross ceilings or otherwise climb entirely upside down.",
+    "A hit by a leg does no damage, but the victim is stuck fast, and will be drawn to the rhagodessa's mouth the next round and automatically hit for 2d8 damage. The rhagodessa will not use its bite attack against a foe it has not captured in this way, and neither will it attack more than one foe with its legs. If threatened, a rhagodessa which has captured a victim will attempt to withdraw to consume its prey in peace."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Rhagodessa, Giant",
+    "variant_label": null,
+    "page": 111,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Rhagodessa, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

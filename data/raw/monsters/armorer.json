@@ -1,0 +1,130 @@
+{
+  "id": "armorer",
+  "name": "Armorer",
+  "sort_name": "armorer",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 tendrils or 1 constrict",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 tendrils, 2d4 constrict",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "tendrils, 2d4 constrict"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "400",
+      "value": 400,
+      "note": null
+    }
+  },
+  "description": [
+    "An Armorer is a parasitic creature that resembles an elaborately-ornamental armor of any sort. Armorers use the bodies of others to live and move, and will 80% of the time be found on a victim's body. The type of armor resembled by the armorer is randomly determined:",
+    "The armorer instinctively knows whom can don the armor it resembles and will focus on one such person. This person when first encountering an armorer must make a save vs. Spell or be enthralled with the armor, wanting at any cost to have it and wear it.",
+    "Once on the victim's body the armorer will slowly feed; each day the victim must make a save vs. Death or receive one negative level. Forcefully trying to remove the armorer, or any direct damage, will cause it to constrict the victim's body for 2d4 points of damage each round. A victim that manages to remove the armorer will have his or her negative levels removed at a rate of 1 per week of rest.",
+    "Although rare, an armorer is able to fight on its own by unfolding tendrils, but its focus will be on running so it can catch another pray."
+  ],
+  "tables": [
+    {
+      "title": null,
+      "rows": [
+        [
+          "%",
+          "Armor Type"
+        ],
+        [
+          "01-34",
+          "Leather"
+        ],
+        [
+          "35-67",
+          "Chain"
+        ],
+        [
+          "68-100",
+          "Plate"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Armorer",
+    "variant_label": null,
+    "page": 5,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Armorer"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "scarecrow-dread",
+  "name": "Scarecrow, Dread",
+  "sort_name": "scarecrow dread",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4 + 2** (+5)",
+      "value": 4,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 5,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 slam or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6+1 slam, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6,
+            "mod": 1
+          },
+          "label": "slam, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12 (8)",
+      "value": 12,
+      "note": "12 (8)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "320",
+      "value": 320,
+      "note": null
+    }
+  },
+  "description": [
+    "Sometimes during its creation a living scarecrow may become possessed by an evil spirit, becoming a Dread Scarecrow. These malevolent creatures take delight in seeking out and tormenting the living by inducing terror. During the day it hides in the fields as a normal scarecrow, but during the night it stalks, looking for unwary prey. In all respects it looks like a normal scarecrow except for the deep red-orange glow from within its pumpkin head and frightening visage.",
+    "A dread scarecrow is immune to fear (morale of 12), but has a self-preservation instinct. Use the morale of 8 to determine whether a dread scarecrow decides to flee from combat if it is outmatched or outnumbered.",
+    "Because of its evil spirit, a dread scarecrow has several powers. It has Darkvision out to 60 feet. It also has a gaze attack that it chooses to either cause fear or bestow curse against a single target out to 30 feet who fails a savings throw vs. Spells. It also has a maniacal cackle that works likes the bane spell on anyone within 50 feet who fails a saving throw vs. Spells. Those who make their save are immune to the effect for 24 hours.",
+    "A dread scarecrow is also very nimble and quick, so it does not receive the initiative penalty like other living scarecrows, but is still weak against fire, suffering 1 extra point per die of damage and has a -2 penalty to save against fire-based attacks. A dread scarecrow has a magic resistance of 25%, but since it possesses an intelligence it is subject to mind-affecting magic and effects."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Scarecrow, Dread",
+    "variant_label": null,
+    "page": 66,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Scarecrow, Dread"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "torok",
+  "name": "Torok",
+  "sort_name": "torok",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 (14 unarmored)",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(14 unarmored)"
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "50' (60’ unarmored)",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(60’ unarmored)"
+    },
+    "no_appearing": {
+      "raw": "1d12+3",
+      "dungeon": {
+        "n": 1,
+        "sides": 12,
+        "mod": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Thief: 2",
+      "class_name": "Thief",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "Tall and slender, the Torok are a forest-dwelling race of bird-like humanoids who are almost unnaturally agile. Their heads are shaped like long narrow triangles with a hooked beak at the end. They vary from 6 to 8 feet tall. Their skin comes in a variety of different hues ranging from bright red to blue and yellow, with small tufts of feathers on the elbows and the back of the head. They are intelligent and tend towards evil, preying on animals and humanoids alike, often not bothering to kill their prey once they have incapacitated them.",
+    "Torok group together in tribes, normally led by the strongest warrior of the tribe. One out of every four will be a warrior of 3 HD and will normally be wearing armor. Toroks prefer polearms, as a specific weapon type, each warrior chooses the type of polearm used, the pole will be engraved with various feats the warrior has achieved; a torok will use any weapon that comes to hand in an emergency. One in twenty toroks will be a torok chief of 4 HD; these normally wear more ornate armor dyed a separate color to show status. In torok lairs of 50 or greater there will be a high chieftain of 7 HD, who wears plate armor (AC 19) and has a +2 bonus to damage. In addition, there is a 50% chance of a shaman being present who is equivalent to a warrior but has Magic-User abilities at level 1d4+3.",
+    "Toroks have a +2 bonus to initiative and are difficult to catch by surprise. Their tribal society revolves around an ingrained honor system, and will never turn down a challenge to ritualistic combat."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Torok",
+    "variant_label": null,
+    "page": 75,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Torok"
+    ],
+    "duplicated_in": []
+  }
+}

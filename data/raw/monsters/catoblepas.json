@@ -1,0 +1,115 @@
+{
+  "id": "catoblepas",
+  "name": "Catoblepas",
+  "sort_name": "catoblepas",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7**",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tail or gaze",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "tail or gaze"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 tail, save vs. Death Ray or die gaze",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "tail, save vs. Death Ray or die gaze"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "A Catoblepas is a fantastically ugly creature with a warthog-like face and body, a long neck, and a powerful tail ending in a bone club similar to an ankylosaurus. All told it is about 10 feet long and weighs 700 pounds. A catoblepas prefers to be left alone to stew in its misery, but if threatened it will attempt to ward away attackers with its tail. Most dangerous is its gaze, which shines with a pale green beam of light; any creature touched by this ray must save vs. Death Ray or die instantly. Fortunately, its ungainly-balanced neck and general unwillingness to get involved means that it will only be able to bring its head to bear once every 1d4 rounds. However, if it should gain surprise a catoblepas will nearly always forget itself and glance upward long enough to use its gaze. Catoblepas are immune to any magical effects that cause instant death, including disintegration."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Catoblepas",
+    "variant_label": null,
+    "page": 15,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Catoblepas"
+    ],
+    "duplicated_in": []
+  }
+}

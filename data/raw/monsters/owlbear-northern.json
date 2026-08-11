@@ -1,0 +1,120 @@
+{
+  "id": "owlbear-northern",
+  "name": "Owlbear, Northern",
+  "sort_name": "owlbear northern",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite + 1 hug",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 claw, 1d10 bite, 2d8 hug",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "claw, 1d10 bite, 2d8 hug"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d2, Lair 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "In a similar fashion to the standard owlbear, a Northern Owlbear mixes the qualities of a polar bear and snow owl. It tends to be substantially larger than the southern climate owlbear. On rare occasions a northern owlbear is hatched with large feathered wings.",
+    "A northern owlbear fights much like a bear but is more aggressive. Also like a normal bear a northern owlbear must hit with both claws in order to deal the listed “hug” damage. As a polar climate inhabitant it is essentially immune to cold environmental effects and even extreme or magical cold causes half-damage. If a save is involved with such a cold-based effect, it receives a +4 bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Owlbear, Northern",
+    "variant_label": null,
+    "page": 59,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Owlbear, Northern"
+    ],
+    "duplicated_in": []
+  }
+}

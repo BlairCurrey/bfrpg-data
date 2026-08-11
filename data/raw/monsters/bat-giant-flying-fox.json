@@ -1,0 +1,123 @@
+{
+  "id": "bat-giant-flying-fox",
+  "name": "Bat, Giant Flying Fox",
+  "sort_name": "bat giant flying fox",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 60' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d10, Wild 2d20",
+      "dungeon": {
+        "n": 1,
+        "sides": 10
+      },
+      "wild": {
+        "n": 2,
+        "sides": 20
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant Flying Foxes are a special variety of giant bats. It is similar in appearance to some jungle fruit bats, only much larger and carnivorous. A giant flying fox has typical bat senses, having a natural sonar that grants it Darkvision to a range of 90 feet.",
+    "A giant flying fox has a wingspan over 15 feet and weighs over 200 pounds. Its bite may carry disease, much like a giant rat's bite. Any bite has a 5% chance of causing a disease. A character who suffers one or more bites where the die roll indicates disease will sicken in 3d6 hours. The infected character will lose one point of Constitution per hour; after losing each point, the character is allowed a save vs. Death Ray (adjusted by the current Constitution bonus or penalty) to break the fever and end the disease. Any character reduced to zero Constitution is dead (see Constitution point losses in the Encounter section of the Core Rules for details on regaining lost Constitution)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Bat, Giant Flying Fox",
+    "variant_label": null,
+    "page": 10,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Bat, Giant Flying Fox"
+    ],
+    "duplicated_in": []
+  }
+}

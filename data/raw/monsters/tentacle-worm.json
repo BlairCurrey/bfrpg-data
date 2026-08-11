@@ -1,0 +1,112 @@
+{
+  "id": "tentacle-worm",
+  "name": "Tentacle Worm",
+  "sort_name": "tentacle worm",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "6 tentacles",
+      "parsed": [
+        {
+          "count": 6,
+          "label": "tentacles"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "paralysis",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Lair 1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "Tentacle worms appear to be giant worms of some sort, averaging 6 to 8 feet long. Their heads are pasty white or grey, but their bodies vary from livid pink or purple to deep green in color. Their tentacles splay out from around the creature's “neck.” Some sages believe they are the larval form of some other monster, but this has never been proven.",
+    "A tentacle worm can attack as many as three adjacent opponents. Those hit must save vs. Paralysis or be paralyzed 2d4 turns. No matter how many of a tentacle worm's attacks hit an opponent in a given round, only one saving throw is required in each such round.",
+    "If all opponents of a tentacle worm are rendered paralyzed, it will begin to feed upon the paralyzed victims, doing 1 point of damage every 1d8 rounds until the victim is dead; if other paralyzed victims are still alive, the worm is 50% likely to move on immediately to another still-living victim. Otherwise, it continues to eat the corpse of the slain victim for 1d4 turns."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Tentacle Worm",
+    "variant_label": null,
+    "page": 120,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Tentacle Worm"
+    ],
+    "duplicated_in": []
+  }
+}

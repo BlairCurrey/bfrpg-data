@@ -1,0 +1,118 @@
+{
+  "id": "drax-xion-the-first-death-dragon",
+  "name": "Drax'xion, The First Death Dragon",
+  "sort_name": "drax xion the first death dragon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "28",
+      "value": 28,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "19** (AB +12)",
+      "value": 19,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +12)"
+    },
+    "attacks": {
+      "raw": "2 claws + paralysis, 1 bite or 1 breath, 1 tail",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d10 claw, 6d8 bite, special breath, 3d10 tail",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 10
+          },
+          "label": "claw, 6d8 bite, special breath, 3d10 tail"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 80'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 19",
+      "class_name": "Magic-User",
+      "level": 19,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H,A,G (x2)",
+      "types": null,
+      "note": "H,A,G (x2)"
+    },
+    "xp": {
+      "raw": "4,850",
+      "value": 4850,
+      "note": null
+    }
+  },
+  "description": [
+    "Drax'xion is a fabled undead dread dragon. A former consort to an evil goddess, he was cast out to die, but achieved undeath by another mysterious deity. He lies in wait in a state of lichdom, hidden away inside his cursed lair for the time to avenge his death and rebirth. His influence is small, almost to a point of few knowing of him let alone his true terrifying might.",
+    "Drax'xion has three breath weapons and various spell-like abilities. He has a flame breath (cone-shaped) 110 feet long and 60 feet wide and a death cloud of the same size, dealing 3d10 damage. Anyone hit by the cloud must make a save vs. Death Ray or contract mummy rot, a disease that prevents normal or magical healing. A cure disease spell must be cast on the victim before he or she may regain hit points.",
+    "His third breath weapon is the dreaded death wind, which is 60 feet long and 30 feet wide. Anyone hit must save vs. Dragon Breath or die. Drax'xion only uses this when he feels he has no choice, as he can only summon the negative energy to do it once every few months. Any destroyed undead in the cloud’s area-of-effect will arise to serve him as though they had never taken damage.",
+    "Edged weapons deal only half damage to Drax'xion and Clerics cannot Turn the undead dragon.",
+    "Drax'xion can summon 3 haunted bones (see the Basic Fantasy Field Guide) each turn. There can be at most 6 haunted bones summoned at any one time.",
+    "Drax'xion can cast death, disintegrate, and ice storm twice per day. He can cast regenerate and phantasmal force three times per day.",
+    "In addition to his treasure hoard, Drax'xion holds within his lair 50,000 gp worth of rare gems, 10,000 gp worth of ancient paintings and portraits, 5,000 gp in rare books and tomes, a spellbook with 12,000 gp worth of spells inscribed in it, a +5 Shortsword of Ice, a +4 Mace of Fire, a Dagger of Wishes, and a Ring of Invisibility.",
+    "Merely destroying Drax'xion's body will not kill him; an adventurer needs to find his phylactery and destroy it, else he will rise again. It appears as an ornate crystal jar wrapped in dragon's teeth, hidden in his hoard. Only very powerful magic (disintegrate or a wish) or catastrophic natural damage is able to destroy it. If an adventurer were to take the phylactery, Drax'xion will hunt him or her down to retrieve it. He is able to locate the phylactery from anywhere, regardless of distance."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Drax'xion, The First Death Dragon",
+    "variant_label": null,
+    "page": 25,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Drax'xion, The First Death Dragon"
+    ],
+    "duplicated_in": []
+  }
+}

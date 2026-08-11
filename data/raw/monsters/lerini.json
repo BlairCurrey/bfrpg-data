@@ -1,0 +1,134 @@
+{
+  "id": "lerini",
+  "name": "Lerini",
+  "sort_name": "lerini",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13 (11)",
+      "value": 13,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite or weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' (unarmored 40'), Swim 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(),"
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 3d6, Lair 6d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 6,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Lerini is a lizard-like humanoid dwelling in swamps and warm, wet forests. It stands 4 to 5 feet tall, weighs 60 to 100 pounds, and has a thick, muscular tail measuring 2 to 3 feet in length. Its skin is covered with soft scales of green, bluish-green or yellowish-green color. Its eyes are large and its hair is thick and oily. A lerini tends to wear loosely-fitting robes or gowns that don't interfere with its tail's mobility.",
+    "A lerini is an avid swimmer, and can hold its breath up to 10 minutes. A lerini tends to go fishing or hunting in small, fast river-boats. It has its own tongue, but many also speak the language of lizard-men and sometimes other swamp-dwelling beings. A lerini is not necessarily aggressive, but will fight to defend itself."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Lerini",
+    "variant_label": null,
+    "page": 45,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Lerini"
+    ],
+    "duplicated_in": []
+  }
+}

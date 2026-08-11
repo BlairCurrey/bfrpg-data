@@ -1,0 +1,121 @@
+{
+  "id": "spider-giant-tarantula",
+  "name": "Spider, Giant Tarantula",
+  "sort_name": "spider giant tarantula",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Wild 1d3, Lair 1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant tarantulas are huge, hairy spiders, about the size of a pony. They run down their prey much as wolves do. The bite of the giant tarantula is poisonous; those bitten must save vs. Poison or be forced to dance wildly. The dance lasts 2d10 rounds, during which time the victim has a -4 penalty on attack and saving throw rolls. If the victim is a Thief, he or she cannot use any Thief abilities while dancing. Onlookers must save vs. Spells or begin dancing themselves; such “secondary” victims suffer the same penalties as above, but they will only dance for 2d4 rounds.",
+    "Each round the original victim dances, he or she must save vs. Poison again or take 1d4 points of damage. Secondary victims do not suffer this effect.",
+    "Neutralize poison will cure the original victim, and dispel magic will stop the dance for all victims in the area of effect, whether they are original or secondary."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Spider, Giant Tarantula",
+    "variant_label": null,
+    "page": 119,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Spider, Giant Tarantula"
+    ],
+    "duplicated_in": []
+  }
+}

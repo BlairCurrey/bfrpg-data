@@ -1,0 +1,121 @@
+{
+  "id": "wug",
+  "name": "Wug",
+  "sort_name": "wug",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 3d6, Lair 10d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 10,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E (Lair Only)",
+      "types": null,
+      "note": "E (Lair Only)"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The Wug are a race of nasty, brutish humanoid frogs. They infest swamps and other waterways, regularly attacking other humanoids in search of loot and sacrifices. A wug resembles a bipedal frog with a wide mouth, bulging eyes, and splotchy green skin. An adult stands around 5 feet tall and weighs around 180 pounds; males and females are roughly the same size, and non-wugs cannot generally tell them apart. A wug generally goes about naked except for a belt to carry its knives and pouches. All wug tribes are led by a shaman. Wugs speak Common and their own croaking tongue.",
+    "A wug is a crafty and merciless warrior, throwing itself into battle with a zealous fanaticism. It will attempt to take prisoners when possible for later sacrifice. It prefers to attack from ambush and is cunning enough to use the terrain to its advantage.",
+    "Wugs are known to tame other amphibious monsters, in particular giant frogs and toads as well as prince frogs; such creatures might be encountered in a wug lair."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Wug",
+    "variant_label": null,
+    "page": 78,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Wug"
+    ],
+    "duplicated_in": []
+  }
+}

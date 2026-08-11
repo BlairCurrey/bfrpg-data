@@ -1,0 +1,114 @@
+{
+  "id": "rabbit-prince",
+  "name": "Rabbit Prince",
+  "sort_name": "rabbit prince",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10* (AB +9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +9)"
+    },
+    "attacks": {
+      "raw": "1 weapon (sword)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' Leap 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "leap",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "The Rabbit Prince appears as a four foot tall, bipedal rabbit dressed in ruined finery, wearing an old crown and wielding a broken sword. A rabbit prince will roam the wilderness, occasionally attacking farming villages. It has a deep hatred for predators and will defend fellow (ordinary) rabbits from any attackers it sees.",
+    "The rabbit prince attacks with supernatural strength, moving rapidly and erratically so that anyone trying to attack with ranged weapons suffers a -2 penalty to his or her attack roll. In addition to normal movement, a rabbit prince can leap up to 20 feet and still make an attack in the same round.",
+    "Instead of attacking, a rabbit prince may rapidly thump its foot loudly upon the ground. Anyone within 20 feet must save vs. Paralysis or be unable to cast spells for the remainder of that round (but other actions are still possible). Any spells which would be cast simultaneously with the rabbit prince's initiative are lost, just as if the caster had been attacked.",
+    "A rabbit prince is a solitary creature, almost never found in each others' company."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Rabbit Prince",
+    "variant_label": null,
+    "page": 59,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Rabbit Prince"
+    ],
+    "duplicated_in": []
+  }
+}

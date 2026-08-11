@@ -1,0 +1,115 @@
+{
+  "id": "octopus-fungi",
+  "name": "Octopus Fungi",
+  "sort_name": "octopus fungi",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tentacle or 1 tentacle + bite (at +4)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or 1d6/1d10",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or 1d6"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "0' (immobile)",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 0.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(immobile)"
+    },
+    "no_appearing": {
+      "raw": "1d12",
+      "dungeon": {
+        "n": 1,
+        "sides": 12
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "An Octopus Fungi appears similar to other giant fungi such as shriekers. If anyone tries to pass an octopus fungi, it will \"unfurl\" into a single long tentacle and try to wrap around the victim and drag him or her back to the biting core. A normal attack roll is made; a hit deals 1d6 points of damage from the clawed grasping sucker and a victim must save vs. Dragon Breath, or be drug back to the core the next round. If pulled into the body, two attacks will be made (the tentacle and the mouth) with a +4 bonus each."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Octopus Fungi",
+    "variant_label": null,
+    "page": 53,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Octopus Fungi"
+    ],
+    "duplicated_in": []
+  }
+}

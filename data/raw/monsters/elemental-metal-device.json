@@ -1,0 +1,112 @@
+{
+  "id": "elemental-metal-device",
+  "name": "Elemental, Metal (Device)",
+  "sort_name": "elemental metal device",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "elemental",
+    "name": "Elemental"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "20 ‡",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12* (AB +10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "1 punch, stomp, or special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "-- special --",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "-- special --"
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "-- 10 --",
+      "value": null,
+      "note": "-- 10 --"
+    },
+    "treasure_type": {
+      "raw": "-- None --",
+      "types": null,
+      "note": "-- None --"
+    },
+    "xp": {
+      "raw": "1,975",
+      "value": 1975,
+      "note": null
+    }
+  },
+  "description": [
+    "Elementals are incarnations of the elements that compose existence.",
+    "It is possible to summon an elemental by one of three means: By the use of a staff, or of a device, or by casting a spell. For each elemental type, separate statistics are provided for each of these three categories.",
+    "Due to their highly magical nature, elementals cannot be harmed by non-magical weapons.",
+    "The Core Rules present elementals conforming to the classical elements of European tradition (air, earth, fire, and water). Asian traditions present a different group: fire, earth, metal, water, and wood. Metal and wood elementals are presented below, completing this set (when added to the fire, earth, and water elementals found in the Core Rules). Additionally, cold and lightning elementals are provided for those who wish to be less traditional. As always, the Game Master decides what sort of monsters appear in his or her world.",
+    "A Metal Elemental resembles lithe figures made of molten metal. It is able to shape its extremities into cruel blades. Despite its appearance, a metal elemental is normally cool to the touch. Metal armor affords no protection against a metal elemental, and indeed it deals an additional 1d8 points of damage to creatures, vehicles, or structures that are made of or in direct contact with some form of metal. Lightning attacks deal double damage to it. A metal elemental cannot cross a body of water greater than its own height."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Elemental, Metal*",
+    "variant_label": "Device",
+    "page": 29,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Elemental, Metal (Device)"
+    ],
+    "duplicated_in": []
+  }
+}

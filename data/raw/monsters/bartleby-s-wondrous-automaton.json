@@ -1,0 +1,116 @@
+{
+  "id": "bartleby-s-wondrous-automaton",
+  "name": "Bartleby's Wondrous Automaton",
+  "sort_name": "bartleby s wondrous automaton",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 steam blast, 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12 steam blast, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": "steam blast, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d8, Lair 10d10",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 8
+      },
+      "lair": {
+        "n": 10,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bartleby's Wondrous Automaton is a seven-foot tall steel or brass humanoid skeleton, animated by an extremely intricate clockwork mechanism with hot steam in the place of blood. It is believed that the wondrous automatons were constructed by Bartleby the Bard, the mad wizard and famous author, during his years of paranoia, before his mysterious death. These wondrous automatons can frequently be found guarding the enormous amount of books Bartleby wrote, located in strange but wonderful library fortresses.",
+    "A wondrous automaton can vary in appearance, from nothing more than a drab but intimidating gray steel, to resplendent gleaming brass and copper, with plates of engraved metal covering its inner workings and more vulnerable areas. It wields a wide variety of weapons with great competence but prefers crossbows and axes. Its components are highly valuable and sought after by many collectors and smiths.",
+    "In close quarters it can expel searingly hot steam from its face in a 10' cone, doing 1d12 damage. Those hit can save vs. Dragon Breath for half damage.",
+    "One in every 10 will be an automaton alpha (555 XP) which stands 9' tall, can breathe flame twice a day, has 6 HD, and are heavily-armored (AC 20). One in every 50 will be an automaton primus (1,390 XP) which stands 12' tall, has 10 HD, can breathe flame-infused steam 3d12 three times a day, and has an AC of 22."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bartleby's Wondrous Automaton",
+    "variant_label": null,
+    "page": 5,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bartleby's Wondrous Automaton"
+    ],
+    "duplicated_in": []
+  }
+}

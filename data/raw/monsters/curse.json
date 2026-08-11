@@ -1,0 +1,104 @@
+{
+  "id": "curse",
+  "name": "Curse",
+  "sort_name": "curse",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (m)",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "7*",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 devour",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "devour"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40’",
+      "modes": null,
+      "note": "40’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "735",
+      "value": 735,
+      "note": null
+    }
+  },
+  "description": [
+    "A Curse is a reddish brown mass of a viscous liquid about 10 feet across; as a liquid it can fit through a space as small as 5 inches wide. Created by mortals and cursed by an unknown god, it lives in isolation in hatred and fear. They are mainly found in uninhabited areas such as deep in forests or high on mountains.",
+    "A curse attacks by jumping at and onto its targets from up to 30 feet away and devouring them. The victim may attempt to escape on his or her Initiative with a save vs. Death Ray. Those killed by a curse become curses themselves, transforming the round immediately following death. As such, those slain by a curse may not be raised by anything short of a wish."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Curse*",
+    "variant_label": null,
+    "page": 19,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Curse"
+    ],
+    "duplicated_in": []
+  }
+}

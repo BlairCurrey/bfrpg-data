@@ -1,0 +1,113 @@
+{
+  "id": "trobold",
+  "name": "Trobold",
+  "sort_name": "trobold",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "½ (1d4 HP)**",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(1d4 HP)"
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2 claw, 1d4 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": "claw, 1d4 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "4d4, Lair 6d10",
+      "dungeon": {
+        "n": 4,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 6,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "P, Lair J",
+      "types": null,
+      "note": "P, Lair J"
+    },
+    "xp": {
+      "raw": "16",
+      "value": 16,
+      "note": null
+    }
+  },
+  "description": [
+    "A Trobold is a magical hybrid of a troll and a kobold, physically resembling a kobold with multiple rows of sharp teeth. Each is a short (3 feet tall) hunched creature with rubbery gangly limbs and sharp clawed hands.",
+    "A trobold will regenerate at the rate of 2 HP per round. Unlike a troll, a slain trobold regenerates so swiftly it will rise up to fight again a mere two rounds after it was killed. Only fire and acid will inflict permanent injury and death upon the hideous little creature. Furthermore, if a slashing weapon is used to slay a trobold there is a 50% chance it will result in two trobolds rising from the corpse.",
+    "Trobolds attack in packs, using ambush, fiendish traps, and tricks combined with overwhelming numbers and savagery to send many a band of adventurers fleeing for their lives."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Trobold",
+    "variant_label": null,
+    "page": 76,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Trobold"
+    ],
+    "duplicated_in": []
+  }
+}

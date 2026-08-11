@@ -1,0 +1,116 @@
+{
+  "id": "bear-quill-huge",
+  "name": "Bear, Quill, Huge",
+  "sort_name": "bear quill huge",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite, 1 hug + quill",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 claw, 1d10 bite, 2d10 hug, 1d8 quill",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "claw, 1d10 bite, 2d10 hug, 1d8 quill"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "5 / 8",
+      "value": 5,
+      "note": "5 / 8"
+    },
+    "treasure_type": {
+      "raw": "Quills 2d8x100 gp (if undamaged)",
+      "types": null,
+      "note": "Quills 2d8x100 gp (if undamaged)"
+    },
+    "xp": {
+      "raw": "670",
+      "value": 670,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "A Quill-Bear looks like a large bear with long, razor-sharp spikes covering its back and sides. This ursine creature is as massive as a typical brown bear, weighing more than 1,800 pounds and standing about 9 feet when it rears up on its hind legs. The huge variety is even larger, standing up to 12 feet tall and weighing over 2,600 pounds.",
+    "As with other bears, a successful hit by both claws on the same opponent in a given round means that opponent has automatically been hugged and suffers the listed additional damage.",
+    "The quills of a quill-bear move as it moves, waving and shaking. Any creatures within 5 feet of a quill-bear as it walks or runs suffers 1d8 points of damage; a successful save vs. Death Ray is allowed to avoid this damage. However, anyone who attacks a quill-bear with a melee weapon (except for a pole arm or spear) must come within range of the spikes and thus suffer 1d8 points of damage automatically, with no saving throw allowed.",
+    "The quill-bear is normally a cowardly creature (hence the first given morale score) and avoids large groups of potential enemies. Most of the time one lives a solitary life, foraging for nuts and berries and sometimes carrion in the forest. During a full moon a quill-bear's behavior changes quite dramatically, becoming aggressive and bloodthirsty; use the second given morale score at such a time. During the full moon the creature's diet becomes entirely carnivorous, with a marked preference for larger prey such as horses and humanoid creatures, and the quill-bear will seek them out deliberately. This change in behavior applies both day and night during a full moon, even if the moon cannot be seen; however, as the quill-bear is nocturnal, one will not normally be encountered hunting in the daylight.",
+    "When under the light of a full moon, the quill-bear grows larger and gains a hit die; treat the extra hit points thus gained in a fashion similar to a Potion of Heroism. While exposed to moonlight a common quill-bear will regenerate damage at a rate of 2 hit points per round, while the huge variety regenerates 3 hit points per round. If the creature is killed but its body is left in moonlight, there is a 60% chance that the bear will arise again in 2d4 rounds with half of its hit points restored."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Quill",
+    "variant_label": "Huge",
+    "page": 10,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Porcupine"
+    ],
+    "duplicated_in": []
+  }
+}

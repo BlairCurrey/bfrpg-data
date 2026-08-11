@@ -1,0 +1,138 @@
+{
+  "id": "snake-rainbow",
+  "name": "Snake, Rainbow",
+  "sort_name": "snake rainbow",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4, Lair 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Rainbow Snake is about 6 feet long and striped in all colors. This snake is said to have been created by a sticks to snakes spell cast by a gnome. The poison has the same effect as a confusion spell cast for 1d4 rounds. A rainbow snake can instead spray a 15 feet cone of multi-colored confetti that has the following effect:",
+    "A save vs. Poison is allowed to half the duration of the confetti or confusion poison, and blind creatures are not affected by the confetti."
+  ],
+  "tables": [
+    {
+      "title": null,
+      "rows": [
+        [
+          "1d10",
+          "Effect"
+        ],
+        [
+          "1-3",
+          "Stuns the creature for 1d6 rounds"
+        ],
+        [
+          "4-6",
+          "Renders the creature unconscious for 1d6 rounds"
+        ],
+        [
+          "7-9",
+          "Blinds the creature for 1d6 rounds"
+        ],
+        [
+          "10",
+          "Roll twice and apply both; a roll of 10 is ignored"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Snake, Rainbow",
+    "variant_label": null,
+    "page": 70,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Snake, Rainbow"
+    ],
+    "duplicated_in": []
+  }
+}

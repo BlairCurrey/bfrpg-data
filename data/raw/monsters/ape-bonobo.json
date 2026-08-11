@@ -1,0 +1,124 @@
+{
+  "id": "ape-bonobo",
+  "name": "Ape, Bonobo",
+  "sort_name": "ape bonobo",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1-1",
+      "value": 1,
+      "modifier": -1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3/1d3",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d10",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Bonobos are closely related to common chimpanzees, but they are much rarer. A bonobo is a less aggressive and more social member of the ape family."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ape, Bonobo",
+    "variant_label": null,
+    "page": 5,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ape, Bonobo",
+      "Bonobo (Ape)"
+    ],
+    "duplicated_in": []
+  }
+}

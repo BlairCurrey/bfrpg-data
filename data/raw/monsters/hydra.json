@@ -1,0 +1,115 @@
+{
+  "id": "hydra",
+  "name": "Hydra",
+  "sort_name": "hydra",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 to 23",
+      "value": null,
+      "range": {
+        "min": 16,
+        "max": 23
+      },
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5 to 12 (+10)",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 5,
+        "max": 12
+      },
+      "special_ability_stars": 0,
+      "attack_bonus": 10,
+      "note": null
+    },
+    "attacks": {
+      "raw": "5 to 12 bites",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 per bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "per bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1, Lair 1",
+      "dungeon": 1,
+      "wild": 1,
+      "lair": 1,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5 to 12",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": "to 12"
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "360 - 1,875",
+      "value": 360,
+      "note": "- 1,875"
+    }
+  },
+  "description": [
+    "Hydras are reptile-like monsters with multiple heads. They are gray-brown to dark brown, with a light yellow or tan underbelly. The eyes are amber and the teeth are yellow-white. Hydras are about 20 feet long and weigh about 4,000 pounds. They are bad-tempered and territorial, but not particularly cunning.",
+    "A hydra may be slain by damage in the normal fashion; however, most who fight them choose to strike at their heads. If a character using a melee weapon chooses to strike at a particular head, and succeeds in doing 8 points of damage, that head is disabled (severed or severely damaged) and will not be able to attack anymore. Such damage also applies to the monster's total hit points, of course.",
+    "Some hydras live in the ocean; use the given movement as a swimming rate rather than walking in this case. A very few hydras can breathe fire; those that have this ability can emit a flame 10' wide and 20' long one time per head per day. This attack will be used about one time in three (1-2 on 1d6) if it is available; roll for each head which is attacking. Each such attack does 3d6 damage, with a save vs. Dragon Breath reducing the amount by half."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Hydra",
+    "variant_label": null,
+    "page": 97,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Hydra"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "hawk-giant",
+  "name": "Hawk, Giant",
+  "sort_name": "hawk giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "hawk",
+    "name": "Hawk"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 claw or bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "claw or bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 150' (10')",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 150.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d3, Lair 1d3",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "Hawks are similar to eagles but slightly smaller, being 1 to 2 feet long with wingspans of 6 feet or less.",
+    "Giant hawks are 4 to 6 feet long, with wingspans of 12 feet or more; they can carry off creatures of Halfling size or smaller."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Hawk",
+    "variant_label": "Giant",
+    "page": 96,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Hawk, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

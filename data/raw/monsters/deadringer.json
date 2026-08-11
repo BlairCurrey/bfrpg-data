@@ -1,0 +1,98 @@
+{
+  "id": "deadringer",
+  "name": "Deadringer",
+  "sort_name": "deadringer",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5*",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch or bell",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch or bell"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Attract all undead touch, deaf 1d4 rounds bell",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30’",
+      "modes": null,
+      "note": "30’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "405",
+      "value": 405,
+      "note": null
+    }
+  },
+  "description": [
+    "A Deadringer is a form of skeletal undead which appears in almost all respects like the more common form of an animated skeleton. A deadringer carries a small wooden-handled brass bell which it rings constantly as soon as it sights possible opponents. Deadringers are often hidden within a group of other undead monsters.",
+    "All undead creatures within 20 feet of a deadringer receive a +1 bonus to attack and damage rolls so long as it rings its bell. Further, any corpses within 50 feet of the deadringer when the bell is rung will be animated as Resonated.",
+    "In melee a deadringer will try to touch an opponent with its free hand while ringing the bell. If its attack roll succeeds, the one touched must make a save vs. Spells or be deafened for 1d4 rounds. Such a victim is additionally cursed to attract all undead within 10 miles; all such monsters will treat the accursed as their preferred enemy, though this does not mean that they will ignore attacks by other characters. Undead under the control of spell-casters will cease to obey commands issued by their master, so long as the accursed is within the 10 mile range. The curse can be removed as normal with a remove curse spell, or otherwise ends with the death of the afflicted.",
+    "Deadringers take half damage from edged weapons and only 1 point from bolts, arrows, or sling bullets. They are immune to sleep, charm, and hold, and can be Turned by a Cleric (as a mummy)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Deadringer",
+    "variant_label": null,
+    "page": 20,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Deadringer"
+    ],
+    "duplicated_in": []
+  }
+}

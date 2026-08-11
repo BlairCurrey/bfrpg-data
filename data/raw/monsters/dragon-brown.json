@@ -1,0 +1,297 @@
+{
+  "id": "dragon-brown",
+  "name": "Dragon, Brown",
+  "sort_name": "dragon brown",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6**",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite or breath/1 tail",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite or breath"
+        },
+        {
+          "count": 1,
+          "label": "tail"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/2d8 or breath/1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "or breath"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 80'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1, Lair 1d4",
+      "dungeon": 1,
+      "wild": 1,
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "610",
+      "value": 610,
+      "note": null
+    }
+  },
+  "description": [
+    "A Brown Dragon is the smallest and weakest of the dragons, but is far craftier. A brown dragon favors rocky cliff-sides and canyons for its home. The brown dragon is a highly territorial but cowardly hermit, and even a mated pair will jealously separate their treasure from one another. A brown dragon prefers to ambush trespassers by blending into the rocks. Some larger ones have been known to accumulate boulders to drop from above onto unsuspecting adventurers.",
+    "A brown dragons' claws are especially well-suited to climbing sheer cliff surfaces, which it does as well as a Thief (level equivalent to the brown dragon's HD)."
+  ],
+  "tables": [
+    {
+      "title": null,
+      "rows": [
+        [
+          "Brown Dragon Age Table",
+          "Brown Dragon Age Table",
+          "Brown Dragon Age Table",
+          "Brown Dragon Age Table",
+          "Brown Dragon Age Table",
+          "Brown Dragon Age Table",
+          "Brown Dragon Age Table",
+          "Brown Dragon Age Table"
+        ],
+        [
+          "Age Category",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        [
+          "Hit Dice",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "Attack Bonus",
+          "+3",
+          "+4",
+          "+5",
+          "+6",
+          "+7",
+          "+8",
+          "+8"
+        ],
+        [
+          "Breath Weapon",
+          "Hurricane-force winds (Cone)",
+          "Hurricane-force winds (Cone)",
+          "Hurricane-force winds (Cone)",
+          "Hurricane-force winds (Cone)",
+          "Hurricane-force winds (Cone)",
+          "Hurricane-force winds (Cone)",
+          "Hurricane-force winds (Cone)"
+        ],
+        [
+          "Length",
+          "-",
+          "60'",
+          "70'",
+          "80'",
+          "85'",
+          "90'",
+          "95'"
+        ],
+        [
+          "Width",
+          "-",
+          "25'",
+          "30'",
+          "30'",
+          "35'",
+          "40'",
+          "45'"
+        ],
+        [
+          "Chance/Talking",
+          "0%",
+          "15%",
+          "20%",
+          "30%",
+          "45%",
+          "55%",
+          "65%"
+        ],
+        [
+          "Spells by Level",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Level 1",
+          "-",
+          "1",
+          "2",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        [
+          "Level 2",
+          "-",
+          "-",
+          "-",
+          "-",
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "Claw",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d6",
+          "1d8"
+        ],
+        [
+          "Bite",
+          "2d4",
+          "2d6",
+          "2d6",
+          "2d8",
+          "2d8",
+          "2d10",
+          "2d10"
+        ],
+        [
+          "Tail",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d6",
+          "1d6"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Dragon, Brown",
+    "variant_label": null,
+    "page": 26,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Dragon, Brown"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "draugr",
+  "name": "Draugr",
+  "sort_name": "draugr",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10+3",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10,
+            "mod": 3
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B, M",
+      "types": [
+        "B",
+        "M"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "A Draugr is the undead remains of an ancient king, generally found only in its ancient crypt. It appears as a skeleton wearing antique plate mail. A draugr usually wields a two-handed sword in combat. It can see invisible opponents.",
+    "Once per turn, a draugr can breathe a cone of ice out to 10 feet in front of it. Anyone caught in this cloud of frozen mist must save vs. Spells or be stunned (-2 to AC, in addition to losing any Dexterity and shield bonuses) and unable to act for one round. Spellcasters in the midst of casting a spell who fail their save lose the spell they were attempting to cast.",
+    "As with all undead, a draugr can be Turned by a Cleric (as a vampire), and is immune to sleep, charm or hold spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Draugr",
+    "variant_label": null,
+    "page": 28,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Draugr"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "snail-giant-barb",
+  "name": "Snail, Giant Barb",
+  "sort_name": "snail giant barb",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 barb",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 or 1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "or 1d4"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240, 280 (poisonous)",
+      "value": 240,
+      "note": "280 (poisonous)"
+    }
+  },
+  "description": [
+    "A Giant Barb Snail is a slow, tedious creature that grows strong, dagger-sized teeth, which it can spit in times of duress. They are launched with extremely high pressure from its mouth, with a range of 30 feet and dealing 1d4 points of damage. Some 1 in 6 of these creatures are poisonous; half the time the poison is paralytic (paralyzes for 4d6 hours) or deadly (kills). Victims hit by a tooth (or bitten) must save vs. Poison or suffer the effect."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Snail, Giant Barb",
+    "variant_label": null,
+    "page": 69,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Snail, Giant Barb"
+    ],
+    "duplicated_in": []
+  }
+}

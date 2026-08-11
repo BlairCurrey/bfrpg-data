@@ -1,0 +1,115 @@
+{
+  "id": "mosquito-giant",
+  "name": "Mosquito, Giant",
+  "sort_name": "mosquito giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1/2*",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 + 1d3/round (blood drain)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3,
+            "mod": 1
+          },
+          "label": "d3"
+        },
+        {
+          "dice": null,
+          "label": "round (blood drain)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d6x10",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "Wild 2d6x10"
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "13",
+      "value": 13,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant Mosquitos swarm victims by the dozen, with 1d6+1 attacking each living creature they encounter. A successful attack causes 1d3 points of damage and results in the insect attaching itself to the victim, draining 1d3 hp per round until the mosquito is sated (having caused damage at least equal to three times its own total hp) or killed. To aid in feeding, it injects an anti-coagulant; a victim will bleed another 1d3 hp for 1d3 rounds after feeding or killed. Any healing spell or potion will stop the bleeding, as will taking a round to bind the wound."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Mosquito, Giant",
+    "variant_label": null,
+    "page": 49,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Mosquito, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

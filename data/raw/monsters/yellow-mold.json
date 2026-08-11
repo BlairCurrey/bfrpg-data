@@ -1,0 +1,93 @@
+{
+  "id": "yellow-mold",
+  "name": "Yellow Mold",
+  "sort_name": "yellow mold",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "Can always be hit",
+      "value": null,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "Can always be hit"
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "See below",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "0",
+      "modes": null,
+      "note": "0"
+    },
+    "no_appearing": {
+      "raw": "1d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "N/A",
+      "value": null,
+      "note": "N/A"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "If disturbed, a patch of this mold bursts forth with a cloud of poisonous spores. Each patch covers from 10 to 25 square feet; several patches may grow adjacent to each other, and will appear to be a single patch in this case. Each patch can emit a cloud of spores once per day. All within 10 feet of the mold will be affected by the spores and must save vs. Death Ray or take 1d8 points of damage per round for 6 rounds. Sunlight renders yellow mold dormant."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Yellow Mold",
+    "variant_label": null,
+    "page": 128,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Yellow Mold"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "centipede-giant",
+  "name": "Centipede, Giant",
+  "sort_name": "centipede giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1d4 Hit Points*",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": {
+        "n": 1,
+        "sides": 4
+      },
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "poison",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 2d4, Lair 2d4",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "13",
+      "value": 13,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant centipedes are larger versions of the normal sort, being 2 to 3 feet long. Centipedes are fast-moving, predatory, venomous arthropods, having long segmented bodies with exoskeletons. They prefer to live in underground areas, shadowy forested areas, and other places out of direct sunlight; however, there are desert-dwelling varieties that hide under the sand waiting for prey to wander by.",
+    "Giant centipedes tend to attack anything that resembles food, biting with their jaws and injecting their poison. Those bitten by a giant centipede must save vs. Poison at +2 or die."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Centipede, Giant",
+    "variant_label": null,
+    "page": 64,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Centipede, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

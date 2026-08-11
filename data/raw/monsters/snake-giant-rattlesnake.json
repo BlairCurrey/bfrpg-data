@@ -1,0 +1,119 @@
+{
+  "id": "snake-giant-rattlesnake",
+  "name": "Snake, Giant Rattlesnake",
+  "sort_name": "snake giant rattlesnake",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Wild 1d2, Lair 1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
+        "n": 1,
+        "sides": 2
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant rattlesnakes are simply much enlarged versions of the normal rattlesnake (see pit vipers, below, for details). They average 14' to 20' in length at adulthood."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Snake, Giant Rattlesnake",
+    "variant_label": null,
+    "page": 117,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Snake, Giant Rattlesnake"
+    ],
+    "duplicated_in": []
+  }
+}

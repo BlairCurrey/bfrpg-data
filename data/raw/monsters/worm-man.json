@@ -1,0 +1,110 @@
+{
+  "id": "worm-man",
+  "name": "Worm Man",
+  "sort_name": "worm man",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3**",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon or spell",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon or spell"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30’",
+      "modes": null,
+      "note": "30’"
+    },
+    "no_appearing": {
+      "raw": "1d10",
+      "dungeon": {
+        "n": 1,
+        "sides": 10
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "J",
+      "types": [
+        "J"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "205",
+      "value": 205,
+      "note": null
+    }
+  },
+  "description": [
+    "Worm Men are humanoid worms that live deep underground. Each is about 7 feet long and has two arms near the top of its body. The worm man may either slither or stand up on its tail to move in a more humanoid fashion. It has large eyes that are mounted on either side of its head, giving it excellent peripheral vision, and can only be surprised on a roll of 1 on a 1d6. A worm man can exist on minerals for a time, though bands of worm men often make forays to the surface to acquire decaying organic matter to supplement their diet. A worm man is immune to the sleep spell.",
+    "Each worm man has a spell-like ability that functions like a charm person spell. However, it has the limitation that the effect will fade once the worm man loses eye contact with the victim. The worm man may use this ability once per day and often leads with it during combat.",
+    "Worm men live in large communities apart from the other underground civilizations. However, they are often willing to be hired as soldiers by other races. Recently, they have begun to take a more aggressive stance toward the surface, perhaps deciding the time is right for them to consider a campaign of conquest."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Worm Man",
+    "variant_label": null,
+    "page": 82,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Worm Man"
+    ],
+    "duplicated_in": []
+  }
+}

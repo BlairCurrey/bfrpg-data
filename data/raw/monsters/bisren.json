@@ -1,0 +1,117 @@
+{
+  "id": "bisren",
+  "name": "Bisren",
+  "sort_name": "bisren",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (11)",
+      "value": 15,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+2",
+      "value": 1,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 gore, charge, or by weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6, charge, or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": ", charge, or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (subject to encumbrance)",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(subject to encumbrance)"
+    },
+    "no_appearing": {
+      "raw": "1d8, Wild 5d8, Lair 5d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 5,
+        "sides": 8
+      },
+      "lair": {
+        "n": 5,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The Bisren appear to be related in some way to minotaurs. It appears as a bison-headed humanoid about 7 to 8 feet tall. While a normal minotaur has both distinct humanoid and bull features, a bisren is uniformly hybridized with complete coat coverage, hooves, and a tail. They are normally peaceful nomads. A bisren speaks its own language and most can speak Common as well.",
+    "A bisren can gore for 1d6 points of damage with its horns or use weapons. It often charges into battle with a gore attack (+2 to hit with double damage, following all normal charging rules) and then switches to weaponry for the remainder of the fight. It must choose whether to attack with weapons or to gore; it cannot do both in a single round. A bisren has a +1 bonus on feats of strength such as opening doors due to its great mass."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Bisren",
+    "variant_label": null,
+    "page": 11,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Bisren"
+    ],
+    "duplicated_in": []
+  }
+}

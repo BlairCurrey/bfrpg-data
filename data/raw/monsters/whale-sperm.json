@@ -1,0 +1,113 @@
+{
+  "id": "whale-sperm",
+  "name": "Whale, Sperm",
+  "sort_name": "whale sperm",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "22",
+      "value": 22,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "36* (+16)",
+      "value": 36,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 16,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or special",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite or special"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "3d20",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 20
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 60' (20')",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 60.0,
+          "encounter_feet": 20.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d3",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "17,850",
+      "value": 17850,
+      "note": null
+    }
+  },
+  "description": [
+    "These creatures can be up to 60 feet long. They prey on giant squid. Sperm whales can emit an invisible focused beam of sound 5' wide up to a 50' range underwater. This blast of sound disorients target creatures, leaving them effectively stunned for 1d4 rounds. A stunned character can neither move nor take action for the indicated duration. No attack roll is required, but a save vs. Death Ray is allowed to resist. A sperm whale can emit as many such blasts of sound as it desires, once per round, instead of biting."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Whale, Sperm",
+    "variant_label": null,
+    "page": 126,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Whale, Sperm"
+    ],
+    "duplicated_in": []
+  }
+}

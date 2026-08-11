@@ -1,0 +1,132 @@
+{
+  "id": "owlbear",
+  "name": "Owlbear",
+  "sort_name": "owlbear",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite + 1 hug",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8/1d8/1d8 + 2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8,
+            "mod": 2
+          },
+          "label": "d8"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d4, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "Owlbears appear to be bears with owlish faces, including a large, sharp beak. An owlbear’s coat ranges in color from brown-black to yellowish brown; its beak is a dull ivory color. A full-grown male can stand as tall as 8 feet and weigh up to 1,500 pounds. Adventurers who have survived encounters with the creature often speak of the bestial madness in its red-rimmed eyes.",
+    "Owlbears fight much as do bears, but are more aggressive (as noted above). As with normal bears, an owlbear must hit with both claws in order to do the listed “hug” damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Owlbear",
+    "variant_label": null,
+    "page": 109,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Owlbear"
+    ],
+    "duplicated_in": []
+  }
+}

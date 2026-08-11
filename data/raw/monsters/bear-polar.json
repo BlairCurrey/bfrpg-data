@@ -1,0 +1,130 @@
+{
+  "id": "bear-polar",
+  "name": "Bear, Polar",
+  "sort_name": "bear polar",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite + hug",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6/1d10 + 2d8 hug",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10,
+            "mod": 2
+          },
+          "label": "d8 hug"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d2, Lair 1d2",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
+        "n": 1,
+        "sides": 2
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending opponents with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "These long, lean carnivores are slightly taller than grizzly bears, and just as hostile."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Bear, Polar",
+    "variant_label": null,
+    "page": 59,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Bear, Polar"
+    ],
+    "duplicated_in": []
+  }
+}

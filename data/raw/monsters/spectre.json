@@ -1,0 +1,111 @@
+{
+  "id": "spectre",
+  "name": "Spectre",
+  "sort_name": "spectre",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 ‡",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6**",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Energy drain 2 levels/touch",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 100'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 100.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Lair 1d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "610",
+      "value": 610,
+      "note": null
+    }
+  },
+  "description": [
+    "A spectre looks much as it did in life and can be easily recognized by those who knew the individual or have seen the individual’s face in a painting or a drawing. In many cases, the evidence of a violent death is visible on its body. A spectre is roughly human-sized and is weightless.",
+    "Like all undead, they may be Turned by Clerics and are immune to sleep, charm and hold magics. Due to their incorporeal nature, they cannot be harmed by non-magical weapons."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Spectre*",
+    "variant_label": null,
+    "page": 118,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Spectre"
+    ],
+    "duplicated_in": []
+  }
+}

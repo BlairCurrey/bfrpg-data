@@ -1,0 +1,143 @@
+{
+  "id": "wyvern",
+  "name": "Wyvern",
+  "sort_name": "wyvern",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7*",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite/1 stinger or 2 talons/1 stinger",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8/1d6 + poisonor 1d10/1d10/1d6 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ poisonor 1d10"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' (10') Fly 80' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6, Lair 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "735",
+      "value": 735,
+      "note": null
+    }
+  },
+  "description": [
+    "A distant cousin to the true dragons, the wyvern is a huge flying lizard with a poisonous stinger in its tail. A wyvern’s body is 15 feet long, and dark brown to gray; half that length is tail. Its wingspan is about 20 feet. A wyvern weighs about one ton. They are built more like bats than lizards, having two legs and two wings; contrast this with true dragons, which have four legs and two wings.",
+    "Wyverns are of animal intelligence, but are excellent predators with good hunting abilities. When attacking they will make a loud hiss, or sometimes a deep-throated growl much like that of a bull alligator.",
+    "Wyverns attack nearly anything that isn’t obviously more powerful than themselves. A wyvern dives from the air, clawing at its opponent with its talons and stinging it to death. Any living creature hit by the wyvern's stinger must save vs. Poison or die. A wyvern can slash with its talons only when making a flyby attack or when landing.",
+    "If a wyvern hits with both its talons, it may attempt to carry off its victim; only victims weighing 300 pounds or less can be carried off, and the wyvern can only carry a victim for at most 6 rounds. While flying with a victim, the wyvern cannot make any further attacks against it, but of course if the victim makes a nuisance of itself (such as by injuring the wyvern), it may be dropped."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Wyvern",
+    "variant_label": null,
+    "page": 127,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Wyvern"
+    ],
+    "duplicated_in": []
+  }
+}

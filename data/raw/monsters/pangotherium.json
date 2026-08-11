@@ -1,0 +1,117 @@
+{
+  "id": "pangotherium",
+  "name": "Pangotherium",
+  "sort_name": "pangotherium",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "J, K",
+      "types": [
+        "J",
+        "K"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "670",
+      "value": 670,
+      "note": null
+    }
+  },
+  "description": [
+    "A Pangotherium looks like a grizzly bear with the head, hide, and rather-enlarged claws of a scaly anteater. Its place of origin is uncertain but it is not in this universe, and it is one of several alien creatures whose appearance indicates that a conjuration or summoning spell has gone wrong.",
+    "Pangotheria are intelligent animals, with similar cognitive ability to a gorilla. A pangothrium can operate doors and other simple mechanisms, but have no language, at least as humans would understand it. Pangotheria are, however, extremely chaotic and unpredictable. Determine how each one reacts to the party by rolling 3d6. A score of 3-6 means the pangothrium charges; a 7-8 means that the pangothrium attacks; on a 9-12 the pangothrium approaches without attacking; on a 13-14 the pangothrium retreats; on a 15-17 the pangothrium flees, and on an 18 the pangothrium takes an immediate liking to the party and will roll on its back waiting for its belly to be scratched. In any case, if attacked the pangothrium will certainly retaliate!"
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Pangotherium",
+    "variant_label": null,
+    "page": 60,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Pangotherium"
+    ],
+    "duplicated_in": []
+  }
+}

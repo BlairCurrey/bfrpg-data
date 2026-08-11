@@ -1,0 +1,139 @@
+{
+  "id": "sea-cat",
+  "name": "Sea Cat",
+  "sort_name": "sea cat",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "11 (AB +9)",
+      "value": 11,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +9)"
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6/1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Swim 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d10",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 11",
+      "class_name": "Fighter",
+      "level": 11,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,575",
+      "value": 1575,
+      "note": null
+    }
+  },
+  "description": [
+    "A Sea Cat is an aquatic hybrid having a feline head and a fish body. A typical sea cat is 12 feet long and weighs 800 pounds, and is sea green in color.",
+    "A sea cat attacks on sight, either for food or to defend its territory, and uses both claws and teeth. It displays amazing courage, fighting to the death even against creatures many times its size. Pairs and prides of sea cats attack in concert, trying to wear the opponent down until one beast can dispatch it.",
+    "A sea cat that hits with both claw attacks deals an extra 2d6 points of rending damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Sea Cat",
+    "variant_label": null,
+    "page": 64,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Sea Cat"
+    ],
+    "duplicated_in": []
+  }
+}

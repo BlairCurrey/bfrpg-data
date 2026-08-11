@@ -1,0 +1,110 @@
+{
+  "id": "bazeley-s-clockwork-armature",
+  "name": "Bazeley's Clockwork Armature",
+  "sort_name": "bazeley s clockwork armature",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10*",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 slashes, 1 ray or steam",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 slash, 2d8 ray, 5d8 steam",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "slash, 2d8 ray, 5d8 steam"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "G",
+      "types": [
+        "G"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Bazeley's Clockwork Armature is a massive forty-foot tall bronze clockwork contraption that resembles an oblate armored disc, with four long segmented, blade-tipped legs extending out from a recessed band around the middle of the creature, through which cogs and various mechanical components can be seen.",
+    "A long brontosaurus-like neck extends from the front upwards, ending in a single flat glowing “eye” surrounded by three armored flaps that can close around it when in danger. This eye has the ability to fire a red ray of energy at a single target, dealing 2d8 damage. It can also expel super-heated steam from nozzles surrounding the eye in a 60 feet cone. It can do this once every five rounds, doing 5d8 points of damage. Upon being hit by the steam, a save vs. Death Ray must be made to avoid being knocked prone. The armature can slash with its front legs, with each doing 1d10 points of damage.",
+    "The armature takes only a quarter of the damage from fire-based attacks. Conversely, electrical-based attacks (such as lightning bolt) meddle with the delicate interior components, causing double damage.",
+    "If the head can successfully be retrieved there is a 50% chance to recover an engraved bronze cylinder that can fire a ray of energy 120 feet which deals 2d8 points of damage. The cylinder will have 2d12 charges remaining, and 2d6 charges may be regained by striking it with a lightning bolt."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bazeley's Clockwork Armature",
+    "variant_label": null,
+    "page": 6,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bazeley's Clockwork Armature"
+    ],
+    "duplicated_in": []
+  }
+}

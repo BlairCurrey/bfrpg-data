@@ -1,0 +1,134 @@
+{
+  "id": "zombie-leper",
+  "name": "Zombie, Leper",
+  "sort_name": "zombie leper",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3/1d3/1d3 + disease",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "+ disease"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d12",
+      "dungeon": {
+        "n": 1,
+        "sides": 12
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "A Leper Zombie shuffles toward its prey with grim purpose and hatred. More agile than other types of zombies, it is far more deadly as it carries a horrible disease that resembles leprosy.",
+    "It does not seek to consume living folk, but instead slay them. A leper zombie may be Turned by a Cleric (as a ghoul) and is immune to sleep, charm, and hold spells.",
+    "Humanoids bitten by leper zombies may be infected with zombie leprosy. Each time a humanoid is bitten or clawed, there is a 10% (cumulative per bite and blow) chance of the infection being passed. The afflicted humanoid is allowed to save vs. Death Ray; if the save is failed, the humanoid dies in 3 days. An afflicted humanoid who dies of zombie leprosy rises as a leper zombie at midnight of the following day.",
+    "Equipment, arms, and armor of one slain by a leper zombie (or used to destroy a leper zombie) carries a 5% chance of transmitting the disease each day. The infection can be removed from gear by washing in holy water, heating with fire, or casting bless on each item."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Zombie, Leper",
+    "variant_label": null,
+    "page": 78,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Zombie, Leper"
+    ],
+    "duplicated_in": []
+  }
+}

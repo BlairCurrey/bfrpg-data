@@ -1,0 +1,104 @@
+{
+  "id": "griffon-hawksian",
+  "name": "Griffon, Hawksian",
+  "sort_name": "griffon hawksian",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or 2 bludgeons",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 claw, 2d10 bite, 1d12 + stun bludgeon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "claw, 2d10 bite, 1d12 + stun bludgeon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40’",
+      "modes": null,
+      "note": "40’"
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d2",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "Much like a regular griffon, the Hawksian Griffon is a combination of lion and eagle. Unlike a regular griffon its front half is lion and the rear half is eagle. The result of a twisted magical experiment, it is an extremely aggressive and dangerous animal. Unlike its flying cousin the hawksian griffon does not possess wings that allow it to fly, instead having malformed bone stubs that it can use to bludgeon enemies in combat. They are also slightly larger, measuring about 12 foot from nose to tail and standing around 7 feet tall.",
+    "Hawksian griffons have a wide variety of coloration, however they tend towards a combination of dark gray and red, with a multicolored patch of fur and feathers marking the point where lion and eagle meet, with females of the species being slightly larger. It prefers grasslands and savanna, and preys upon pretty much anything that crosses its path. Unlike lions and griffons, hawksian griffons are mostly solitary creatures and any groups found will be mating pairs. It has been suggested that it seeks solitude as it is in constant pain due to deformities caused by the process that created the species. In addition, its life is frequently brutal, hard, and short. It targets Human Magic-Users over all others, perhaps in dim recognition as the beings who originally cursed it to a joyless existence."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Griffon, Hawksian",
+    "variant_label": null,
+    "page": 43,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Griffon, Hawksian"
+    ],
+    "duplicated_in": []
+  }
+}

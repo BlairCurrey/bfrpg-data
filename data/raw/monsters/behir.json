@@ -1,0 +1,125 @@
+{
+  "id": "behir",
+  "name": "Behir",
+  "sort_name": "behir",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "13** (AB +10)",
+      "value": 13,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "1 bite/constriction/6 claws or breath",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d10/1d8/1d4(x6) or breath",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 10
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "(x6) or breath"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 13",
+      "class_name": "Fighter",
+      "level": 13,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "L",
+      "types": [
+        "L"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "2,395",
+      "value": 2395,
+      "note": null
+    }
+  },
+  "description": [
+    "The Behir is a serpentine monster that can slither like a snake or use its dozen legs to move with considerable speed. A behir is around 40 feet long and weighs about 4,000 pounds. The coloration of a behir ranges from ultramarine to deep blue with bands of gray-brown. A behirs often knows the common language of the region.",
+    "A behir will bite its foe and then coil around it. On following rounds, the behir causes 1d8 points of constriction damage and rakes at the victim with 6 of its claws for 1d4 points of damage each. Alternatively, a behir can swallow whole a small or medium-sized creature that it has bitten. The swallowed creature takes 1d8 points of damage each round. The swallowed creature may attempt to cut its way out using a small edged weapon such as a dagger to deal 20 points of damage to the behir's insides (AC 15). The behir may swallow multiple creatures and each must cut their own way out. A behir can breathe forth a bolt of lightning once every 10 rounds, dealing 7d6 points of damage to all in its path (20 ft. long x 5 ft. wide). Those struck may save vs. Dragon Breath for half damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Behir",
+    "variant_label": null,
+    "page": 10,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Behir"
+    ],
+    "duplicated_in": []
+  }
+}

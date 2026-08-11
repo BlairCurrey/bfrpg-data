@@ -1,0 +1,150 @@
+{
+  "id": "ape-girallon",
+  "name": "Ape, Girallon",
+  "sort_name": "ape girallon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 claws / 1 bite",
+      "parsed": [
+        {
+          "count": 4,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6/1d6/1d6/1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d2, Lair 2d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "670",
+      "value": 670,
+      "note": null
+    }
+  },
+  "description": [
+    "Girallons are the savage, four-armed, magical cousins of the gorilla. An adult girallon is about 8 feet tall, broad-chested, and covered in thick fur. It weighs about 800 pounds. A solitary girallon usually conceals itself, attacking with surprise. When a girallon spots or smells prey, it charges. A girallon picks up prey that is small enough to carry and withdraws, often vanishing into the trees before the victim’s companions can retaliate.",
+    "A girallon that hits with two or more claw attacks latches onto the opponent’s body and tears the flesh. This attack automatically deals an extra 2d4 points of damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ape, Girallon",
+    "variant_label": null,
+    "page": 6,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ape, Girallon",
+      "Girallon (Ape)"
+    ],
+    "duplicated_in": []
+  }
+}

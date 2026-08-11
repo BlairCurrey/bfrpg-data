@@ -1,0 +1,105 @@
+{
+  "id": "allip",
+  "name": "Allip",
+  "sort_name": "allip",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6**",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "energy drain (1 level)",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 30'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "610",
+      "value": 610,
+      "note": null
+    }
+  },
+  "description": [
+    "An Allip is the spectral remains of someone driven to suicide by a madness that afflicted it in life. An allip is not entirely mindless, but it is quite insane.",
+    "The insane babbling of an allip causes all creatures within 60 feet to save vs. Paralysis or stop and stare blankly, unable to move, attack, or defend. Anyone who saves successfully will be unaffected by the allip's babble for 24 hours. An allip's touch does no direct physical damage, but instead drains one energy level; further, the allip regenerates 1d6 hit points for each level drained.",
+    "As with all undead, an allip can be Turned by a Cleric (as a mummy), and are immune to sleep, charm or hold spells. Anyone using mind-reading magic against one will suffer energy drain just as if touched. An allip is insanely fearless and always fights until destroyed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Allip",
+    "variant_label": null,
+    "page": 3,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Allip"
+    ],
+    "duplicated_in": []
+  }
+}

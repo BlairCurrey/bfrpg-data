@@ -1,0 +1,144 @@
+{
+  "id": "griffon",
+  "name": "Griffon",
+  "sort_name": "griffon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10') Fly 120' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 120.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d8, Lair 2d8",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 8
+      },
+      "lair": {
+        "n": 2,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "670",
+      "value": 670,
+      "note": null
+    }
+  },
+  "description": [
+    "Griffons are large carnivorous creatures resembling lions with the head, foreclaws and wings of eagles. From nose to tail, an adult griffon can measure as much as 8 feet. Neither males nor females are endowed with a mane. A pair of broad, golden wings emerge from the creature’s back and span 25 feet or more. An adult griffon weighs about 500 pounds.",
+    "Griffons nest on high mountaintops, soaring down to feed on horses, the beast’s preferred prey. They hunt and travel in ocks. A Griffon will attack a horse over anything else, diving low to swipe with their claws. They are not above retreating and coming back later, when there may be less of a defense mounted.",
+    "Griffons can be trained as mounts if raised in captivity, but even in this case they may try to attack horses if any come within about 120'. Roll a morale check in this case; if the check is failed, the griffon will try to attack immediately. A light load for a griffon is up to 400 pounds; a heavy load, up to 900 pounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Griffon",
+    "variant_label": null,
+    "page": 94,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Griffon"
+    ],
+    "duplicated_in": []
+  }
+}

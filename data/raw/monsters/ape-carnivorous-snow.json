@@ -1,0 +1,122 @@
+{
+  "id": "ape-carnivorous-snow",
+  "name": "Ape, Carnivorous Snow",
+  "sort_name": "ape carnivorous snow",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "Carnivorous Snow Apes are a larger variety of carnivorous ape with shaggy snow-white fur. They have long fangs for killing and tearing flesh. Frost giants often breed snow apes and keep them as pets.",
+    "A carnivorous snow ape is difficult to see in ice or snow, and thus surprises on 1-4 on 1d6 in such conditions."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ape, Carnivorous Snow",
+    "variant_label": null,
+    "page": 5,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ape, Carnivorous Snow",
+      "Carnivorous Snow Ape"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "octopus-giant",
+  "name": "Octopus, Giant",
+  "sort_name": "octopus giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "8 tentacles/1 bite",
+      "parsed": [
+        {
+          "count": 8,
+          "label": "tentacles"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 per tentacle/1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "per tentacle"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 30'",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d2",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "These creatures are aggressive and territorial hunters, with arms reaching 10 feet or more in length. Their tentacles are studded with barbs and sharp-edged suckers. In order to bite a creature, the giant octopus must hit with at least two tentacles first.",
+    "If a giant octopus fails a morale check, it will squirt out a cloud of black “ink” 40' in diameter and then jet away at twice normal speed for 2d6 rounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Octopus, Giant",
+    "variant_label": null,
+    "page": 108,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Octopus, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

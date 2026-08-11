@@ -1,0 +1,113 @@
+{
+  "id": "monk-ee",
+  "name": "Monk-ee",
+  "sort_name": "monk ee",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 punches or 2 weapons",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 punch, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "punch, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d6, Lair 6d6",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 6
+      },
+      "lair": {
+        "n": 6,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "S, I in lair",
+      "types": null,
+      "note": "S, I in lair"
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Monk-ee is a furry, tailed humanoid of short stature, clad in white or brown robes that allow for ease of movement. A monk-ee is adept at the arduous cultivation of the inner self that brings forth great speed and strength.",
+    "A monk-ee attacks with a very quick hail of blows and then retreats, limiting the harm it is exposed to. They are so swift that they can move after attacking instead of before; one will move into striking range, perform two attack routines (one at the end of the round when it moves, the other at the beginning of the next round) and then move away in that second round. A monk-ee will even choose to delay until after its opponent has acted in the hopes that it will get the initiative in the next round and thus face no attacks whatsoever from its opponent. The swiftness of a monk-ee is so great that it receives a bonus of +3 on all Initiative rolls.",
+    "A pack of monk-ees will be headed by a semi-enlightened monk-ee of 6 HD and AC 19 (555 XP). In a lair there will be a grand enlightened monk-ee of 8 HD, AC 20 (945 XP), having 6 attacks per round which inflict 1d8 points of damage per attack."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Monk-ee",
+    "variant_label": null,
+    "page": 54,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Monk-ee"
+    ],
+    "duplicated_in": []
+  }
+}

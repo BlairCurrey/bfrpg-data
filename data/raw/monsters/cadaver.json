@@ -1,0 +1,114 @@
+{
+  "id": "cadaver",
+  "name": "Cadaver",
+  "sort_name": "cadaver",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6**",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or by spell",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "punch or by spell"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "610",
+      "value": 610,
+      "note": null
+    }
+  },
+  "description": [
+    "The conditions that create a Cadaver is unknown, but it's rumored it arises in areas of dungeons or ruins that have been rich in undead for long periods of time. A cadaver is a corporeal undead creature bearing a physical resemblance to a ghoul. It is not exceptionally smart but shouldn't be underestimated. A cadavers is believed to subsist by eating the flesh of other undead creatures.",
+    "A cadavers attacks with powerful blows from its fists. As with all undead, it can be Turned by a Cleric (as a mummy), and is immune to sleep, charm or hold spells. It has all the powers and spells of an 8th-level Cleric, including the power to Turn undead. The spells the cadaver uses will typically include: 1st level: cure light wounds*, curse, and/or darkness; 2nd level: silence 15ft radius; 3rd level: bestow curse, speak with dead; 4th level: animate dead and/or dispel magic. Healing spells cast by a cadaver can even heal undead creatures."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Cadaver",
+    "variant_label": null,
+    "page": 16,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Cadaver"
+    ],
+    "duplicated_in": []
+  }
+}

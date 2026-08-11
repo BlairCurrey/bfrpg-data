@@ -1,0 +1,115 @@
+{
+  "id": "tapper",
+  "name": "Tapper",
+  "sort_name": "tapper",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 †",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or mining pick",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "punch or mining pick"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or 1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or 1d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special",
+      "types": null,
+      "note": "Special"
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "According to legend, sometimes dwarven miners who have been suffering a \"dry spell\" will finally find a rich mineral vein. A lusty greed will overcome them, and forsaking their health, they work themselves to death. Such dwarves, it is said, will rise from the dead as tappers.",
+    "Tappers are undead monsters which resemble desiccated zombies. They continue to wander their mine and the surrounding area, striking at the rock here and there. This tapping noise is unsettling as it echoes throughout the tunnels.",
+    "Tappers jealously guard their claim, attacking with mining picks or similar implements. As with all undead, they can be Turned by a Cleric (as a mummy), and are immune to sleep, charm or hold spells. Silver or magical weapons are needed to strike a tapper. A dwarf killed by a tapper will rise as one unless bless is cast upon its body."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Tapper*",
+    "variant_label": null,
+    "page": 73,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Tapper"
+    ],
+    "duplicated_in": []
+  }
+}

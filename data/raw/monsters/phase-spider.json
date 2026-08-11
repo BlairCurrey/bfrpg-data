@@ -1,0 +1,109 @@
+{
+  "id": "phase-spider",
+  "name": "Phase Spider",
+  "sort_name": "phase spider",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9+1 (AB +8)",
+      "value": 9,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "1 bite + poison",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,075",
+      "value": 1075,
+      "note": null
+    }
+  },
+  "description": [
+    "A Phase Spider is an aggressive predator that can shift quickly from an intangible state to attack opponents. When intangible, the phase spider is invisible, insubstantial, and capable of moving in any direction (even up or down), albeit at half-normal speed. As an intangible creature, it can move through solid objects, including living creatures. It can see and hear on the material plane. Sight and hearing on the material plane are limited to 60 feet. A typical phase spider’s body is 8 feet long and weighs about 700 pounds.",
+    "Once one locates its prey, it shifts to a tangible state to attack, attempting to catch its victim off-guard (+2 to hit). The phase spider automatically retreats back to intangible state at the beginning of the next round, before initiative is rolled."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Phase Spider",
+    "variant_label": null,
+    "page": 57,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Phase Spider"
+    ],
+    "duplicated_in": []
+  }
+}

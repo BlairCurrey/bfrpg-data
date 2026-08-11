@@ -1,0 +1,117 @@
+{
+  "id": "deep-one-lagoon-creature",
+  "name": "Deep One, Lagoon Creature",
+  "sort_name": "deep one lagoon creature",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5+5",
+      "value": 5,
+      "modifier": 5,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 1d6 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 1d6 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Swim 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "A",
+      "types": [
+        "A"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A Lagoon Creature is a form of the hybrid deep one that has branched away from the other coastal water-dwelling deep ones, instead preferring deep, dark, and stagnant swampy regions. It is a large humanoid with a scaly body, almost like carapace. Its extremities are broad and fin-like with sharp clawed ends, and its mouth contains razor-sharp gar-like teeth. Like other deep ones, its huge unblinking eyes gives it Darkvision to 60' and superior eyesight while underwater. A lagoon creature is less intelligent than most other deep ones.",
+    "While lagoon creatures are usually solitary or found in very small groups, deep one masters may call upon them as bodyguards or shock troops when necessary."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Deep One, Lagoon Creature",
+    "variant_label": null,
+    "page": 21,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Deep One, Lagoon Creature"
+    ],
+    "duplicated_in": []
+  }
+}

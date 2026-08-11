@@ -1,0 +1,129 @@
+{
+  "id": "aranea",
+  "name": "Aranea",
+  "sort_name": "aranea",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4**",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "spider form: 1 bite, web or spellshybrid form: 1 bite, web, spells, or weaponhumanoid form: spells or weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 bite+poison or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "bite+poison or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "natural spider form: 50' Climb 30' humanoid or hybrid form: 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "climb",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "natural spider form: humanoid or hybrid form:"
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d6, Lair 1",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": 1,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 4",
+      "class_name": "Magic-User",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "320",
+      "value": 320,
+      "note": null
+    }
+  },
+  "description": [
+    "An Aranea is an intelligent, shape-changing spider-creature with sorcerous powers. It has three distinct forms; in its natural form, one appears as a giant spider having a pair of small arms (about 2 ft long) located just below its fanged mandibles. The second form is a hybrid spider-humanoid form, a sort of a spider-centaur having a multi-eyed spider face. The third form is that of a humanoid which might be any size from halfling to human; other than its dark, coarse hair and slightly bulging eyes, this form is not particularly spider-like. The humanoid form is distinctive; an individual aranea cannot change its humanoid form, either in terms of appearance nor size. An aranea remains in one form until it chooses to assume a new one, and can only change forms once per round.",
+    "Aranea generally speak Common and may be able to speak other humanoid languages as well. They have Darkvision with a 60 feet range, and can cast spells as 4th level magic-users. These powers can be used in any form.",
+    "In human or hybrid form the aranea may utilize weapons and other equipment of the same sorts that might be used by normal characters. In these forms one has a movement rate of 30 feet per round. The humanoid form has no other special abilities beyond spells and weapon use. In spider or hybrid form the aranea may bite; those bitten must save vs. Poison or die, in addition to taking normal damage.",
+    "In either hybrid or spider form an aranea may create a web up to six times per day, in a fashion similar to the web spell. This effect is not magical; it has a maximum range of 50 feet, and covers at most three 10' x 10' x 10' cubes (or equivalent volume).",
+    "Aranea in spider form may move through any web, whether created by magic, by a giant spider, or by an aranea, at the listed movement rate. This makes an aranea effectively immune to the web spell."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Aranea",
+    "variant_label": null,
+    "page": 8,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Aranea"
+    ],
+    "duplicated_in": []
+  }
+}

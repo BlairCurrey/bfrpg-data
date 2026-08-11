@@ -1,0 +1,127 @@
+{
+  "id": "vihm-ratling",
+  "name": "Vihm (Ratling)",
+  "sort_name": "vihm ratling",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13 (11)",
+      "value": 13,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "½ (1d4 HP)",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(1d4 HP)"
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Unarmored 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "4d4, Wild 6d10, Lair 6d10",
+      "dungeon": {
+        "n": 4,
+        "sides": 4
+      },
+      "wild": {
+        "n": 6,
+        "sides": 10
+      },
+      "lair": {
+        "n": 6,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "P, Q each; C in lair",
+      "types": null,
+      "note": "P, Q each; C in lair"
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "Vihm are small, nearly hairless rodent-faced humanoids often referred to as ratlings. A vihm is 2 to 2.5 feet tall and weighs 35 to 45 pounds. Vihm are quite cowardly but very cunning and view nearly all larger races as enemies. Strangely the vihm prefer to live in proximity to these larger races, keeping to the nooks and crannies under the very noses of the larger races. The actual dens and burrows that vihm inhabit are extensively trapped.",
+    "Whenever possible, vihm set up ambushes near trapped areas with the goal of driving enemies into the traps, where other ratlings wait to utilize flaming oil, drop poisonous vermin, or simply shoot the victims. Preferring to stay out of melee, vihm receive a bonus of +1 to hit and damage with ranged attacks. Vihm have Darkvision to 60 feet and suffer a -1 penalty to attack rolls in bright sunlight or within the radius of light spells. Vihm typically wear various hides (equivalent to leather armor) in battle.",
+    "One out of every six vihm will be a warrior with 1 HD (25 XP). The vihm gain a +1 bonus to their morale if they are led by such a warrior. In vihm lairs one out of every twelve will be a chieftain of 2 HD (75 XP) with AC 14 (11) and a +1 bonus to damage due to strength. In lairs of 30 or greater there will be a vihm lord of 3 HD (145 XP) who wears heavier armor with AC 15 (11), has a movement of 10 feet, and a +1 bonus to damage. In the lair, vihm never fail a morale check as long as the vihm lord is alive. In addition, a lair has a chance equal to 1 on 1d6 of a shaman being present (or 1-2 on 1d6 if a vihm lord is present). A shaman is equivalent to a regular vihm statistically, but has Clerical abilities at level 1d4+1."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Vihm (Ratling)",
+    "variant_label": null,
+    "page": 79,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Vihm (Ratling)"
+    ],
+    "duplicated_in": []
+  }
+}

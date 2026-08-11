@@ -1,0 +1,113 @@
+{
+  "id": "bear-gummy",
+  "name": "Bear, Gummy",
+  "sort_name": "bear gummy",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claw, 1 bite or 1 jump",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, 2d4 bite, 2d10 jump",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, 2d4 bite, 2d10 jump"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Leap 30’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Leap 30’"
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "A Gummy Bear initially appears to be a normal brown bear (although vibrantly-colored ones are not unheard of). However, if an observer is close to the creature it appears to be translucent. Its flesh is rubbery and springs back to shape if pressed; it also tastes just like bear.",
+    "A gummy bear uses its springy legs to jump up to 30 feet and land on its opponent, hitting without error unless the target makes a save vs. Death Ray. A gummy bear is so bouncy that blunt weapons do no damage and will bounce out of the attacker’s grasp unless the attacker saves vs. Death Ray (with Strength modifier applied); if the save fails, the weapon will be launched 1d20+5 feet away."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Gummy",
+    "variant_label": null,
+    "page": 9,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Gummy"
+    ],
+    "duplicated_in": []
+  }
+}

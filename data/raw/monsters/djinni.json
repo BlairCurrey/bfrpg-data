@@ -1,0 +1,115 @@
+{
+  "id": "djinni",
+  "name": "Djinni",
+  "sort_name": "djinni",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 ‡",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7+1**",
+      "value": 7,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 fist or 1 whirlwind",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8 or 2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "or 2d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 80'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12 (8)",
+      "value": 12,
+      "note": "12 (8)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "The djinn (singular djinni) are humanoid creatures from the Elemental Plane of Air. A djinni in its natural form is about 10½ feet tall and weighs about 1,000 pounds.",
+    "Djinn disdain physical combat, preferring to use their magical powers and aerial abilities against foes. A djinni overmatched in combat usually takes flight and becomes a whirlwind (see below) to harass those who follow; the 12 morale reflects a djinni's absolute control over its own fear, but does not indicate that the creature will throw its life away easily. Use the “8” figure to determine whether an outmatched djinn decides to leave a combat.",
+    "Djinn have a number of magical powers, which can be used at will (that is, without needing magic words or gestures): create food and drink, creating tasty and nourishing food for up to 2d6 humans or similar creatures, once per day; become invisible, with unlimited uses per day; create normal items, creating up to 1,000 pounds of soft goods or wooden items of permanent nature or metal goods lasting at most a day, once per day; assume gaseous form, as the potion, up to one hour per day; and create illusions, as the spell phantasmal force but including sound as well as visual elements, three times per day.",
+    "Djinn may assume the form of a whirlwind at will, with no limit as to the number of times per day this power may be used; a djinni in whirlwind form fights as if it were an air elemental.",
+    "Due to their highly magical nature, djinn cannot be harmed by non-magical weapons. They are immune to normal cold, and suffer only half damage from magical attacks based on either cold or wind."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Djinni*",
+    "variant_label": null,
+    "page": 68,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Djinni"
+    ],
+    "duplicated_in": []
+  }
+}

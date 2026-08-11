@@ -1,0 +1,113 @@
+{
+  "id": "infernal-hezrou",
+  "name": "Infernal, Hezrou",
+  "sort_name": "infernal hezrou",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "22 (m)",
+      "value": 22,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "10** (AB +9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +9)"
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or spell",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, 4d4 bite, by spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, 4d4 bite, by spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,480",
+      "value": 1480,
+      "note": null
+    }
+  },
+  "description": [
+    "Cruel and somewhat stupid, Hezrou is a demonic troglodyte-like humanoid. A hezrou enjoys melee combat and will eagerly press an attack deep into the heart of enemy forces.",
+    "Like a troglodyte, a hezrou secretes a smelly oil that keeps its scaly skin supple. All mammals (including the standard character races) find the scent repulsive, and those within 10 feet of the hezrou must make a savings throw vs. Poison. Those failing the save suffer a -2 penalty to attack rolls while they remain within range of the hezrou. Getting out of range negates the penalty, but renewed exposure reinstates it. The result of the original save lasts a full 24 hours, after which a new save must be rolled.",
+    "Hezrou can freely communicate telepathically, and have Darkvision to 60 feet. Each can teleport at-will (as a 10th-level Magic-User). Additionally, a hezrou can cause fear (this effect is identical to that produced by a Wand of Fear) as its action for a round of combat. Once per day a hezrou has a 25% chance of summoning another hezrou."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Infernal, Hezrou*",
+    "variant_label": null,
+    "page": 48,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Infernal, Hezrou",
+      "Hezrou (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

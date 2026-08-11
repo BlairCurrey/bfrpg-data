@@ -1,0 +1,113 @@
+{
+  "id": "moonshiner",
+  "name": "Moonshiner",
+  "sort_name": "moonshiner",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, 1d8 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, 1d8 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "3d4, Lair 8d6",
+      "dungeon": {
+        "n": 3,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 8,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "K in lair",
+      "types": null,
+      "note": "K in lair"
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Moonshiner is a six-legged excessively-muscled hound with an over-sized jaw and a penchant for a stiff drink, often found roaming Dwarven distilleries.",
+    "Its saliva has powerful intoxicating effects, such that anyone bitten suffers a penalty of -2 on attacks and saving throws, while also receiving a +2 bonus to morale checks.",
+    "Moonshiners will attack when they have the numerical advantage, attempting to rush their foes with little regard to personal safety. A morale check is appropriate when they no longer outnumber their foes."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Moonshiner",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Moonshiner"
+    ],
+    "duplicated_in": []
+  }
+}

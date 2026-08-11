@@ -1,0 +1,109 @@
+{
+  "id": "spider-giant-ice",
+  "name": "Spider, Giant Ice",
+  "sort_name": "spider giant ice",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite + poison",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Ice Spider is a crystal clear spider adapted to icy environments. It is immune to cold-based attacks, but takes an additional point of damage (per die) from fire or heat effects. Rather than spin silk webs, it spins ice into web-like structures. When an ice spider holds perfectly still in its natural environment, it is so hard to see that it surprises on 1-4 on 1d6.",
+    "Besides a poisonous bite, one can spit its freezing cold saliva up to 30 feet, which can freeze instantly and ensnare a man-sized or smaller creature. The ice spider must hit with an attack, and the affected creature can break free with a 1 on 1d6 (modified by Strength bonus)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Spider, Giant Ice",
+    "variant_label": null,
+    "page": 71,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Spider, Giant Ice"
+    ],
+    "duplicated_in": []
+  }
+}

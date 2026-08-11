@@ -1,0 +1,114 @@
+{
+  "id": "boar",
+  "name": "Boar",
+  "sort_name": "boar",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tusk",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "tusk"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "Though not carnivores, these wild swine are bad-tempered and usually charge anyone who disturbs them. Note that “boar” refers specifically to the male of the species, but females are equally large and fierce.",
+    "A boar is covered in coarse, grayish-black fur. Adults are about 4 feet long and 3 feet high at the shoulder."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Boar",
+    "variant_label": null,
+    "page": 62,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Boar"
+    ],
+    "duplicated_in": []
+  }
+}

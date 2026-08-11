@@ -1,0 +1,119 @@
+{
+  "id": "wraith",
+  "name": "Wraith",
+  "sort_name": "wraith",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 ‡",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4**",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + energy drain (1 level)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ energy drain (1 level)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 80'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "320",
+      "value": 320,
+      "note": null
+    }
+  },
+  "description": [
+    "Wraiths are incorporeal creatures born of evil and darkness. In some cases, the grim silhouette of a wraith might appear armored or outfitted with weapons. This appearance does not affect the creature’s AC or combat abilities but only reflects the shape it had in life.",
+    "Like all undead, they may be Turned by Clerics and are immune to sleep, charm and hold magics. Due to their incorporeal nature, they cannot be harmed by non-magical weapons."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Wraith*",
+    "variant_label": null,
+    "page": 127,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Wraith"
+    ],
+    "duplicated_in": []
+  }
+}

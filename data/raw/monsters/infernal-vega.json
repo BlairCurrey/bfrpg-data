@@ -1,0 +1,111 @@
+{
+  "id": "infernal-vega",
+  "name": "Infernal, Vega",
+  "sort_name": "infernal vega",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 ‡",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "1 weapon or whip",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon or whip"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon + 2 or 2d6 or special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "60' Fly 150'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 150.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "A",
+      "types": [
+        "A"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "A Vega is an extremely powerful infernal that resembles a winged humanoid figure made of fire and darkness. It is among the most dishonorable and cruel of all creatures. A vega is extremely skilled with its whip and on a successful hit can choose to pull a creature close enough to itself that the heat radiating from its body deals 3d6 points of damage. A vega is only affected by magical weapons and spells of 3rd level or greater, and take only half damage from fire, lightning, and cold. A vega can cast cause fear, darkness, detect magic, detect invisibility, dispel magic, and telekinesis at will."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Infernal, Vega*",
+    "variant_label": null,
+    "page": 43,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Infernal, Vega",
+      "Vega (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

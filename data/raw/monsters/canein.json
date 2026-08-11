@@ -1,0 +1,117 @@
+{
+  "id": "canein",
+  "name": "Canein",
+  "sort_name": "canein",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (11)",
+      "value": 14,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 3d6, Lair 10d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 10,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 (+2 vs. Death Ray or Poison and Paralysis or Petrification).",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(+2 vs. Death Ray or Poison and Paralysis or Petrification)."
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Caneins are a race of dog-like humanoids known for their extreme sense of loyalty whether to liege, friend, or family. Although only marginally smaller than the average human, there is a great deal of physical variance among the individual caneins; some short and stocky, others lean, and variations in the coloration of their coats. However, all caneins share a similar facial structure similar to the various bulldog or boxer type dog breeds, having jowls and squat features. The honorable caneins follow knight-like codes and attitudes, often serving a patron. Most caneins speak Common or the predominate human language of the region; they have no true language of their own.",
+    "A canein has a keen sense of smell, able to identify individuals by scent alone. This also allows the canein to sense the presence of concealed or invisible creatures, and penalties associated with combating such foes are halved. A canein can also track with this ability; tracking a foe who takes no countermeasures to avoid being so tracked has an 80% chance of success, minus 15% for each hour the canein is behind the target. The GM must rule on the effects of any countermeasures taken."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Canein",
+    "variant_label": null,
+    "page": 16,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Canein"
+    ],
+    "duplicated_in": []
+  }
+}

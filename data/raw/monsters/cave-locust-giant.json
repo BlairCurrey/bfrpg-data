@@ -1,0 +1,122 @@
+{
+  "id": "cave-locust-giant",
+  "name": "Cave Locust, Giant",
+  "sort_name": "cave locust giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 bump or 1 spit",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2 or 1d4* or special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": "or 1d4* or special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Fly 60' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d10, Wild 1d10",
+      "dungeon": {
+        "n": 2,
+        "sides": 10
+      },
+      "wild": {
+        "n": 1,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "5",
+      "value": 5,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant cave locusts are pale, cricket-like creatures that live underground. An average giant cave locust is 2 to 4 feet long. They are eyeless, depending on their sound-sensitive antennae, vibration-sensitive feet and a variety of touch-sensitive “hairs” on their legs to sense the environment around them.",
+    "These creatures eat subterranean fungus (including shriekers) as well as carrion; they are not predators, but if disturbed they will attack, shrieking loudly, biting, jumping wildly around, or spitting nasty goo.",
+    "All giant cave locusts in a group will shriek when disturbed, attracting wandering monsters. The GM should roll a wandering monster check each round that one or more cave locusts are attacking; if wandering monsters are indicated, they will arrive in 1d4 rounds.",
+    "Any giant cave locust that is engaged (adjacent to an opponent) will attempt to bite, doing 1d2 damage on a successful hit. This does not interrupt the monster's shrieking.",
+    "A giant cave locust can leap up to 60' horizontally, or up to 30' up. If one of these creatures is not engaged at the beginning of the round, it will leap toward one of the opponent creatures; roll a normal attack roll, and if the attack hits, the target creature takes 1d4 points of non-lethal damage from the impact.",
+    "Finally, a giant cave locust can spray a greenish-brown goo (its digestive juices) up to 10' away. Each giant cave locust can perform this attack just once per encounter. This spit attack will usually be reserved until they fail a morale check, in which case all remaining giant cave locusts will spit at their nearest opponent, and then all will attempt to flee in the next round. To spit on an opponent, the giant cave locust rolls an attack against Armor Class 11 (plus Dexterity and magical bonuses, but no normal armor value applies). If the attack hits, the target must save vs. Poison or be unable to do anything for 3d6 rounds due to the horrible smell."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Cave Locust, Giant",
+    "variant_label": null,
+    "page": 63,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Cave Locust, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

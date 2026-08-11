@@ -1,0 +1,123 @@
+{
+  "id": "ram-war",
+  "name": "Ram, War",
+  "sort_name": "ram war",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 horns or hooves",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "horns or hooves"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6 or 1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or 1d4"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Climb 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "climb",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Domestic only",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "Domestic only"
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "Dwarves are known for their War Rams, which are specifically bred for strength and aggression. It attacks with either its great horns (needing a short run or charge) or with its hooves. Like the mundane breeds of ram, a war ram can negotiate rocky terrain with ease. The climbing speed listed above assumes its native terrain of rocky slopes; a war ram cannot climb walls, trees, or other objects in the traditional sense."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ram, War",
+    "variant_label": null,
+    "page": 60,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ram, War"
+    ],
+    "duplicated_in": []
+  }
+}

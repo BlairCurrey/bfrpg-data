@@ -1,0 +1,122 @@
+{
+  "id": "praying-mantis-giant",
+  "name": "Praying Mantis, Giant",
+  "sort_name": "praying mantis giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 120'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 120.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4, Lair 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Praying Mantis is greatly camouflaged creature, moving slowly, and waiting motionless for hours. A giant praying mantis ambushes and feeds on anything smaller than itself. Giant praying mantis possess a chameleon-like ability to change its exoskeleton color to blend in with the surroundings. Typically, a hunting praying mantis will surprise on 1-5 of 1d6; locating one that is hiding (from a distance) is equivalent to finding a secret door. It can fly for brief periods, covering 120 feet in a hop, but will only do so to flee or cross rough terrain."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Praying Mantis, Giant",
+    "variant_label": null,
+    "page": 58,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Praying Mantis, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

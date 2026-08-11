@@ -1,0 +1,124 @@
+{
+  "id": "wasp-giant",
+  "name": "Wasp, Giant",
+  "sort_name": "wasp giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4+1*",
+      "value": 4,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 sting",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "sting"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4+1, Lair 1d10+10",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4,
+        "mod": 1
+      },
+      "lair": {
+        "n": 1,
+        "sides": 10,
+        "mod": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Wasp attacks when hungry or threatened, stinging its prey. It takes dead or incapacitated victims back to its lair as food for its unhatched young. A victim stung by a giant wasp must make a saving throw vs. Poison or die."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Wasp, Giant",
+    "variant_label": null,
+    "page": 80,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Wasp, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

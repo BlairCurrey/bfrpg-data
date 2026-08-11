@@ -1,0 +1,121 @@
+{
+  "id": "anubian",
+  "name": "Anubian",
+  "sort_name": "anubian",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (11)",
+      "value": 14,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+1",
+      "value": 1,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' unencumbered, usually 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "usually",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "unencumbered,"
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 4d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, R each; D, K in lair",
+      "types": null,
+      "note": "Q, R each; D, K in lair"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Anubians are a noble race of desert dwelling humanoids with heads which resemble jackals. They are usually very distrustful of outsiders, but not normally hostile. They will, however, defend the scarce resources found within desert oasis refuges or lush river valleys. An anubian speaks its own language and writes using a complex system of hieroglyphs; few speak Common.",
+    "The statistics given are for standard warriors; one might also encounter additional civilian types who have 1-1 HD, AC 13, and a morale of 7. In addition, for every eight typical warriors, there is a leader type having 3+3 HD (145 XP) who grants a +1 morale bonus to those it commands. Anubians are fervently religious, and in addition to the leader types above, one will also find a priest with the abilities of a 3rd level Cleric for every leader type. When applicable, use hit dice appropriate for their class (for instance, anubian priests use d6 for hit dice)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Anubian",
+    "variant_label": null,
+    "page": 4,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Anubian"
+    ],
+    "duplicated_in": []
+  }
+}

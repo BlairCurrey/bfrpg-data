@@ -1,0 +1,125 @@
+{
+  "id": "ettercap",
+  "name": "Ettercap",
+  "sort_name": "ettercap",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6+1",
+      "value": 6,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite + poison",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3/1d3/1d8 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "An Ettercap's appearance is a cross between a grossly-bloated spider and a humanoid. It is often found in the company of 2-4 large spiders. An ettercap is about 6 feet tall, weighs about 200 pounds, and speaks Common.",
+    "An ettercap is not a brave creature, but its cunning traps often ensure that the enemy never draws a weapon. When an ettercap does engage its enemies, it attacks with its keen-edged claws and venomous bite. It usually will not come within melee reach of any foe that is still able to move. The poison of an ettercap paralyzes its foe on a missed saving throw vs. Poison. This paralysis will wear off naturally in 1d6+6 turns.",
+    "An ettercap can throw a web eight times per day to entangle enemies. To hit, the ettercap must make an attack roll against AC10 + the target's Dexterity modifier (and any magic modifier). If the ettercap hits, the target is entangled. An entangled creature takes a -2 penalty on attack rolls and a -4 penalty on Dexterity. The web has a maximum range of 50 feet and is effective against targets of up to Medium size. The web anchors the target in place, preventing any movement. An entangled creature can burst the web as per the web spell.",
+    "An ettercap can also create sheets of sticky webbing up to 60 square feet. They usually position these to snare flying creatures, but can also try to trap prey on the ground. Approaching creatures may stumble into it and become trapped. An ettercap can determine the exact location of any creature touching its web."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ettercap",
+    "variant_label": null,
+    "page": 30,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ettercap"
+    ],
+    "duplicated_in": []
+  }
+}

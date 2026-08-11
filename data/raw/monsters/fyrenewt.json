@@ -1,0 +1,106 @@
+{
+  "id": "fyrenewt",
+  "name": "Fyrenewt",
+  "sort_name": "fyrenewt",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (12) (m)",
+      "value": 16,
+      "range": null,
+      "unarmored": 12,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "2+2*",
+      "value": 2,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon or 1 breath",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon or 2d4 breath",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d8, Lair 10d10",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 8
+      },
+      "lair": {
+        "n": 10,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, S, U individually; B in lair",
+      "types": null,
+      "note": "Q, S, U individually; B in lair"
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "Usually found in arid regions of volcanic activity, a Fyrenewt is perhaps distantly related to wugs (see the Basic Fantasy Field Guide) or lizard men (see the Basic Fantasy RPG Core Rules). A fyrenewt has the general appearance of a man-sized humanoid amphibian of the salamander sort. Rather than slick or slimy, a fyrenewt's skin is rather rough and sandy in texture and has hues of crimson-tinted browns. Fyrenewts speak their own language.",
+    "The typical fyrenewt warrior wears chainmail armor and wields a metal weapon such as a sword or metal-shafted lance. In addition to a weapon attack, the fyrenewt can breathe forth a spray (cone-shaped) of fluid that instantly ignites upon contact with air. This breath weapon is usable no more than once every ten rounds, and causes 2d4 damage (or half if a save vs. Dragon Breath succeeds) to any creatures within 10 feet in front of the fyrenewt.",
+    "A fyrenewt is immune to non-magical fire attacks, and even against magical fire it takes only half damage, and saves are made at +4. Conversely, cold-based attacks against a fyrenewt causes double damage and the fyrenewt has an additional -2 penalty on any appropriate saves.",
+    "Fyrenewts have stronger leaders that wear plate mail (AC 18) and have 4+4 hit dice (280 XP). This leader's breath weapon causes 4d4 damage (1d4 per HD). There may be even stronger chieftains or kings. About 1d4 fyrenewts may also be a priest with Clerical levels equivalent to one's HD. They prefer spells involving heat, flame, or fire. If the GM utilizes the optional druid supplement, then the fyrenewt may choose fire-oriented spells from the druid spell list. Even traditional spells are often cast in such a way as to include fire, smoke, heat or the like in ways that are cosmetic only. For instance, a protection from evil spell might appear to line the fyrenewt in a flame-like aura."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Fyrenewt*",
+    "variant_label": null,
+    "page": 31,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Fyrenewt*"
+    ],
+    "duplicated_in": []
+  }
+}

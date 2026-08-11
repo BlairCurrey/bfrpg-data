@@ -1,0 +1,107 @@
+{
+  "id": "sun-s-child",
+  "name": "Sun’s Child",
+  "sort_name": "sun s child",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (m)",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "10*",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 40'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "A Sun’s Child initially appears as a sphere of flame, essentially a miniature sun 20 feet in diameter. This however is not its true form, which is that of a humanoid baby, with a glowing white hot surface, located in the center of the ‘sun’.",
+    "A sun’s child attacks by charging, bringing foes within its flames. These flames will burn any flammable objects and can melt most mundane metals (iron, etc.). Magically-enchanted items will be spared however.",
+    "To hit the sun’s child the attacker must have a reach or range of at least 10 feet or else will fall within the sphere of flames and become engulfed in it."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Sun’s Child*",
+    "variant_label": null,
+    "page": 72,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Sun’s Child*"
+    ],
+    "duplicated_in": []
+  }
+}

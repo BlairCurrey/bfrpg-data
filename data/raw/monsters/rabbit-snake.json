@@ -1,0 +1,110 @@
+{
+  "id": "rabbit-snake",
+  "name": "Rabbit Snake",
+  "sort_name": "rabbit snake",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 spit or 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 spit, 1d4 + poison bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "spit, 1d4 + poison bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Lair 1d4 + 3",
+      "dungeon": 1,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 4,
+        "mod": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "The Rabbit Snake is just as it sounds: a snake with the head and tail of a rabbit. The average specimen is around 9 feet long and is covered in patches of fur sticking out from underneath scales, which are shed when the snake sheds its skin. Its coloration can vary but is generally similar to that of rabbits that inhabit the same region. Its skin can be quite valuable as it is normally aesthetically pleasing and highly resistant to most kinds of acids. It can disguise itself as a rabbit, using the grass to cover its more snake-like features, bobbing up and down to give the appearance of jumping. It is normally found in mild climates and grasslands and lives underground in burrows preying on rabbits, deer, and similar creatures.",
+    "A rabbit snake is a vicious predator and will attempt to lure an unwary traveler or predator near its burrow, where it will then strike using its deadly venom (save vs. Poison or die) to incapacitate its victim. It can also spit acid up to 20 feet; a successful save vs. Death Ray is allowed to avoid it."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Rabbit Snake",
+    "variant_label": null,
+    "page": 62,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Rabbit Snake"
+    ],
+    "duplicated_in": []
+  }
+}

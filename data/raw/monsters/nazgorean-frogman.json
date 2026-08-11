@@ -1,0 +1,123 @@
+{
+  "id": "nazgorean-frogman",
+  "name": "Nazgorean, Frogman",
+  "sort_name": "nazgorean frogman",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "nazgorean",
+    "name": "Nazgorean"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 weapons",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "weapons"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8+1 or by weapon +1",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8,
+            "mod": 1
+          },
+          "label": "or by weapon +1"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "The term Nazgorean refers to any of a group of monstrous otherworldly creatures believed to be from a realm or dimension called Nazgor. Little is known about this realm or its inhabitants, but all that have been encountered so far share a few common traits.",
+    "In general, a being from Nazgor has a grayish cast to its skin, which is usually wet and slimy. It suffers damage when exposed to sunlight and/or dry air. Sunlight alone causes 1d4 points of damage per hour, as does dry air; exposure to both causes 1d8 points of damage per hour unless the being can periodically wet its skin and move into areas of shadow or darkness.",
+    "Nazgoreans are truly alien, so much so that their brains are effectively immune to all forms of sleep, charm, or hold magic. Attempting to read the mind of a Nazgorean (via ESP, for example) causes the character who made the attempt to save vs. Spells or become confused (as the spell) for 2d6 rounds. Those which are apparently sentient cannot learn any normal language, nor is it generally possible for normal characters or creatures to learn their language (if indeed they have one; none have ever been witnessed engaging in any sort of conversation). Finally, they cannot perform magic in any normal way; even magic items that normally work for any character or creature will not function in their hands.",
+    "A Frogman is a seven-foot-tall creature with a body shaped like a muscular humanoid, with a second set of weaker arms below its stronger pair. It is apparently sexless, and its heads are frog-like but set with a second pair of eyes below the normal set. A frogman never bothers to wear any sort of clothing, but does use belts or similar harnesses to support its weapons and equipment.",
+    "A frogman actually has two separate but fully cooperative brains. One brain operates the eyes and arms on one side of the body, while the other brain operates the eyes and arms on the other side. One brain is always in control; it is not possible to play one brain against the other. A frogman is generally armed with a single-edged sword, though it will use any sort of one-handed weapon which can be wielded by the stronger upper arms. Two-handed weapons are never used, as a frogman has difficulty with the level of cooperative control needed to use them; the exception is two-handed spears, of which it can wield two each, using one in each set of upper and lower arms.",
+    "A frogman can move in nearly complete silence, surprising opponents on 1-3 on 1d6. A frogman receives a +1 bonus on damage due to its great strength."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Nazgorean, Frogman",
+    "variant_label": null,
+    "page": 51,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Nazgorian, Frogman",
+      "Frogman (Nazgorian)"
+    ],
+    "duplicated_in": []
+  }
+}

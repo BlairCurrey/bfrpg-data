@@ -1,0 +1,124 @@
+{
+  "id": "phaerim",
+  "name": "Phaerim",
+  "sort_name": "phaerim",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1d6 hp (1 HD)",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": {
+        "n": 1,
+        "sides": 6
+      },
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(1 HD)"
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 3d6, Lair 10d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 10,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 (Elf bonuses)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(Elf bonuses)"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The beautiful Phaerim is related to fey such as booka or pixies. The phaerim appear to be a smaller elf-like folk, except that each has a pair of wings similar to dragonflies or butterflies. Most phaerim encountered are female. A phaerim stands no taller than the average halfling (3 feet) but has a slight build, seldom being heavier than 40 pounds. Phaerim speak their own language and Elvish, and most know one or more fey languages common to dryads or pixies. Adventuring phaerim usually know Common as well.",
+    "Phaerim are normally quite reclusive. Similar to halflings, one can hide very effectively, being 90% undetectable so long as it remains still in a forested environment. Even indoors one is able to hide with 70% effectiveness.",
+    "A phaerim normally walks but can fly if unencumbered. One can fly for up to 10 rounds, but must remain grounded an equivalent amount of time after any flight. A lightly-encumbered phaerim can fly up to 5 rounds but must rest for 20 rounds. A phaerim takes half damage from falls due to its reduced weight and wings."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Phaerim",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Phaerim"
+    ],
+    "duplicated_in": []
+  }
+}

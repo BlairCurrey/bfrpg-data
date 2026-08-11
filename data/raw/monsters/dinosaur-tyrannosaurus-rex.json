@@ -1,0 +1,114 @@
+{
+  "id": "dinosaur-tyrannosaurus-rex",
+  "name": "Dinosaur, Tyrannosaurus Rex",
+  "sort_name": "dinosaur tyrannosaurus rex",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "23",
+      "value": 23,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "18 (+12)",
+      "value": 18,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 12,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "6d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 6,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "4,000",
+      "value": 4000,
+      "note": null
+    }
+  },
+  "description": [
+    "The tyrannosaurus rex is a bipedal carnivorous dinosaur. Despite its enormous size and 6-ton weight, a tyrannosaurus is a swift runner. Its head is nearly 6 feet long, and its teeth are from 3 to 6 inches in length. It is slightly more than 30 feet long from nose to tail. A tyrannosaurus pursues and eats just about anything it sees. Its tactics are simple – charge in and bite.",
+    "The statistics above can also be used to represent other large bipedal carnosaurs, such as the allosaurus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Dinosaur, Tyrannosaurus Rex",
+    "variant_label": null,
+    "page": 67,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Dinosaur, Tyrannosaurus Rex"
+    ],
+    "duplicated_in": []
+  }
+}

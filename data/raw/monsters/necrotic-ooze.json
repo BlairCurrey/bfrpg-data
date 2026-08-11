@@ -1,0 +1,121 @@
+{
+  "id": "necrotic-ooze",
+  "name": "Necrotic Ooze",
+  "sort_name": "necrotic ooze",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 slam",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "slam"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d4, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "A Necrotic Ooze is an undead slime creature that resembles nothing more than a sickly mass of sticky, oozing yellow-white puss with pustules of running clear liquid on its exterior. It attacks with a tentacle-like pseudopod.",
+    "As with all undead, it can be Turned by a Cleric (as a wight), and is immune to sleep, charm, or hold spells. As it is mindless, mind reading is useless. It is likewise immune to disease and poison.",
+    "The GM should keep track of who is struck by one; after a fight is over, each stricken victim must save vs. Poison; if this save fails, the victim will suffer a rotting disease that deals 1d4 points of damage per day unless cured by cure disease (normal healing has no effect). If slain by the rotting disease, the victim will quickly turn into a necrotic ooze."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Necrotic Ooze",
+    "variant_label": null,
+    "page": 52,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Necrotic Ooze"
+    ],
+    "duplicated_in": []
+  }
+}

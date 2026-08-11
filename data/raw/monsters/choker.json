@@ -1,0 +1,113 @@
+{
+  "id": "choker",
+  "name": "Choker",
+  "sort_name": "choker",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3+3",
+      "value": 3,
+      "modifier": 3,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 choke",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "choke"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U",
+      "types": [
+        "U"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "A Choker is a vicious little predator lurking underground, grabbing whatever prey happens by. Its hands and feet have spiny pads that help it grip almost any surface. It weighs about 35 pounds, is brown or mottled gray in color, and vaguely humanoid in shape. A choker likes to perch high, often at intersections, archways, wells, or staircases, reaching down to attack. It generally prefers to attack lone prey.",
+    "A choker deals 1d3 points of damage as it grabs its target, and continues to deal 1d3 points of damage each round by choking and tearing at its prey until its victim is dead or it is forced to release. Because it seizes its victim by the neck, a creature in the choker's grasp cannot speak or cast spells. A choker is supernaturally quick, and always acts first in a combat round."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Choker",
+    "variant_label": null,
+    "page": 18,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Choker"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "antelope",
+  "name": "Antelope",
+  "sort_name": "antelope",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1 to 4",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 butt",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "butt"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or 1d6 or 1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or 1d6 or 1d8"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 80.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d10",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 to 4 (as Hit Dice)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": true,
+      "note": "to 4"
+    },
+    "morale": {
+      "raw": "5 (7)",
+      "value": 5,
+      "note": "5 (7)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25 - 240",
+      "value": 25,
+      "note": "- 240"
+    }
+  },
+  "description": [
+    "The statistics above represent common sorts of wild herd animals, including deer (1 hit die), aurochs (2 hit dice), elk or moose (3 hit dice) and bison (4 hit dice). Such creatures are often skittish and likely to flee if provoked, but males are more aggressive in the presence of females (the parenthesized morale applies in this case)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Antelope",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Antelope"
+    ],
+    "duplicated_in": []
+  }
+}

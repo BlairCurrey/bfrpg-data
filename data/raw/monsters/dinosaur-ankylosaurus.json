@@ -1,0 +1,117 @@
+{
+  "id": "dinosaur-ankylosaurus",
+  "name": "Dinosaur, Ankylosaurus",
+  "sort_name": "dinosaur ankylosaurus",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "21",
+      "value": 21,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9 or 9* (for Paleocinthus) (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "or 9  (for Paleocinthus) (AB +8)"
+    },
+    "attacks": {
+      "raw": "1 tail",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "tail"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Wild 1d4+1",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4,
+        "mod": 1
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,075 (Paleocinthus 1,150)",
+      "value": 1075,
+      "note": "(Paleocinthus 1,150)"
+    }
+  },
+  "description": [
+    "The Ankylosaurus weighs about 8,000 pounds, most of this weight due to its armor plating, side spines, and great, knobby tail. If attacked or threatened, it lashes out with its tail, delivering blows of considerable force. A related species, Paleocinthus, has even more armor plating (AC 24) and a spiked tail (3d6 points of damage)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Dinosaur, Ankylosaurus",
+    "variant_label": null,
+    "page": 25,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Dinosaur, Ankylosaurus"
+    ],
+    "duplicated_in": []
+  }
+}

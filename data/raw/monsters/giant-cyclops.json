@@ -1,0 +1,119 @@
+{
+  "id": "giant-cyclops",
+  "name": "Giant, Cyclops",
+  "sort_name": "giant cyclops",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (13)",
+      "value": 15,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "13* (+10)",
+      "value": 13,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 10,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 giant club or 1 rock (thrown)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d10 or 3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 10
+          },
+          "label": "or 3d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Unarmored 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4, Lair 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 13",
+      "class_name": "Fighter",
+      "level": 13,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E plus 1d8x1000 gp",
+      "types": null,
+      "note": "E plus 1d8x1000 gp"
+    },
+    "xp": {
+      "raw": "2,285",
+      "value": 2285,
+      "note": null
+    }
+  },
+  "description": [
+    "A cyclops is a one-eyed giant. Huge and brutish, they most resemble hill giants, and even dress in the same “style,” layers of crudely prepared hides with the fur left on, unwashed and unrepaired.",
+    "They are reclusive and unfriendly to almost all of the smaller races.",
+    "A cyclops can throw a large rock up to 200' for 3d6 points of damage, but they aim poorly and thus suffer an attack penalty of -2. Once per year, a cyclops can cast the spell bestow curse (the reverse of the spell remove curse)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Giant, Cyclops",
+    "variant_label": null,
+    "page": 84,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Giant, Cyclops"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "cu-sidhe-common",
+  "name": "Cu-Sidhe, Common",
+  "sort_name": "cu sidhe common",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "cu-sidhe",
+    "name": "Cu-Sidhe"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1(Elf bonuses)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(Elf bonuses)"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Cu-Sidhe are an elven breed of canine. Their fur is patterned like tree bark, giving them excellent camouflage; so long as one remains still, there is only a 10% chance it will be detected in forest terrain. Even indoors, underground, or in non-preferred terrain they are able to hide such that there is only a 30% chance of detection. They have Darkvision with a 60 foot range, and particularly acute canine senses. As with most canines, they prefer to attack as a pack, and will generally avoid combat if met singly.",
+    "Most cu-sidhe are much like other wolf or dog breeds, loyal and obedient pets and working dogs. One in six pups born is a special exception, having human-level intellect and the ability to learn magical skills. These special cu-sidhe can detect magic and detect invisibility at will. A magic-wielding cu-sidhe can cast a form of growth of animals on itself twice per day, lasting up to 1 hour. This also grants a temporary 2d8 bonus hit points while enlarged (as if granted by a potion of heroism). While enlarged, they may be used as mounts by small or medium characters.",
+    "Special cu-sidhe are only hit by weapons which are silver or magical; furthermore, so long as one has at least 1 remaining hit point, it is able to regenerate 1 hit point each round. However, if reduced below 1 hp, a cu-sidhe will die like any other creature. They save vs. all magic with a +4 bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Cu-Sidhe",
+    "variant_label": "Common",
+    "page": 21,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Cu-Sidhe"
+    ],
+    "duplicated_in": []
+  }
+}

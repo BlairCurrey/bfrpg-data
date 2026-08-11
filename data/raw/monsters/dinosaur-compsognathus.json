@@ -1,0 +1,113 @@
+{
+  "id": "dinosaur-compsognathus",
+  "name": "Dinosaur, Compsognathus",
+  "sort_name": "dinosaur compsognathus",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1/2",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d10",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "A Compsognathus is a tiny, chicken-sized prehistoric reptile that runs swiftly to catch insects and other small prey. Alone it isn’t much of a threat, but on occasion it has been known to gang up on a large creature."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Dinosaur, Compsognathus",
+    "variant_label": null,
+    "page": 25,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Dinosaur, Compsognathus"
+    ],
+    "duplicated_in": []
+  }
+}

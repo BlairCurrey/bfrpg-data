@@ -1,0 +1,120 @@
+{
+  "id": "fell-manticore",
+  "name": "Fell Manticore",
+  "sort_name": "fell manticore",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or 6 spikes",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, 2d4 bite, 1d6 spike",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, 2d4 bite, 1d6 spike"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 60' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Lair 1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "A Fell Manticore is a crossbreed of the common manticore and a displacer beast. Slightly smaller and leaner than a normal manticore, it is otherwise similar in appearance, except that its skin and fur are jet black. If three are encountered in a lair, the third will be a juvenile (roll % and adjust accordingly), as the juveniles fight amongst themselves until only the strongest of the litter remains.",
+    "A fell manticore has all of the usual abilities of the common manticore, including the ability to shoot spikes from its tail (6 per round, 24 spikes total; it can regrow two spikes per day). Each also possesses the light-warping qualities of a displacer beast, causing it to appear to be 3 feet from its actual position, resulting in any character fighting a fell manticore for the first time missing on his or her first strike and suffering a -2 penalty on attack rolls thereafter."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Manticore, Fell",
+    "variant_label": null,
+    "page": 31,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Fell Manticore"
+    ],
+    "duplicated_in": []
+  }
+}

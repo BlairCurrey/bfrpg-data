@@ -1,0 +1,113 @@
+{
+  "id": "seahorse-giant",
+  "name": "Seahorse, Giant",
+  "sort_name": "seahorse giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 ram",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "ram"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 80'",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 10d10",
+      "dungeon": null,
+      "wild": {
+        "n": 10,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Seahorse is not closely related to a hippocampus, but is in fact an actual seahorse, and grows almost to the size of a pony. Though it is not very strong or graceful, it is sometimes used by undersea races to carry or pull things."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Seahorse, Giant",
+    "variant_label": null,
+    "page": 65,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Seahorse, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

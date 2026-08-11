@@ -1,0 +1,142 @@
+{
+  "id": "black-knight",
+  "name": "Black Knight",
+  "sort_name": "black knight",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "14** (+11, plus sword's magic bonus)",
+      "value": 14,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(+11, plus sword's magic bonus)"
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon + 3, plus sword's magic bonus",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 14",
+      "class_name": "Fighter",
+      "level": 14,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F + Black Knight's sword",
+      "types": null,
+      "note": "F + Black Knight's sword"
+    },
+    "xp": {
+      "raw": "2,730",
+      "value": 2730,
+      "note": null
+    }
+  },
+  "description": [
+    "A Black Knight was once a heroic warrior, but has been cursed by the gods for committing some unforgivable crime such as murdering a loved one or betraying a close friend for selfish purposes. It resembles a charred skeleton with burning coals in place of eyes. A black knight is dressed in the same armor it wore in life, which appears to have been blackened by fire. It will sometimes don tattered cloaks with deep hoods to disguise its appearance. It is sometimes served by other undead who act as retainers and aides. A black knight's voice is chilling and echoes hollowly. It speaks the languages it knew in life.",
+    "A black knight is as capable a fighter in death as it was in life, and retains the honor and pride that it once held. A black knight will never ambush an enemy or attack from behind, and will refuse to attack until an enemy has readied his or her weapon. It occasionally shows mercy to honorable opponents and individuals who remind it of people it knew in life.",
+    "Black knights are very strong, having a Strength bonus of +3 on damage die rolls; this is in addition to the magic bonus of the knight's sword, as given below.",
+    "A black knight will be found wielding a magic sword 80% of the time. To determine what type of sword the knight is wielding, roll 1d6 and refer to the table below.",
+    "* While the black knight is wielding this sword, the weapon has no limit to the number of levels it can drain.",
+    "A black knight has a number of special abilities. Creatures of 5 HD or less that look upon the knight's grim visage must make a save vs. Spells or be shaken for the duration of the encounter, taking a -2 penalty on attack rolls and Armor Class. The black knight has a 75% chance to reflect any harmful spell that targets it, with reflected spells being targeted back at the caster. A black knight can cast detect magic and detect invisibility at will. In addition, the knight can also cast fireball and wall of fire each 3 times per day as a 10th level Magic-User.",
+    "A black knight only takes half damage from non-magical weapons, and like all undead is immune to sleep, charm, and hold magic. A black knight cannot be Turned by a Cleric."
+  ],
+  "tables": [
+    {
+      "title": "Black Knight's Sword Table",
+      "rows": [
+        [
+          "1d6",
+          "Type of Sword"
+        ],
+        [
+          "1",
+          "Longsword +3"
+        ],
+        [
+          "2",
+          "Two-handed Sword +3"
+        ],
+        [
+          "3",
+          "Shortsword +2, Charm Person"
+        ],
+        [
+          "4",
+          "Two-handed Sword +4"
+        ],
+        [
+          "5",
+          "Longsword +2, Flames on Command"
+        ],
+        [
+          "6",
+          "Shortsword +1, Energy Drain*"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Black Knight",
+    "variant_label": null,
+    "page": 11,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Black Knight"
+    ],
+    "duplicated_in": []
+  }
+}

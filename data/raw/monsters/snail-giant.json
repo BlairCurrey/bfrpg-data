@@ -1,0 +1,112 @@
+{
+  "id": "snail-giant",
+  "name": "Snail, Giant",
+  "sort_name": "snail giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 slam",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "slam"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + poison (paralysis)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ poison (paralysis)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Snail is a great molluscoid creature with a hard shell covering most of its body. It attacks by slamming its body into its opponents, covering them in its mucus (a powerful poison). The victim of this poison must save vs. Poison or be paralyzed for 1 turn.",
+    "It leaves a trail of this mucus which is also slippery, and any attempting to sprint through it must save vs. Death Ray or fall and be subject to the poison’s effects.",
+    "If surrounded the giant snail may retreat into its shell, giving it an amour class of 20 and a hardness of 4 (see the Stronghold section in the Basic Fantasy RPG Core Rules)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Snail, Giant",
+    "variant_label": null,
+    "page": 69,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Snail, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "pseudodragon",
+  "name": "Pseudodragon",
+  "sort_name": "pseudodragon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 sting + poison",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1 HP or 1d3 + poison (sleep)",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d2, Lair 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 2",
+      "class_name": "Magic-User",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Pseudodragon has a small body, about 1 foot long, with a 2 foot tail, and weighs 7 pounds. It can communicate telepathically with intelligent creatures, provided they are within 60 feet. It can also vocalize animal noises. A pseudodragon covets shiny but worthless objects such as broken glass.",
+    "In combat a pseudodragon can bite for 1 point of damage, but its principal weapon is its stinger-equipped tail, which deals 1d3 points of damage. The stinger delivers a poison that will cause the recipient to fall asleep for 1d3 hours on a failed save vs. Poison. It has keen senses and can locate creatures within 60 feet by various means. Even against invisible opponents, any penalties (such as when attacking) are halved for a pseudodragon.",
+    "A pseudodragon has a chameleon-like ability to change color and is able to hide very effectively; so long as it remains still, there is only a 10% chance it will be detected outdoors in forested environments. Even indoors it can hide with a 30% chance of detection."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Pseudodragon",
+    "variant_label": null,
+    "page": 59,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Pseudodragon"
+    ],
+    "duplicated_in": []
+  }
+}

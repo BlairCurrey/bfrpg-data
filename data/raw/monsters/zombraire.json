@@ -1,0 +1,157 @@
+{
+  "id": "zombraire",
+  "name": "Zombraire",
+  "sort_name": "zombraire",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "zombraire",
+    "name": "Zombraire (and Skeletaire)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "12 (see below)",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(see below)"
+    },
+    "hit_dice": {
+      "raw": "2* (variable)",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(variable)"
+    },
+    "attacks": {
+      "raw": "1 dagger or 1 spell",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or per spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or per spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: by HD",
+      "class_name": "Magic",
+      "level": null,
+      "as_hit_dice": false,
+      "note": "-User: by HD"
+    },
+    "morale": {
+      "raw": "9 to 12 (see below)",
+      "value": 9,
+      "note": "9 to 12 (see below)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100 (variable)",
+      "value": 100,
+      "note": "(variable)"
+    }
+  },
+  "description": [
+    "A Zombraire is a free-willed undead Magic-user. Like the zombie it resembles, a zombraire moves silently, is very strong, and must be literally hacked to pieces to be destroyed. However, it does not suffer the initiative penalty common to ordinary zombies. It takes only half damage from blunt weapons, and only a single point from arrows, bolts, and sling stones (plus any magical bonus). It may be Turned by a Cleric (as a wight), and is immune to sleep, charm, and hold spells.",
+    "A zombraire slowly rots away, and as it does it loses its sanity; this is represented by the variable morale listed. An insane zombraire fights to the death in hopes of being slain, thus ending its tortured existence.",
+    "The given statistics are for a zombraire formed from a 2nd-level Magic-user; the HD and saving throws of a zombraire are based on the level it had in life. A zombraire can cast spells as it did when living, but cannot learn new spells.",
+    "A Skeletaire is the final form of a zombraire which has rotted away completely. It takes only half damage from edged weapons, and only a single point from arrows, bolts, and sling stones (plus any magical bonus). It can be Turned by a Cleric (as a zombie), and is immune to sleep, charm, and hold spells. A skeletaire never fails morale, and thus always fights until destroyed.",
+    "The statistics above are for a skeletaire formed from a 2nd-level Magic-user. A skeletaire will have HD equal to the character's level minus 1, and will save as a Magic-user of the level equal to its HD. The skeletaire cannot speak, but still retains the ability to prepare and cast spells as it did in life (but like a zombraire, it cannot learn new spells).",
+    "Open Game License",
+    "INTRODUCTION",
+    "The Basic Fantasy Field Guide Volume 1 (hereinafter “the Field Guide”) is based on the System Reference Document v3.5 (\"SRD\"), which is Open Game Content. The text of the Open Game License itself is not Open Game Content. Instructions on using the License are provided within the License itself.",
+    "Designation of Open Game Content: The entire text of the Field Guide (except the Open Game License, as noted above) is Open Game Content, released under the Open Game License, Version 1.0a (reproduced below) as described in Section 1(d) of the License. Artwork incorporated in this document is not Open Game Content, and remains the property of the copyright holder.",
+    "Designation of Product Identity: Product identity is not Open Game Content. The following is designated as product identity pursuant to OGL v1.0a(1)(e) and (7): (A) product and product line names, including Basic Fantasy Role-Playing Game, Basic Fantasy RPG, and Basic Fantasy RPG, as well as the phrase “make mine Basic”; (B) all artwork, logos, symbols, graphic designs, depictions, likenesses, formats, poses, concepts, themes and graphic, photographic and other visual representations, including the “eye” logo, which is the personal mark of Chris Gonnerman for his various products, and which is Copyright © 2002 Chris Gonnerman, and the “Scribbled Dragon,” which is Copyright © 2005 Erik Wilson; (C) logos and trademarks, including any trademark or registered trademark clearly identified as product identity by the owner of the product identity, and which specifically excludes the open game content.",
+    "More information on the Open Game License can be found at:",
+    "http://www.wizards.com/d20",
+    "OPEN GAME LICENSE VERSION 1.0A",
+    "The following text is the property of Wizards of the Coast, Inc. and is Copyright 2000 Wizards of the Coast, Inc (\"Wizards\"). All Rights Reserved.",
+    "1. Definitions: (a)\"Contributors\" means the copyright and/or trademark owners who have contributed Open Game Content; (b)\"Derivative Material\" means copyrighted material including derivative works and translations (including into other computer languages), potation, modification, correction, addition, extension, upgrade, improvement, compilation, abridgment or other form in which an existing work may be recast, transformed or adapted; (c) \"Distribute\" means to reproduce, license, rent, lease, sell, broadcast, publicly display, transmit or otherwise distribute; (d)\"Open Game Content\" means the game mechanic and includes the methods, procedures, processes and routines to the extent such content does not embody the Product Identity and is an enhancement over the prior art and any additional content clearly identified as Open Game Content by the Contributor, and means any work covered by this License, including translations and derivative works under copyright law, but specifically excludes Product Identity. (e) \"Product Identity\" means product and product line names, logos and identifying marks including trade dress; artifacts; creatures characters; stories, storylines, plots, thematic elements, dialogue, incidents, language, artwork, symbols, designs, depictions, likenesses, formats, poses, concepts, themes and graphic, photographic and other visual or audio representations; names and descriptions of characters, spells, enchantments, personalities, teams, personas, likenesses and special abilities; places, locations, environments, creatures, equipment, magical or supernatural abilities or effects, logos, symbols, or graphic designs; and any other trademark or registered trademark clearly identified as Product identity by the owner of the Product Identity, and which specifically excludes the Open Game Content; (f) \"Trademark\" means the logos, names, mark, sign, motto, designs that are used by a Contributor to identify itself or its products or the associated products contributed to the Open Game License by the Contributor (g) \"Use\", \"Used\" or \"Using\" means to use, Distribute, copy, edit, format, modify, translate and otherwise create Derivative Material of Open Game Content. (h) \"You\" or \"Your\" means the licensee in terms of this agreement.",
+    "2. The License: This License applies to any Open Game Content that contains a notice indicating that the Open Game Content may only be Used under and in terms of this License. You must affix such a notice to any Open Game Content that you Use. No terms may be added to or subtracted from this License except as described by the License itself. No other terms or conditions may be applied to any Open Game Content distributed using this License.",
+    "3.Offer and Acceptance: By Using the Open Game Content You indicate Your acceptance of the terms of this License.",
+    "4. Grant and Consideration: In consideration for agreeing to use this License, the Contributors grant You a perpetual, worldwide, royalty-free, non-exclusive license with the exact terms of this License to Use, the Open Game Content.",
+    "5.Representation of Authority to Contribute: If You are contributing original material as Open Game Content, You represent that Your Contributions are Your original creation and/or You have sufficient rights to grant the rights conveyed by this License.",
+    "6.Notice of License Copyright: You must update the COPYRIGHT NOTICE portion of this License to include the exact text of the COPYRIGHT NOTICE of any Open Game Content You are copying, modifying or distributing, and You must add the title, the copyright date, and the copyright holder's name to the COPYRIGHT NOTICE of any original Open Game Content you Distribute.",
+    "7. Use of Product Identity: You agree not to Use any Product Identity, including as an indication as to compatibility, except as expressly licensed in another, independent Agreement with the owner of each element of that Product Identity. You agree not to indicate compatibility or co-adaptability with any Trademark or Registered Trademark in conjunction with a work containing Open Game Content except as expressly licensed in another, independent Agreement with the owner of such Trademark or Registered Trademark. The use of any Product Identity in Open Game Content does not constitute a challenge to the ownership of that Product Identity. The owner of any Product Identity used in Open Game Content shall retain all rights, title and interest in and to that Product Identity.",
+    "8. Identification: If you distribute Open Game Content You must clearly indicate which portions of the work that you are distributing are Open Game Content.",
+    "9. Updating the License: Wizards or its designated Agents may publish updated versions of this License. You may use any authorized version of this License to copy, modify and distribute any Open Game Content originally distributed under any version of this License.",
+    "10. Copy of this License: You MUST include a copy of this License with every copy of the Open Game Content You Distribute.",
+    "11. Use of Contributor Credits: You may not market or advertise the Open Game Content using the name of any Contributor unless You have written permission from the Contributor to do so.",
+    "12. Inability to Comply: If it is impossible for You to comply with any of the terms of this License with respect to some or all of the Open Game Content due to statute, judicial order, or governmental regulation then You may not Use any Open Game Material so affected.",
+    "13. Termination: This License will terminate automatically if You fail to comply with all terms herein and fail to cure such breach within 30 days of becoming aware of the breach. All sublicenses shall survive the termination of this License.",
+    "14. Reformation: If any provision of this License is held to be unenforceable, such provision shall be reformed only to the extent necessary to make it enforceable.",
+    "15. COPYRIGHT NOTICE",
+    "Open Game License v 1.0 Copyright 2000, Wizards of the Coast, Inc.",
+    "System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Rich Baker, Andy Collins, David Noonan, Rich Redman, Bruce R. Cordell, John D. Rateliff, Thomas Reid, James Wyatt, based on original material by E. Gary Gygax and Dave Arneson.",
+    "Basic Fantasy Role-Playing Game Copyright © 2006-2016 Chris Gonnerman.",
+    "New Monsters: A Basic Fantasy Supplement Copyright © 2008 Ray “maddog” Allen, Chris Gonnerman, Ola Berg, and James D. Jarvis.",
+    "Anubian, Bisren, Boglin, Canein, Chelonian, Cu-Sidhe, Faun (Ibix), Flederkatze, Flying Fox (giant bat), Gerbalaine, Headless Horseman, Jack O'Lantern, Nazgorean, Digester, Nazgorean, Grey Render, Phaerim, Plague Hound, Ram, wild, Ram, War, Rat Dog, Red Cap, Skeleton (Pitch), and Tapper Copyright © 2009 R. Kevin Smoot",
+    "Aboleth, Cheetah, Cockroach (giant), Cockroach (balroach), Dinosaur (Deinonychus, Velociraptor), Haunted Bones, Hippopotamus, Lerini, Lycanthrope (Were-Cockroach), Orc (Snow), Poludnitsa, Skum Copyright © 2009 Omer Golan-Joel",
+    "Ice devil, Vermen, Wolverine Copyright © 2009 Aaron W. Thorne",
+    "Blade Spirit, Bone Horror, Great Orb of Eyes, Owlbear (Fire-Breathing), Spined Devil, Sphinx Copyright © 2009 Steveman",
+    "Bunyip Copyright © 2009 MtBlack",
+    "Zombie (Flesh Eater) Copyright © 2009 Maliki",
+    "Nazgorean (Frogman, Eelbat, Hydramander, Spiderwolf), Prince Frog Copyright © 2009 Chris Gonnerman",
+    "Crypt Dweller Copyright © 2009 Bill Beatty",
+    "Ant Lion (giant), Bronze Bird, Eel (common and giant), Hyena, Hyenodon, Necrotic Ooze, Praying Mantis (giant), Red Slime, Rot Vulture, Snail (Giant Barb, Cone, and Pounder) Copyright © 2009 J. D. Neal",
+    "Ogre Mage, Ghoul Cockroach, and Shrieking Tarantula Copyright © 2013 Stuart Marshall",
+    "Guard Fern, Mosquito, Giant, and Spider, Giant Trapdoor Copyright © 2013 J. D. Neal",
+    "Desert Worm Copyright © 2009 David Grant Sinclair.",
+    "Bog Crone, Heucova, Odeum, Skeleton (Crimson Bones), Tentacled Horror, Wogg, Worghest Copyright © 2014 Ross Williams",
+    "Banshee, Barghest, Boggart, Celestial, Solar, Death Dragon, Dinosaur, Compsognathus, Dolphin, Dragon, Brown, Elemental, Cold, Elemental, Lightning, Elemental, Metal, Elemental, Wood, Flying Man-of-War, Hippocampus/Kelpie, Inferal, Lemure, Infernal, Vega, Infernal, Vrock, Iron Snapper, Linnorm, Seahorse, Giant, Thulid, Great Brain, Vermin Queen Copyright © 2014 Rachel Ghoul",
+    "Armorollo, Chasenet, Derej Pit creatures, Drat Copyright © 2014 Jered Taikith",
+    "The Basic Fantasy Field Guide Volume 1 Copyright © 2010-2021 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors.",
+    "END OF LICENSE"
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Zombraire (and Skeletaire)",
+    "variant_label": "Zombraire",
+    "page": 79,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Zombraire"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "gibbering-mouther",
+  "name": "Gibbering Mouther",
+  "sort_name": "gibbering mouther",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "6 bites + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6(x6) + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "(x6) + special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "A Gibbering Mouther is a horrible creature seemingly drawn from a lunatic’s nightmares. It has the fluid body of an amoeba, with eyes and toothy mouths constantly appearing and disappearing all over its body.",
+    "As soon as a mouther spots something edible, it begins a constant gibbering. All creatures (other than mouthers) within 60 feet must save vs. Paralysis or be affected as though by a confusion spell for 1d2 rounds. A gibbering mouther may fire a stream of spittle at one opponent within 30 feet. The mouther makes an attack against AC 10 + Dex bonus of the target; if it hits, it deals 1d4 points of acid damage, and the target must save vs. Poison or be blinded for 1d4 rounds. Any creature bit by 3 or more of its mouths will be engulfed on the next round. The mouther will be able to make 12 subsequent bite attacks on the engulfed creature. A swallowed creature can cut its way out by dealing 5 points of damage with a small edged weapon such as a dagger."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Gibbering Mouther",
+    "variant_label": null,
+    "page": 34,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Gibbering Mouther"
+    ],
+    "duplicated_in": []
+  }
+}

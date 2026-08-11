@@ -1,0 +1,101 @@
+{
+  "id": "water-leaper",
+  "name": "Water Leaper",
+  "sort_name": "water leaper",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 sting",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 bite, 1d3 + poison sting",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "bite, 1d3 + poison sting"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10’ Fly 60’ Swim 40’",
+      "modes": null,
+      "note": "10’ Fly 60’ Swim 40’"
+    },
+    "no_appearing": {
+      "raw": "1, Lair 1d4",
+      "dungeon": 1,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A strange creature likely to inhabit swamps and lakes, the Water Leaper is described by some as resembling a giant frog with a large pair of bat's wings in place of its forelegs and a complete lack of hind legs, as well as possessing a long scaly lizard-like tail with a barbed poison stinger at the end. It acquired its name from the way it jumps and leaps across the water using its wings. This movement is often startling; it ambushes its victim by leaping out of the water, latching on, and dragging them back into the watery depths. The water leaper is known to prey on livestock, primarily sheep, and sometimes even fishermen, often being blamed for disappearances in rural fishing communities."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Water Leaper",
+    "variant_label": null,
+    "page": 81,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Water Leaper"
+    ],
+    "duplicated_in": []
+  }
+}

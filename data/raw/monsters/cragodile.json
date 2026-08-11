@@ -1,0 +1,114 @@
+{
+  "id": "cragodile",
+  "name": "Cragodile",
+  "sort_name": "cragodile",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 tail",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8 bite, 3d6 tail",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "bite, 3d6 tail"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' (10') Swim 30' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "A Cragodile is akin to a normal crocodile but with a heavy stony hide. Unlike its relatives, a cragodile may be found in virtually any climate. It hunts the shallows and banks of waterways, remaining submerged until prey comes within reach and surprising on 1-4 on 1d6. Because of a cragodile's exceptionally hard skin it takes half damage from piercing or edged weapons. A cragodile is significantly heavier than its normal kin and does not actually swim. The swim speed listed is actually more of a “run” speed along the bottom of a waterway which it can navigate as easily as dry land."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Cragodile",
+    "variant_label": null,
+    "page": 17,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Cragodile"
+    ],
+    "duplicated_in": []
+  }
+}

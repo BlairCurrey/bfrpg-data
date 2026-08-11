@@ -1,0 +1,260 @@
+{
+  "id": "dracomander-lightning",
+  "name": "Dracomander, Lightning",
+  "sort_name": "dracomander lightning",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "dracomander",
+    "name": "Dracomander"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "20 (m)",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "9**",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 bites or breath, 1 tail + lightning",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8 bite, 9d8 breath, 1d6 tail, 1d8 per round lightning",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": "bite, 9d8 breath, 1d6 tail, 1d8 per round lightning"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 80' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1, Lair 1d4",
+      "dungeon": 1,
+      "wild": 1,
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9 (as Hit Dice)",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": true,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "Dracomanders are weird monsters combining features of dragons and salamanders. They conform to the rules provided for true dragons in most cases (i.e. they have a breath weapon, age categories, may or may not speak, may or may not cast spells, and so on); exceptions will be noted below. Despite its dragon-like appearance, a dracomander also possesses the elemental powers of salamanders, in particular their area effect damage and resistance to non-magical weapons.",
+    "In general, a dracomander will resemble the \"normal\" salamander of the same type with the addition of dragon wings. It is not known whether dracomanders are actually natural creatures from the Elemental Planes, or if they are in fact the result of magical hybridization.",
+    "Dracomanders are known to associate with normal salamanders of the same sort, though they will not generally share lairs with them due to greed (i.e. allowing another intelligent monster in the lair is risking the theft of some of the dracomander's treasure). Likewise, dracomanders are known to hate both salamanders and dracomanders of other types.",
+    "A Lightning Dracomander resembles a giant snake more than 12 feet long with two dragon-like heads (with long serpentine necks) and a pair of dragon wings. Its scales are all the colors of lightning: white, blue, purple, and yellow. A lightning dracomander constantly emits little bolts of lightning; all non-lightning-resistant creatures within 20 feet of the monster suffer 1d8 points of damage per round from being struck by them. Lightning dracomanders are immune to damage from any type of electrical or lightning attack.",
+    "A lightning dracomander may project its breath weapon from either mouth, or even from both, but cannot use the breath weapon more times than it has hit dice in any day (in other words, an adult lightning dracomander cannot use the breath weapon 9 times per day from each mouth, but rather 9 times per day total). Anyone in the area of effect of both breath weapons in the same round suffers damage only from one of them (generally the one with the higher damage total).",
+    "As with the lightning salamander, this monster has only one mind despite having two heads."
+  ],
+  "tables": [
+    {
+      "title": "Lightning Dracomander Age Table",
+      "rows": [
+        [
+          "Age Category",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        [
+          "Hit Dice",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        [
+          "Attack Bonus",
+          "+6",
+          "+7",
+          "+8",
+          "+8",
+          "+9",
+          "+9",
+          "+10"
+        ],
+        [
+          "Breath Weapon",
+          "Lightning (Line)",
+          "Lightning (Line)",
+          "Lightning (Line)",
+          "Lightning (Line)",
+          "Lightning (Line)",
+          "Lightning (Line)",
+          "Lightning (Line)"
+        ],
+        [
+          "Length",
+          "-",
+          "45'",
+          "55'",
+          "65'",
+          "75'",
+          "85'",
+          "95'"
+        ],
+        [
+          "Width",
+          "-",
+          "15'",
+          "20'",
+          "25'",
+          "30'",
+          "35'",
+          "40'"
+        ],
+        [
+          "Chance/Talking",
+          "0%",
+          "30%",
+          "35%",
+          "40%",
+          "50%",
+          "65%",
+          "75%"
+        ],
+        [
+          "Spells by Level",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Level 1",
+          "-",
+          "1",
+          "2",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        [
+          "Level 2",
+          "-",
+          "-",
+          "1",
+          "2",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Level 3",
+          "-",
+          "-",
+          "-",
+          "-",
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "Bite",
+          "2d4",
+          "2d6",
+          "2d6",
+          "2d8",
+          "2d8",
+          "2d8",
+          "2d10"
+        ],
+        [
+          "Tail",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d6",
+          "1d6",
+          "1d8",
+          "1d8"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dracomander, Lightning*",
+    "variant_label": null,
+    "page": 24,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dracomander, Lightning"
+    ],
+    "duplicated_in": []
+  }
+}

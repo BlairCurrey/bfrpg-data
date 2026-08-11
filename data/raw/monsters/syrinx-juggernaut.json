@@ -1,0 +1,111 @@
+{
+  "id": "syrinx-juggernaut",
+  "name": "Syrinx Juggernaut",
+  "sort_name": "syrinx juggernaut",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "24",
+      "value": 24,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12*",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "6 claws or acid",
+      "parsed": [
+        {
+          "count": 6,
+          "label": "claws or acid"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 6d10 acid",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 6d10 acid"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Lair 1",
+      "dungeon": null,
+      "wild": null,
+      "lair": 1,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,975",
+      "value": 1975,
+      "note": null
+    }
+  },
+  "description": [
+    "Somewhat different in appearance to a regular syrinx, a Syrinx Juggernaut stands 24 feet above the ground, most of that due to its twelve extremely long limbs. Its body is made up of six interlocking segmented sections plated in thick black and reflective chitin, covered in hundreds of milky white eyes.",
+    "Its insides are virtually identical to a regular syrinx, but larger and more spread out, with the exception of an organ that stretches almost the entire 25 foot long body, constructed from the same substance that coats the walls of its lair. This organ produces and stores a viscous and sticky acid that can be expelled from its mouth in a 60 feet long cone. The syrinx juggernaut can do this once every three rounds. If a victim is caught in the acid, in addition to the damage he or she must spend a round removing the substance (taking 1d6 points of damage in the process) or suffer 2d6 points of damage for the next five rounds. The syrinx juggernaut has been observed to construct syrinxes from various secretions after feeding for lengthy amounts of time on corpses dragged into the central chamber, picking over the corpses quite thoroughly. Syrinx juggernauts have even been observed drinking any potions it comes into contact with, resulting in strange permanent effects that vary too much to document."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Syrinx Juggernaut",
+    "variant_label": null,
+    "page": 74,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Syrinx Juggernaut"
+    ],
+    "duplicated_in": []
+  }
+}

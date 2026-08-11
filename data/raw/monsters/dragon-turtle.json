@@ -1,0 +1,274 @@
+{
+  "id": "dragon-turtle",
+  "name": "Dragon Turtle",
+  "sort_name": "dragon turtle",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "22",
+      "value": 22,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "30**",
+      "value": 30,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite or breath",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite or breath"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8/2d8/10d6 or 30d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 10,
+            "sides": 6
+          },
+          "label": "or 30d8"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' (10') Swim 30' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1",
+      "dungeon": null,
+      "wild": 1,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 20 at +5",
+      "class_name": "Fighter",
+      "level": 20,
+      "as_hit_dice": false,
+      "note": "at +5"
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "13,650",
+      "value": 13650,
+      "note": null
+    }
+  },
+  "description": [
+    "A dragon turtle's rough, deep green shell is much the same color as the deep water the monster favors, and the silver highlights that line the shell resemble light dancing on open water. The turtle’s legs, tail, and head are a lighter green, flecked with golden highlights. An adult dragon turtle can measure from 100 to 200 feet from snout to tail. They are occasionally mistaken for rocky outcroppings or even small islands.",
+    "Dragon turtles are fierce fighters and generally attack any creature that threatens their territory or looks like a potential meal. Though they are not true dragons, they do advance through the same sort of age categories as the true dragons do; however, each age category changes the dragon turtle's Hit Dice by 5.",
+    "Due to their massive size, dragon turtles are immune to virtually all poisons."
+  ],
+  "tables": [
+    {
+      "title": null,
+      "rows": [
+        [
+          "Dragon Turtle Age Table",
+          "Dragon Turtle Age Table",
+          "Dragon Turtle Age Table",
+          "Dragon Turtle Age Table",
+          "Dragon Turtle Age Table",
+          "Dragon Turtle Age Table",
+          "Dragon Turtle Age Table",
+          "Dragon Turtle Age Table"
+        ],
+        [
+          "Age Category",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        [
+          "Hit Dice",
+          "15",
+          "20",
+          "25",
+          "30",
+          "35",
+          "40",
+          "45"
+        ],
+        [
+          "Attack Bonus",
+          "+11",
+          "+13",
+          "+14",
+          "+15",
+          "+16",
+          "+16",
+          "+16"
+        ],
+        [
+          "Breath Weapon",
+          "Steam (Cloud)",
+          "Steam (Cloud)",
+          "Steam (Cloud)",
+          "Steam (Cloud)",
+          "Steam (Cloud)",
+          "Steam (Cloud)",
+          "Steam (Cloud)"
+        ],
+        [
+          "Length",
+          "-",
+          "50'",
+          "75'",
+          "100'",
+          "125'",
+          "150'",
+          "175'"
+        ],
+        [
+          "Width",
+          "-",
+          "25'",
+          "50'",
+          "75'",
+          "100'",
+          "125'",
+          "150'"
+        ],
+        [
+          "Chance/Talking",
+          "0%",
+          "15%",
+          "20%",
+          "30%",
+          "45%",
+          "55%",
+          "65%"
+        ],
+        [
+          "Spells by Level",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Level 1",
+          "-",
+          "-",
+          "1",
+          "2",
+          "2",
+          "3",
+          "3"
+        ],
+        [
+          "Level 2",
+          "-",
+          "-",
+          "-",
+          "1",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Claw",
+          "1d6",
+          "2d4",
+          "2d6",
+          "2d8",
+          "2d10",
+          "2d12",
+          "3d10"
+        ],
+        [
+          "Bite",
+          "4d6",
+          "6d6",
+          "8d6",
+          "10d6",
+          "12d6",
+          "14d6",
+          "16d6"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Dragon Turtle",
+    "variant_label": null,
+    "page": 75,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Dragon Turtle"
+    ],
+    "duplicated_in": []
+  }
+}

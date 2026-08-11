@@ -1,0 +1,117 @@
+{
+  "id": "advi-charity",
+  "name": "Advi, Charity",
+  "sort_name": "advi charity",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "advi",
+    "name": "Advi"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 fireballs",
+      "parsed": [
+        {
+          "count": 4,
+          "label": "fireballs"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "The Advi are highly advanced machines far beyond the capability of mortals to understand. They appear as silvery spheres with faint green geometric patterns on their surfaces. They are all immune to damage from non-magical fire and take only half from magical fire. Each contains a power source called a ‘core’, a perfect red sphere six inches in diameter worth about 1,000 gp to a wizard. The advi are immune to charm and fear effects and always fight until destroyed.",
+    "A Charity Advi is a sphere of silvery metal with dozens of small protrusions that glow a faint orange all over its body. It attacks by firing miniature fireballs out of these protrusions, targeting up to four adjacent foes within 80 feet. The fireballs can set fire to flammable materials such as wood or cloth."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Advi, Charity*",
+    "variant_label": null,
+    "page": 2,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Advi, Charity*"
+    ],
+    "duplicated_in": []
+  }
+}

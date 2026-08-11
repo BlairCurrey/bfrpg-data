@@ -1,0 +1,110 @@
+{
+  "id": "bear-ursine-behemoth",
+  "name": "Bear, Ursine Behemoth",
+  "sort_name": "bear ursine behemoth",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "21",
+      "value": 21,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "15",
+      "value": 15,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or hug (vs. Large)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 claw, 2d8 bite, 4d6 hug",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "claw, 2d8 bite, 4d6 hug"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 15",
+      "class_name": "Fighter",
+      "level": 15,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "2,850",
+      "value": 2850,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "An Ursine Behemoth is a rare bear of truly gargantuan size. Any particular breed of bear might produce an ursine behemoth, as they are born normal-looking but then grow to massive proportions. When standing upright on its hind legs, the ursine behemoth is 20 feet to 30 feet tall. It has a typical temperament for a bear, but due to its massive form it is continuously hungry.",
+    "An ursine behemoth attacks like others bears, but is not able to hug opponents who are not at least Large in size."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Ursine Behemoth",
+    "variant_label": null,
+    "page": 11,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Ursine Behemoth"
+    ],
+    "duplicated_in": []
+  }
+}

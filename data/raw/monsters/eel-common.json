@@ -1,0 +1,118 @@
+{
+  "id": "eel-common",
+  "name": "Eel, Common",
+  "sort_name": "eel common",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "eel-common-giant",
+    "name": "Eel, Common & Giant"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60' Swim",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Swim"
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Common Eels will often be found along reefs or in other areas where they can hide in holes and nooks in order to ambush prey. Common eels are territorial and aggressive in defense of their lair.",
+    "A Giant Eel is the huge cousin to the common eel, and is similar in most ways except size. This great aquatic beast is often found in lost underwater ruins or as a guardian raised and trained by underwater races.",
+    "1 in 6 giant eels can emit an electrical shock up to three times per day, which will affect those within a 20 feet radius. The shock causes 1d4 points of damage for each hit die of the giant eel; a saving throw vs. Dragon Breath is allowed for half damage. During a round when an eel uses its shock, it is immune to electrical attacks. On other rounds a giant electric eel has a +2 bonus on saves against electrical attacks."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Eel, Common & Giant",
+    "variant_label": "Common",
+    "page": 28,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Eel, Common"
+    ],
+    "duplicated_in": []
+  }
+}

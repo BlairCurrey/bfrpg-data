@@ -1,0 +1,144 @@
+{
+  "id": "skragg",
+  "name": "Skragg",
+  "sort_name": "skragg",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws / 1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Swim 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d6, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10 (8)",
+      "value": 10,
+      "note": "10 (8)"
+    },
+    "treasure_type": {
+      "raw": "B, D in lair",
+      "types": null,
+      "note": "B, D in lair"
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Skragg is a smaller semi-aquatic relative of the common troll, but appears slightly stockier. It is sometimes called a swamp troll. It is more likely to communicate with potential victims rather than just attack, demanding some sort of tribute; it will normally leave would-be victims alone if its demands are met.",
+    "A skragg attacks with claws and its teeth. Like a regular troll, it has the ability to regenerate; however, a skragg must have at least 50% of its body immersed in water for its regeneration to take effect. Unlike a typical troll, a skragg regenerates from acid damage, but it fears fire like other trolls; the lower morale rating (in parenthesis) is used when the skragg faces attackers armed with fire."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Skragg",
+    "variant_label": null,
+    "page": 69,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Skragg"
+    ],
+    "duplicated_in": []
+  }
+}

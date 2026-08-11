@@ -1,0 +1,115 @@
+{
+  "id": "raggidy",
+  "name": "Raggidy",
+  "sort_name": "raggidy",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 fists",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "fists"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d10",
+      "dungeon": {
+        "n": 1,
+        "sides": 10
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "See below",
+      "types": null,
+      "note": "See below"
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "A Raggidy is a construct sewn together using magical thread. A raggidy is humanoid in appearance standing 7 feet tall, weighing 300 pounds, and is made out of crudely-stitched cloth stuffed with sawdust. The raggidy has buttons for eyes and a twisted grin sewn onto its face. However, the magic thread that animates the raggidy gives it the barest hint of sentience, allowing the raggidy to act semi-independently and follow orders better than most constructs. A raggidy does not speak but it understands the language of its creator.",
+    "A raggidy is a fearless enemy and will engage in melee with little thought for tactics or strategy. It is highly flammable and takes double damage from fire-based attacks.",
+    "The magical fabric of a raggidy is valuable to both Magic-Users and tailors, and worth up to 1d6x100 gp. Note that, if destroyed by fire, acid, or other such attacks, the raggidy's material may be too damaged to sell."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Raggidy",
+    "variant_label": null,
+    "page": 62,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Raggidy"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "living-graveyard",
+  "name": "Living Graveyard",
+  "sort_name": "living graveyard",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "21 (m)",
+      "value": 21,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "40** (+15)",
+      "value": 40,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 15,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tombstone + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 tombstone + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "tombstone + special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "N/A",
+      "modes": null,
+      "note": "N/A"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 16",
+      "class_name": "Magic-User",
+      "level": 16,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "21,650",
+      "value": 21650,
+      "note": null
+    }
+  },
+  "description": [
+    "A Living Graveyard resembles a giant mountain filled with tombstones, with a chapel-like building at its top. Whenever disturbed by robbers or any hostile force, the living graveyard will awaken and grow a face and arms, ready to attack. It attacks by shooting its gravestones; by doing this, the living graveyard will lose 1 HP per tombstone shot, and can shoot up to 1/4 of its HP. Each gravestone is a grenade-like attack, dealing 2d6 points of damage; in case of a miss, the intended victim must save vs. Dragon Breath or suffer half-damage due to the tombstone’s explosion on impact.",
+    "A living graveyard can release the remnants of those buried in it by also losing HP as above (and is also limited to 1/4 of this HP). The remnants will be skeletons (1-4 on 1d6) or zombies (5-6 on 1d6), who will attack anyone nearby.",
+    "At 0 HP the living graveyard will collapse and enter a regenerative slumber, regaining 1 HP per week or 1d6 HP per body buried in it. It can only be destroyed by entering its chapel during its slumber (via a 15th level magically-held door) and destroying its \"heart\", a glowing and disgusting glowing protuberance of 2d4 HP and located at the very center of the chapel. There is a percent chance, equal to half the living graveyard's full HP, that the heart is protected by (full HP/10) skeleton guardians (each with 2 HD+2 and +2 to attack and damage)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Living Graveyard*",
+    "variant_label": null,
+    "page": 52,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Living Graveyard"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "faun",
+  "name": "Faun",
+  "sort_name": "faun",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (11)",
+      "value": 15,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 miniature weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "miniature weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8, Wild 5d8, Lair 5d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 5,
+        "sides": 8
+      },
+      "lair": {
+        "n": 5,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 (with Dwarf bonuses)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(with Dwarf bonuses)"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Faun is a fey-related race that resembles a sort of strange cross of goat with a small human or elf-like being. Standing only about 4 to 5 feet tall, it has a human-like torso and head, but the legs and feet of a goat. A faun can also have other features reminiscent of goats, such as small horns or large ears. Fauns share the halfling’s love of a simple agrarian life, and frequently are found wherever alcoholic beverages are made.",
+    "Fauns do not have their own language, preferring to speak Elvish amongst themselves. They also know the language of Halflings, their most common neighbors, and many also know the secret languages of fey races such as pixies or dryads. Most adventuring fauns who travel outside their small shires know Common.",
+    "The Ibix is the cousin to the faun, with a head that is much more goat-like. Unlike fauns, an ibix is ill-tempered and generally considered evil, sometimes even allying with humanoids such as goblins. It has identical statistics to those listed above, except that it speaks Goblin rather than Halfling."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Faun (and Ibix)",
+    "variant_label": null,
+    "page": 31,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Faun (and Ibix)"
+    ],
+    "duplicated_in": []
+  }
+}

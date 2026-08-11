@@ -1,0 +1,118 @@
+{
+  "id": "elemental-fire-staff",
+  "name": "Elemental, Fire (Staff)",
+  "sort_name": "elemental fire staff",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "elemental",
+    "name": "Elemental"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18 ‡",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "-- 40' Fly 30' --",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "-- --"
+    },
+    "no_appearing": {
+      "raw": "-- special --",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "-- special --"
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "-- 10 --",
+      "value": null,
+      "note": "-- 10 --"
+    },
+    "treasure_type": {
+      "raw": "-- None --",
+      "types": null,
+      "note": "-- None --"
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "Elementals are incarnations of the elements that compose existence.",
+    "It is possible to summon an elemental by one of three means: By the use of a staff, or of a device, or by casting a spell. For each elemental type, separate statistics are provided for each of these three categories.",
+    "Due to their highly magical nature, elementals cannot be harmed by non-magical weapons.",
+    "Fire elementals are simply flames, which may appear generally humanoid for brief moments when they attack. Fire elementals take double damage when attacked by water (including water elementals). They cannot cross a body of water wider than their own diameter. They do an additional 1d8 points of damage against creatures which are cold or icy in nature.",
+    "Remember that a fire elemental is constantly burning; such a creature may easily start fires if it moves into an area containing items which burn easily, such as dry wood, paper, or oil. No specific rules are given for such fires, but the GM is directed to the rules for burning oil for an example of fire damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Elemental, Fire*",
+    "variant_label": "Staff",
+    "page": 78,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Elemental, Fire (Staff)"
+    ],
+    "duplicated_in": []
+  }
+}

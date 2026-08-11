@@ -1,0 +1,123 @@
+{
+  "id": "ghost",
+  "name": "Ghost",
+  "sort_name": "ghost",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20 ‡",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10* (+9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch/1 gaze",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        },
+        {
+          "count": 1,
+          "label": "gaze"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E, N, O",
+      "types": [
+        "E",
+        "N",
+        "O"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Ghosts are the spectral remnants of intelligent beings who, for one reason or another, cannot rest easily in their graves. A ghost normally resembles the form it had in life, but sometimes the spiritual form is altered. For instance, the ghost of someone who believed he or she was evil might look a bit demonic. Because they are incorporeal, ghosts may be hit only by magical weapons.",
+    "Seeing a ghost is so terrible that the victim must save vs. Spells or flee for 2d6 rounds. A character or creature who successfully saves vs. a given ghost's fear attack may not be so affected by that ghost again, but of course may still be affected by another.",
+    "A ghost that hits a living target with its touch attack does 1d8 points of damage, and at the same time regenerates the same number of hit points. In addition, the victim loses 1 Constitution point. Elves and dwarves (and other long-lived creatures such as dragons) are allowed a saving throw vs. Death Ray to resist this effect, which must be rolled on each hit. Characters who lose Constitution appear to have aged. If a ghost is fighting a living creature which does not have a Constitution score, the GM should assign whatever score he or she sees fit.",
+    "Lost Constitution can be regained at a rate of one point per casting of restoration; nothing else (except a wish) can restore Constitution lost to a ghost. If a character's Constitution falls to 0, he or she dies permanently and cannot be raised (but still may be reincarnated).",
+    "Once per turn, a ghost can use telekinesis (as the spell) as if it were a 10th level Magic-User.",
+    "Instead of attacking, a ghost may attempt to possess a living creature. This ability is similar to a magic jar spell (as if cast by a 10th level Magic-User), except that it does not require a receptacle. To use this ability, the ghost must be able to move into the target (so it is possible to outrun it). The target can resist the attack with a successful save vs. Spells. A creature that successfully saves is immune to being possessed by that ghost for 24 hours. If the save fails, the ghost enters the target's body and controls it; control may be maintained until the ghost chooses to leave the victim's body, or until it is driven out by means of a remove curse spell. While it is possessing a living creature, a ghost may not use any of its special abilities."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Ghost*",
+    "variant_label": null,
+    "page": 82,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Ghost*"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "wight",
+  "name": "Wight",
+  "sort_name": "wight",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 †",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Energy drain (1 level)",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d8, Lair 1d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 8
+      },
+      "lair": {
+        "n": 1,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A wight’s appearance is a weird and twisted reflection of the form it had in life. A wight is about the height and weight of a human. Wights do not possess any of the abilities they had in life.",
+    "If a wight touches (or is touched by) a living creature, that living creature suffers one level of energy drain (as described in the Encounter section). No saving throw is allowed. Striking a wight with a weapon does not count as “touching” it.",
+    "Any humanoid slain by a wight becomes a wight by the next sunset (but not less than 12 hours later). Wight spawn are under the command of the wight that created them and remain enslaved until its death.",
+    "Like all undead, wights may be Turned by Clerics and are immune to sleep, charm and hold magics. Wights are harmed only by silver or magical weapons, and take only half damage from burning oil."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Wight*",
+    "variant_label": null,
+    "page": 126,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Wight"
+    ],
+    "duplicated_in": []
+  }
+}

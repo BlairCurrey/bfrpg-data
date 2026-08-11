@@ -1,0 +1,115 @@
+{
+  "id": "skeleton-clockwork",
+  "name": "Skeleton, Clockwork",
+  "sort_name": "skeleton clockwork",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2+2",
+      "value": 2,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "punch or weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "The Clockwork Skeleton is a skeletal construct made of bronze and powered by a strange arrangement of pulleys, coils, wires, and gears. It has rudimentary brain matrices limited to knowing a patrol area, responding to alarms, knowing friend from foe, and standing guard. It will not automatically attack unless what it is guarding is disturbed. Unlike a normal animated skeleton, a clockwork skeleton is vulnerable to edged weapons due to the nature of the wires and pulleys that make up its mechanics. Crucially, this creature is not an undead monster (despite its obvious resemblance) and thus cannot be Turned.",
+    "Like any construct, a clockwork skeleton is immune to sleep, charm, and hold spells. As it is mindless in the traditional sense, no form of mind reading is of any use against it. It never fails morale and always fights until destroyed.",
+    "A clockwork skeleton is vulnerable to electrical attacks; in addition to normal damage done, all clockwork skeletons within 40 feet react as if being Turned by a Cleric of the same level as the caster. Roll on the clerical Turning table for normal skeletons: a result of “T” will cause the clockwork skeletons to move about randomly without attacking, while “D” inflicts an additional 1d8 points of damage per level of the caster."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Clockwork Skeleton",
+    "variant_label": null,
+    "page": 67,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Skeleton, Clockwork"
+    ],
+    "duplicated_in": []
+  }
+}

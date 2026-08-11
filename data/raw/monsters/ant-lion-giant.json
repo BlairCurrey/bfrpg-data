@@ -1,0 +1,119 @@
+{
+  "id": "ant-lion-giant",
+  "name": "Ant Lion, Giant",
+  "sort_name": "ant lion giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Burrow 10’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Burrow 10’"
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d6, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "The Giant Ant Lion is a gigantic predatory beetle about the size of a cow. It builds a network of underground tunnels with multiple trapdoors which are about nine feet in diameter above the tunnels. The trap doors are difficult to locate (normal trap detection rules), as they are camouflaged to look like the surrounding materials. When a victim reaches the center, the ground gives way, swirling downward like water down a drain and dragging the victim below. The depth of the drop is generally ten to twenty feet, and normal falling damage is inflicted. Then, of course, the monster will attack its prey."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ant Lion, Giant",
+    "variant_label": null,
+    "page": 4,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ant Lion, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

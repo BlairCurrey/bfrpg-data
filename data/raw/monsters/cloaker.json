@@ -1,0 +1,124 @@
+{
+  "id": "cloaker",
+  "name": "Cloaker",
+  "sort_name": "cloaker",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6**",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite / 1 tail + special (crush)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "610",
+      "value": 610,
+      "note": null
+    }
+  },
+  "description": [
+    "When resting or lying in wait, a Cloaker is almost impossible to distinguish from dark surroundings. A cloaker has glowing eyes, needle sharp fangs, and a whip-like tail. It has an 8-foot wingspan and weighs about 100 pounds. Cloakers are generally found in dark places.",
+    "A cloaker lies in wait, surprising on a roll of 1-4 on 1d6. It will bite and wrap itself around the target, causing damage equal to 20 minus the victim's unadjusted, shield-less AC; creatures with AC 20 or higher will suffer no damage. Dexterity offers no protection against this attack, but magical armor bonuses do. The cloaker's tail attack cannot be used on an enveloped victim, but will be applied to those attempting to assist. Attacks against a cloaker that has enveloped a victim will do half damage to the cloaker and half to the trapped victim."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Cloaker",
+    "variant_label": null,
+    "page": 19,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Cloaker"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "ape-chimpanzee",
+  "name": "Ape, Chimpanzee",
+  "sort_name": "ape chimpanzee",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+1",
+      "value": 1,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 fists",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "fists"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 2d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 8
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Though short, a Chimpanzee can weigh as much as an adult human, but will be much stronger. While they are generally herbivorous, they will eat fresh meat when it's available, even hunting and killing small animals. Individuals are rarely aggressive, but they become bolder in groups; dominant older male chimps can be quite violent."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ape, Chimpanzee",
+    "variant_label": null,
+    "page": 5,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ape, Chimpanzee",
+      "Chimpanzee (Ape)"
+    ],
+    "duplicated_in": []
+  }
+}

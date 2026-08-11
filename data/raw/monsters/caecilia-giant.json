@@ -1,0 +1,120 @@
+{
+  "id": "caecilia-giant",
+  "name": "Caecilia, Giant",
+  "sort_name": "caecilia giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite + swallow on 19/20",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + 1d8/round if swallowed",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8,
+            "mod": 1
+          },
+          "label": "d8"
+        },
+        {
+          "dice": null,
+          "label": "round if swallowed"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Lair 1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "Caecilia are carnivorous, legless amphibians; they strongly resemble earthworms, but they have bony skeletons and sharp teeth. Caecilia live entirely underground. The giant variety grows up to 30' long and frequently are found in caverns or dungeons. They are nearly blind, but caecilia are very sensitive to sound and vibrations, and are able to find their prey regardless of light or the absence thereof.",
+    "A caecilia can swallow a single small humanoid or demi-human (such as a goblin or halfling) whole. On a natural attack roll of 19 or 20, such a victim has been swallowed (assuming that roll does actually hit the victim). A swallowed victim suffers 1d8 damage per round, and may only attack from the inside with a small cutting or stabbing weapon such as a dagger. While the inside of the caecilia is easier for the victim to hit, fighting while swallowed is more difficult, so no modifiers to the attack roll are applied.",
+    "Once a caecilia has swallowed an opponent, it will generally attempt to disengage from combat, going to its lair to rest and digest its meal."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Caecilia, Giant",
+    "variant_label": null,
+    "page": 62,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Caecilia, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

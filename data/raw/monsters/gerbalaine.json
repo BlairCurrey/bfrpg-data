@@ -1,0 +1,115 @@
+{
+  "id": "gerbalaine",
+  "name": "Gerbalaine",
+  "sort_name": "gerbalaine",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or weapon (large form)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or by weapon (large form)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon (large form)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 4d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 (Halfling bonuses)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(Halfling bonuses)"
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "1d4 random small gems",
+      "types": null,
+      "note": "1d4 random small gems"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Gerbalaines are a very small race of fey beings. It has a mouse-like appearance, and because of its size it is often mistaken for a common field mouse unless examined closely. A gerbalaine is a tinkerer, using small bits of materials gathered to fashion its home; it often builds within walls, under floors, or otherwise right under the noses of big folk.",
+    "Up to 3 times per day, a gerbalaine may magically assume a larger form, growing to approximately halfling size. It is this form that gives the above statistics when pressed into a fight, although a gerbalaine is more likely to run away than fight. When in its natural mouse-size form, a gerbalaine has effectively only 1 hp, but is very difficult to hit (AC 22). A gerbalaine who saves (with Halfling bonuses) against an area-of-effect damaging spell takes no damage, and even if the save fails takes only half damage. A gerbalaine's skill with devices is comparable to a 10th-level Thief."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Gerbalaine",
+    "variant_label": null,
+    "page": 33,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Gerbalaine"
+    ],
+    "duplicated_in": []
+  }
+}

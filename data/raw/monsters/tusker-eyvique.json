@@ -1,0 +1,132 @@
+{
+  "id": "tusker-eyvique",
+  "name": "Tusker (Eyvique)",
+  "sort_name": "tusker eyvique",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2+2",
+      "value": 2,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40' Swim 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 4d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, R each; D, K in lair",
+      "types": null,
+      "note": "Q, R each; D, K in lair"
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "Known as Eyvique (eye-vick) in their native tongue, Tuskers are stout humanoids living in coastal regions. Similar in stature to Dwarves, tuskers live simple lives fishing and whaling. As its name suggests it has a pair of long downward-pointing tusks much like a walrus. A tusker is thick-skinned and has ample fat reserves, giving it protection from the effects of a cold environment. Even extreme or magical cold causes only half-damage. If a save is involved with such a cold-based effect, a tusker receives a +4 bonus. Any tusker involved in grappling attacks does +2 damage due to its tusks, but otherwise a tusker does not attack directly with the tusks.",
+    "One out of every five tuskers will be a warrior of 4+4 hit dice (240 XP) and even tougher skin (AC 16). Regular tuskers gain a +1 bonus to their morale if they are led by a warrior. In tusker villages, one will be a chieftain of 8+8 hit dice (875 XP) with AC 18 and a +2 bonus to damage due to strength."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Tusker (Eyvique)",
+    "variant_label": null,
+    "page": 77,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Tusker (Eyvique)"
+    ],
+    "duplicated_in": []
+  }
+}

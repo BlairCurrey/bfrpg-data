@@ -1,0 +1,123 @@
+{
+  "id": "tymera",
+  "name": "Tymera",
+  "sort_name": "tymera",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "11** (AB +9)",
+      "value": 11,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +9)"
+    },
+    "attacks": {
+      "raw": "2 claws, 3 heads, 1breath",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 2d4 head, 3d4 + 50’ long x 10’ wide cone 4d6 cold breath",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 2d4 head, 3d4 + 50’ long x 10’ wide cone 4d6 cold breath"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10') Fly 60' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Wild 1d4, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 11",
+      "class_name": "Fighter",
+      "level": 11,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,765",
+      "value": 1765,
+      "note": null
+    }
+  },
+  "description": [
+    "Tymeras are a colder climate variant of the fierce three-headed chimera. Where the chimera has lion portions, the tymera consists of black- and white-striped arctic tiger parts. The goat head is more akin to a mountain ram, and the dragon portion is that of a white dragon. A tymera weighs substantially more than its chimera counterpart at about 5,000 pounds. In addition to physical attacks the white dragon head breathes forth a 50 foot long cone with a 10 foot wide end that causes 4d6 cold; victims may save vs. Dragon Breath for one-half damage. This attack is usable up to 10 times in one day but no more than every other round. The tymera is immune to cold-based attacks.",
+    "A tymera is intelligent but exceptionally ill-tempered. It can speak Dragon and may form pacts with other powerful creatures. There are rumors of a more benevolent variant with a silver dragon's head."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Tymera",
+    "variant_label": null,
+    "page": 78,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Tymera"
+    ],
+    "duplicated_in": []
+  }
+}

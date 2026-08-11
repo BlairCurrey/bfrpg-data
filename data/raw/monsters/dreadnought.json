@@ -1,0 +1,107 @@
+{
+  "id": "dreadnought",
+  "name": "Dreadnought",
+  "sort_name": "dreadnought",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "24",
+      "value": 24,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10*",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 lance or 2 cannons",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d12 lance, 3d6 cannon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 12
+          },
+          "label": "lance, 3d6 cannon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special",
+      "types": null,
+      "note": "Special"
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "A Dreadnought is a 20 foot tall metal construct in the shape of a giant knight, holding a huge lance and with a pair of long, cylindrical cannons mounted on each of its shoulders.",
+    "It attacks primarily from range; its cannons have an effective range of 300 feet. The cannons possess extreme destructive power, capable of causing severe deformation of the surroundings of its targets. If, however, one gets close it will attack with its lance, charging up to twice its movement for the first attack.",
+    "As a construct it possesses no mind of its own and therefore is not subject to charm, sleep, or similar effects."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dreadnought",
+    "variant_label": null,
+    "page": 26,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dreadnought"
+    ],
+    "duplicated_in": []
+  }
+}

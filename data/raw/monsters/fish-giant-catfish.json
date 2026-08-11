@@ -1,0 +1,132 @@
+{
+  "id": "fish-giant-catfish",
+  "name": "Fish, Giant Catfish",
+  "sort_name": "fish giant catfish",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite/2 fins",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        },
+        {
+          "count": 2,
+          "label": "fins"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8/1d4+poison/1d4+poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "+poison"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "+poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 30' (10')",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d2",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant catfish fins are edged with a natural poison that causes a painful burning sensation for 3d10 rounds if a save vs. Poison is failed. The pain causes the affected character or creature to suffer a -1 penalty on all attack rolls and saving throws; further poisonings will increase this penalty by -1 each, down to a maximum penalty of -5 as well as adding 6 rounds to the duration of the poison effect.",
+    "Because of its large size (15 to 20 feet long) and body design, a giant catfish cannot target more than one of its attacks on any single creature; that is, it cannot bite and fin the same opponent, nor use both fins on one victim."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Fish, Giant Catfish",
+    "variant_label": null,
+    "page": 80,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Fish, Giant Catfish"
+    ],
+    "duplicated_in": []
+  }
+}

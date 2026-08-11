@@ -1,0 +1,124 @@
+{
+  "id": "dragophant",
+  "name": "Dragophant",
+  "sort_name": "dragophant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "dragophant",
+    "name": "Dragophant (and Alpha)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8**",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 tusks, 1 stomp or breath (steam cloud)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 tusk, 3d8 stomp, 8d8 breath",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "tusk, 3d8 stomp, 8d8 breath"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 60' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4+1",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4,
+        "mod": 1
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7 (8 with bull)",
+      "value": 7,
+      "note": "7 (8 with bull)"
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,015",
+      "value": 1015,
+      "note": null
+    }
+  },
+  "description": [
+    "The Dragophant has the general form of an elephant, but with scaly dragon-like hide of a deep green hue, wide draconic wings, and a mouth full of sharp teeth. Any group of three or more encountered will be a herd with one large bull (male) with the appropriate statistics given above. Groups of one or two will be rogue males who generally have the base statistics given. So long as the bull is alive, all members of a herd gain a +1 to morale (including the bull, so long as at least one other herd member is alive).",
+    "A herd has a 50% chance to have juveniles with statistics as given above. In such a case the number of juveniles will be roughly half the number of adults present (rounded up or down as the GM prefers); these individuals are in addition to the number rolled.",
+    "Dragophants can fly but are poor and clumsy fliers; an individual must move at least 30' in a round in a straight line before taking flight during it's move in the following round.",
+    "Adult dragophants have a breath weapon, a cloud of steam that issues from the creature's trunk. This cloud covers a volume with a 20' radius centered 20' in front of the dragophant. Each individual can only use this breath weapon once per hour, and all dragophants are immune to the breath weapons of other dragophants (as well as the breath weapon of sea dragons). Juvenile dragophants will not be able to use the breath weapon, but have the same immunity as the adults.",
+    "Like true dragons, dragophants will often have treasures, adorning themselves with shiny baubles and such. Treasure that can't be worn or carried will be hidden in a central location in the herd's territory, possibly stored in a cave or buried in an easily-located area."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dragophant (and Alpha)",
+    "variant_label": "Dragophant",
+    "page": 25,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dragophant"
+    ],
+    "duplicated_in": []
+  }
+}

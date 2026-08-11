@@ -1,0 +1,113 @@
+{
+  "id": "skeletal-legs",
+  "name": "Skeletal Legs",
+  "sort_name": "skeletal legs",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "½ (1d4 HP)",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(1d4 HP)"
+    },
+    "attacks": {
+      "raw": "2 kicks",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "kicks"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "3d4",
+      "dungeon": {
+        "n": 3,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "When a whole corpse cannot be found, an aspiring necromancer must settle for less. A pair of Skeletal Legs is exactly how it sounds: an incomplete skeleton from the pelvic bone to the toes. While not perhaps as desirable or hardy as other undead, the skeletal legs alone turn out to be surprisingly versatile. Both fast and determined, a group of them can quite easily overwhelm small groups by kicking and trampling with frightening speed. Skeletal legs are also quite stealthy by merit of being rather small and skinny; if not actively attacking something an observer has only a 30% of noticing it. It can be Turned as a skeleton, with a +1 bonus on the roll."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Skeletal Legs",
+    "variant_label": null,
+    "page": 69,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Skeletal Legs"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "owlwolf",
+  "name": "Owlwolf",
+  "sort_name": "owlwolf",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d8 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d8 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60' and special",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "and special"
+    },
+    "no_appearing": {
+      "raw": "1d6+2, Lair 2d6+2",
+      "dungeon": {
+        "n": 1,
+        "sides": 6,
+        "mod": 2
+      },
+      "wild": null,
+      "lair": {
+        "n": 2,
+        "sides": 6,
+        "mod": 2
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "The Owlwolf is a creature roughly the same size as a dire wolf, with a feathered pelt and a vicious curved beak lined with fangs. Its hindquarters are like those of a wolf, but its forelegs are more like wings tipped with claws.",
+    "The owlwolf is a nocturnal predator that hunts in a pack. It is aggressive and will attack almost any kind of creature, taking advantage of superior numbers and the cover of darkness to wear down its prey before using claws and teeth to rip it to shreds. An owlwolf favors attacking from behind when possible.",
+    "The owlwolf lacks true wings, but one can, with great effort, achieve considerable height when jumping and even glide for limited amounts of time. Once every three rounds an owlwolf can leap a distance of up to 100 feet; it may leap and then attack, or move normally, attack, and then leap away. Owlwolves are thus dangerous combatants in wide open spaces. When leaping in partially-obstructed areas such as forest or brush, this distance is halved. When gliding owlwolves are completely silent, thus surprising on 1-4 on 1d6.",
+    "Owlwolves have almost perfect night vision and even in complete (but not magical) darkness can see up to 180 feet."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Owlwolf",
+    "variant_label": null,
+    "page": 59,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Owlwolf"
+    ],
+    "duplicated_in": []
+  }
+}

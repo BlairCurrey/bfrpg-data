@@ -1,0 +1,114 @@
+{
+  "id": "infernal-lemure",
+  "name": "Infernal, Lemure",
+  "sort_name": "infernal lemure",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 claw",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "claw"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "5d6",
+      "dungeon": {
+        "n": 5,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6 (11)",
+      "value": 6,
+      "note": "6 (11)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "A Lemure is said to be the soul of a damned one, converted into a wretched form to serve more powerful infernals. Its body resembles the one it had in life, covered in bubbling pitch and utterly devoid of speech or intelligence. All other infernals can telepathically control a lemure without effort; while it is thus controlled, a lemure has a morale of 11. A lemure regenerates 1 HP of normal damage per round, even if reduced to 0 HP; damage from magic weapons, fire, spells, or holy water cannot be regenerated in this way."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Infernal, Lemure",
+    "variant_label": null,
+    "page": 41,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Infernal, Lemure",
+      "Lemure (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

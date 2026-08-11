@@ -1,0 +1,114 @@
+{
+  "id": "bazeley-s-sphere-minor",
+  "name": "Bazeley’s Sphere Minor",
+  "sort_name": "bazeley s sphere minor",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "23",
+      "value": 23,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 bludgeon",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "bludgeon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "3d10",
+      "dungeon": {
+        "n": 3,
+        "sides": 10
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "300 gp worth of crystals",
+      "types": null,
+      "note": "300 gp worth of crystals"
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "The most common form that the spheres take is the Sphere Minor. It is a roughly-humanoid form that uses its arm-like appendages to bludgeon its foes. It can move startlingly fast; once per day it can double its movement rate for 3 rounds.",
+    "Upon its defeat, the sphere minor will explode into a hail of ordinary spheres, doing 4d6 points of damage to all within 10’ who fail to save vs. Death Ray."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bazeley’s Sphere Minor",
+    "variant_label": null,
+    "page": 7,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bazeley’s Sphere Minor"
+    ],
+    "duplicated_in": []
+  }
+}

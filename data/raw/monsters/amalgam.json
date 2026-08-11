@@ -1,0 +1,107 @@
+{
+  "id": "amalgam",
+  "name": "Amalgam",
+  "sort_name": "amalgam",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18 (m)",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 engulf",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "engulf"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + energy drain (1 level)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ energy drain (1 level)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 90’",
+      "modes": null,
+      "note": "Fly 90’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "An Amalgam is a type of undead that is formed when the spirits of numerous creatures who died in close proximity mingle together. Some amalgams are as hateful towards the living as other undead, while others are passive and seem to take no interest in the living that intrude upon their rest.",
+    "An amalgam is huge, roughly 50 feet in diameter, although it can alter its general shape to fit into a similar volume. They vary widely in appearance; for example: a cloud of white mist in which vague humanoid figures can be seen forming and dispersing slowly; hundreds of unblinking eyes that hover in the air; groups of shadowy figures which flit about as one; a large cluster of small blue flames that float about.",
+    "Regardless of appearance, all amalgams share the same abilities. An amalgam attacks by engulfing a target with its “body.” Creatures caught suffer 1d6 points of damage due to cold each round, and also suffer one level of energy drain. Those resistant to cold or naturally-adapted to cold conditions may make a save vs. Spells every round to ignore the cold damage, but no saving throw applies to the energy drain.",
+    "An amalgam can cast the following spells at-will: hold person, invisibility, and silence 15' radius. It can also cast cloudkill once per day.",
+    "Like all undead, an amalgam may be Turned by a Cleric (as a ghost) and is immune to sleep, charm, and hold magics. Due to their incorporeal nature, they cannot be harmed by non-magical weapons. They are also immune to the effects of cold."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Amalgam*",
+    "variant_label": null,
+    "page": 3,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Amalgam"
+    ],
+    "duplicated_in": []
+  }
+}

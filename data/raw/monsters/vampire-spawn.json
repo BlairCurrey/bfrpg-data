@@ -1,0 +1,119 @@
+{
+  "id": "vampire-spawn",
+  "name": "Vampire Spawn",
+  "sort_name": "vampire spawn",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 ‡",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6+3 or 1d3 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6,
+            "mod": 3
+          },
+          "label": "or 1d3 + special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d4, Lair 2d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Vampire Spawn is an undead creature that is created when a vampire slays a mortal. Like their creators, a vampire spawn remains bound to its coffin and to the soil of its grave. It appears much as it did in life, except somehow hardened by its transformation.",
+    "A vampire spawn uses its inhuman strength when engaging mortals, hammering its foes with powerful blows. On any natural 20 attack roll, a vampire spawn will bite and drain the blood of its victim. The bite deals 1d3 points of damage and drains one level from the victim; a successful saving throw vs. Death Ray negates the latter effect (see Energy Drain in the Encounter section of the Basic Fantasy RPG Core Rules for details). A vampire spawn heals 1d8 hp for each level it drains. Once it bites, the vampire spawn will hold fast and drain the victim each round automatically; only a failed morale check or the death of the vampire spawn will break this hold.",
+    "Like vampires, a vampire spawn is unharmed by non-magical weapons and is immune to sleep, charm, and hold spells. A vampire spawn can be Turned by a Cleric (as a vampire). However, unlike its creator it can be slain when its hp is reduced to 0."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Vampire Spawn*",
+    "variant_label": null,
+    "page": 76,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Vampire Spawn"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "shield-guardian",
+  "name": "Shield Guardian",
+  "sort_name": "shield guardian",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20 ‡",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "15+20** (+5)",
+      "value": 15,
+      "modifier": 20,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 5,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 fist",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "fist"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B, O",
+      "types": [
+        "B",
+        "O"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "3,100",
+      "value": 3100,
+      "note": null
+    }
+  },
+  "description": [
+    "Created by powerful spellcasters, a Shield Guardian is a construct that protect its masters from harm. Each one is magically linked to a particular magical amulet and will protect its bearer at any cost. A shield guardian will always follow the amulet; if for some reason it and its amulet are separated by more than 100 feet, the construct will enter a dormant state, standing still and waiting impassively for the return of the amulet.",
+    "A shield guardian is 9 feet tall and weigh at least 1,200 pounds. A shield guardian cannot speak, but will understand commands given by its master. This construct has Darkvision with a range of 60 feet.",
+    "Note the attack bonus given above; a shield guardian is not good for much beyond defense. It is slow and straightforward in battle, bashing alternately with its heavy stone fists."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Shield Guardian*",
+    "variant_label": null,
+    "page": 66,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Shield Guardian"
+    ],
+    "duplicated_in": []
+  }
+}

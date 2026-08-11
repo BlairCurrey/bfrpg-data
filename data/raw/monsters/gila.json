@@ -1,0 +1,116 @@
+{
+  "id": "gila",
+  "name": "Gila",
+  "sort_name": "gila",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1-1",
+      "value": 1,
+      "modifier": -1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite, 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 bite, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "bite, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 4d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, R each; D, K in lair",
+      "types": null,
+      "note": "Q, R each; D, K in lair"
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "Gila (singular and plural) are a race of relatively small lizard men. Standing about 4 feet in height, each has varying patterns of light and dark scales, and these scales tend to be thicker and denser than those found in other lizard folk. Gila tend towards slow and sluggish mannerisms, but are fully capable of normal movement rates and activities when there is a need. Gila are not inherently aggressive but are very territorial and defensive.",
+    "When using a small or medium-sized melee weapon a gila may also bite for 1d4 damage, which also delivers a painful but otherwise mild toxin. Those affected must save vs. Poison or suffer an additional 1d3 damage and a -1 attack/damage penalty for the next four hours. Multiple bites will cause additional damage and the penalties are cumulative. While the toxin is active rest is impossible, as are activities that require rest or inactivity (such as spell memorization). A neutralize poison spell will nullify this lingering effect.",
+    "One out of every five gila will be a warrior of 3-3 HD (145 XP) and even tougher skin (AC 16). Regular gila gain a +1 bonus to their morale if they are led by a warrior. In a gila village, one out of every ten will be a chieftain of 5-5 HD (360 XP) with AC 17 and a +1 bonus to damage due to strength."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Gila",
+    "variant_label": null,
+    "page": 38,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Gila"
+    ],
+    "duplicated_in": []
+  }
+}

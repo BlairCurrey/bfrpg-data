@@ -1,0 +1,102 @@
+{
+  "id": "living-candlestick",
+  "name": "Living Candlestick",
+  "sort_name": "living candlestick",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 firedart or 1 fireball",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 firedart, 2d6 fireball",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "firedart, 2d6 fireball"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10’",
+      "modes": null,
+      "note": "10’"
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "A Living Candlestick is an animated candelabra that will fight intruders. It does this by shooting tiny darts of fire from its candles, and by firing a small fireball every 1d6 rounds. This fireball covers a 10-foot radius, with a save vs. Spells for half-damage.",
+    "The light given off by a living candlestick is enough to illuminate twice the area of a standard lantern (60-foot radius, dim light extending 40 feet further)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Living Candlestick",
+    "variant_label": null,
+    "page": 51,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Living Candlestick"
+    ],
+    "duplicated_in": []
+  }
+}

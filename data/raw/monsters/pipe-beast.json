@@ -1,0 +1,110 @@
+{
+  "id": "pipe-beast",
+  "name": "Pipe Beast",
+  "sort_name": "pipe beast",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6+6*",
+      "value": 6,
+      "modifier": 6,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 tail or acid spray",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 claw, 1d10 tail, 4d8 acid spray",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "claw, 1d10 tail, 4d8 acid spray"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "Pipe Beasts are unnatural arcane constructs and are generally created to guard and protect specific rooms or items. Because of this singular focus it will attack anyone who enters the room or guarded area, with the exception of the person who created it, until the threat is destroyed or the pipe beast is.",
+    "A pipe beast is well-equipped for this type of duty with powerful pincer-like claws and a slashing tail. It can also spew a cone of pure acid every 4 rounds, dealing damage to everything in its path. A successful save vs. Dragon Breath reduces this damage by half. The acid cone affects an area 60 feet long and is 20 feet wide at its furthest point. The pipe beast can only use this attack 3 times a day before it must recharge its supply.",
+    "Pipe beasts have a very hard chitinous exoskeleton which provides ample protection against most weapons; further, because of their construction fire seems to have no effect on them."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Pipe Beast",
+    "variant_label": null,
+    "page": 61,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Pipe Beast"
+    ],
+    "duplicated_in": []
+  }
+}

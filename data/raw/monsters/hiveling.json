@@ -1,0 +1,122 @@
+{
+  "id": "hiveling",
+  "name": "Hiveling",
+  "sort_name": "hiveling",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1/2+2",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "+2"
+    },
+    "attacks": {
+      "raw": "2 claws, 2 weapons, or 1 claw, 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, by weapon, or 1d4 claw, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, by weapon, or 1d4 claw, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "3d6, Wild 3d6, Lair 8d10",
+      "dungeon": {
+        "n": 3,
+        "sides": 6
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 8,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 1",
+      "class_name": "Magic-User",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "Special",
+      "value": null,
+      "note": "Special"
+    },
+    "treasure_type": {
+      "raw": "A",
+      "types": [
+        "A"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "A Hiveling is a horrid little humanoid monster about the size of a goblin; they are almost totally covered with dark bristles like those of a wild boar. Only a hiveling's hideously pale, grinning face is exposed. All hivelings in a group are indistinguishable, and they do not have any obvious gender; how they reproduce is a mystery.",
+    "Hivelings are magically connected together into a hive-mind. Its morale is equal to 2 plus the number of hivelings in the group (maximum 12). The interconnection between them is so powerful that, if one suffers damage, one point of the damage is transferred to each allied hiveling within 40 feet until all other hivelings have taken a point of damage or there is just one point left; the remainder is all the damage the original hiveling will suffer. If a hiveling falls, any other hiveling having 2 or more HP can spend one round in contact with the fallen one and give it half (rounded down) of its own current HP. Similarly, healing magic will be divided point-by-point just as if it were damage, although undamaged hivelings will be passed over without receiving a point.",
+    "A hiveling has a +4 bonus to Dexterity checks, which accounts for its armor class and also applies to all attacks with ranged weapons. Due to its slight stature, a hiveling can only use small weapons such as short swords, daggers, slings, and such, but it can attack freely with two melee weapons at no penalty. It also has the ability to Pick Pockets with a 65% chance of success, which it uses in concert with its most significant ability: detection and identification of magic items.",
+    "A hiveling can detect the presence of magic items in a 30 foot radius, and can identify any magic item within 10 feet. As it is not particularly smart, a hiveling will avoid items that are complex or have multiple abilities. Because it is linked with a hive mind, a hiveling does not speak (though it may gibber madly when it attacks, there is no meaning to the sounds one makes), and thus will avoid items related to speaking languages. Neither does it read or write, so it will not be interested in scrolls or spell books.",
+    "On the other hand, a hiveling can activate any magic item, even one that requires command words (a hiveling is entirely capable of using a Wand of Fireballs, for example).",
+    "Any time a hiveling detects an \"interesting\" magic item, all hivelings in its group will try to acquire the item. If two or more hivelings can engage the holder of the item in combat, any who can flank that character will attempt to steal the item. If the hivelings are badly injured, they may seek out any character carrying a healing item, such as a Potion of Healing, and attempt to steal it or slay the one carrying it.",
+    "Even if a group of hivelings has morale of 12, they may choose to abandon combat when they believe they have acquired all the interesting items held by their enemies."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Hiveling",
+    "variant_label": null,
+    "page": 44,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Hiveling"
+    ],
+    "duplicated_in": []
+  }
+}

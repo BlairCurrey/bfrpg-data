@@ -1,0 +1,106 @@
+{
+  "id": "timber-wolf",
+  "name": "Timber-Wolf",
+  "sort_name": "timber wolf",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "24 (m)",
+      "value": 24,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "18* (AB +12)",
+      "value": 18,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +12)"
+    },
+    "attacks": {
+      "raw": "1 bite or 1 trample",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d8 bite, 4d10 trample",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 8
+          },
+          "label": "bite, 4d10 trample"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 18",
+      "class_name": "Fighter",
+      "level": 18,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "4,160",
+      "value": 4160,
+      "note": null
+    }
+  },
+  "description": [
+    "A Timber-Wolf is a manifestation of nature in a state of rage. It is composed of rough-cut or broken logs, branches, and leaves in the shape of a gigantic canine. A timber-wolf attacks by biting or trampling; in order to trample it must first move at least 10 feet. A timber-wolf can even attack structures like a battering ram, inflicting damage equal to its trample attack.",
+    "Magical weapons or spells are required to damage a timber-wolf. As it consists entirely of wood, it takes double damage from magical fire attacks; ordinary fire, however, does only normal damage. A timber-wolf has a kind of basic intelligence, albeit in a state of rage. Exactly what brings forth a timber-wolf is not known, but attacks on a forest (such as excessive logging or similar devastation) may be the cause. When one appears, it's primary motive is to destroy or drive out whoever (or whatever) threatens its forest."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Timber-Wolf*",
+    "variant_label": null,
+    "page": 28,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Elemental, Timber-Wolf*"
+    ],
+    "duplicated_in": []
+  }
+}

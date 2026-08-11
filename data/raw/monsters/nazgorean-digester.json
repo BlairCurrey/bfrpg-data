@@ -1,0 +1,120 @@
+{
+  "id": "nazgorean-digester",
+  "name": "Nazgorean, Digester",
+  "sort_name": "nazgorean digester",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "nazgorean",
+    "name": "Nazgorean"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12* (AB +10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "1 claw + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d3, Lair 1d3+3",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3,
+        "mod": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,975",
+      "value": 1975,
+      "note": null
+    }
+  },
+  "description": [
+    "The term Nazgorean refers to any of a group of monstrous otherworldly creatures believed to be from a realm or dimension called Nazgor. Little is known about this realm or its inhabitants, but all that have been encountered so far share a few common traits.",
+    "In general, a being from Nazgor has a grayish cast to its skin, which is usually wet and slimy. It suffers damage when exposed to sunlight and/or dry air. Sunlight alone causes 1d4 points of damage per hour, as does dry air; exposure to both causes 1d8 points of damage per hour unless the being can periodically wet its skin and move into areas of shadow or darkness.",
+    "Nazgoreans are truly alien, so much so that their brains are effectively immune to all forms of sleep, charm, or hold magic. Attempting to read the mind of a Nazgorean (via ESP, for example) causes the character who made the attempt to save vs. Spells or become confused (as the spell) for 2d6 rounds. Those which are apparently sentient cannot learn any normal language, nor is it generally possible for normal characters or creatures to learn their language (if indeed they have one; none have ever been witnessed engaging in any sort of conversation). Finally, they cannot perform magic in any normal way; even magic items that normally work for any character or creature will not function in their hands.",
+    "A Digester is a bizarre otherworldly being from Nazgor that seems to only exist to hunt and eat. It is about 5 feet tall, 7 feet long from snout to tail, and superficially similar to a bipedal dinosaur except for an odd aperture on its head that sprays digestive juices at prey. A digester does not have discernible eyes, locating prey by sound (treat as Darkvision to 60 feet); magical silence effectively blinds it.",
+    "A digester attacks by spraying a gout of acid in a cone 20 feet long and 20 feet wide at the far end, causing 8d8 points of damage to everything in the area. A successful save vs. Dragon Breath will reduce damage by half. The digester can spray again every 1d4 rounds and otherwise attacks with one hind-claw for 1d8 points of damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Nazgorean, Digester",
+    "variant_label": null,
+    "page": 50,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Nazgorian, Digester",
+      "Digester (Nazgorian)"
+    ],
+    "duplicated_in": []
+  }
+}

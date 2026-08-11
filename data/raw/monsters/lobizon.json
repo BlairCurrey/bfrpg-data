@@ -1,0 +1,102 @@
+{
+  "id": "lobizon",
+  "name": "Lobizon",
+  "sort_name": "lobizon",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (s)",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(s)"
+    },
+    "hit_dice": {
+      "raw": "3**",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 grabs, 1 lick",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "205",
+      "value": 205,
+      "note": null
+    }
+  },
+  "description": [
+    "A Lobizon is a person cursed to become a malnourished, tailless wolf-like creature of human size; it has humanoid ears, hands, and feet and is covered in very short fur. A lobizon is nocturnal and has Darkvision to 30 feet.",
+    "A lobizon lives by feeding on the offerings to the dead (from flowers to candles and even non-edible things); if none are found it will feed on the remains of the dead. Thus they are commonly sighted in graveyards where there can be as many as 3d6 lobizons.",
+    "In combat a lobizon seeks to grab its opponent with both hands, and if successful will automatically lick it. Those licked by a lobizon must save vs. Spells or be cursed to become a lobizon in 2d6 days."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Lobizon*",
+    "variant_label": null,
+    "page": 53,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Lobizon*"
+    ],
+    "duplicated_in": []
+  }
+}

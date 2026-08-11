@@ -1,0 +1,120 @@
+{
+  "id": "snake-giant-two-headed",
+  "name": "Snake, Giant Two-Headed",
+  "sort_name": "snake giant two headed",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5*",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 bites",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "bites"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8/1d8 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "405",
+      "value": 405,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Two-Headed Snake is rarely surprised, as at least one head is usually alert. Each head can attack an individual target, although the targets have to be close to each other. Its poison is quite potent, and saves are made with a -2 penalty."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Snake, Giant Two-Headed",
+    "variant_label": null,
+    "page": 70,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Snake, Giant Two-Headed"
+    ],
+    "duplicated_in": []
+  }
+}

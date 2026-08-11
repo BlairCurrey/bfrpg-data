@@ -1,0 +1,114 @@
+{
+  "id": "skeleton-leaded",
+  "name": "Skeleton, Leaded",
+  "sort_name": "skeleton leaded",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (see below)",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(see below)"
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "punch or weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Leaded Skeleton is an altered form of a standard skeleton with a coat of lead over its bones, making it slower but much tougher. It moves slowly like a zombie, and thus always attacks last.",
+    "It takes only half damage from edged weapons, and only a single point from arrows, bolts, and sling stones (plus any magical bonus). As with all undead, they can be Turned by a Cleric (as a skeleton), and is immune to sleep, charm, and hold magic. As it is mindless, no form of mind reading is of any use against it. A leaded skeleton never fails morale, and thus always fights until destroyed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Skeleton, Leaded",
+    "variant_label": null,
+    "page": 68,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Skeleton, Leaded"
+    ],
+    "duplicated_in": []
+  }
+}

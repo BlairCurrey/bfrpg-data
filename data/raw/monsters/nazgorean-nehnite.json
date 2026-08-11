@@ -1,0 +1,128 @@
+{
+  "id": "nazgorean-nehnite",
+  "name": "Nazgorean, Nehnite",
+  "sort_name": "nazgorean nehnite",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "nazgorean",
+    "name": "Nazgorean"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "11 soft portions, 15 otherwise",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "soft portions, 15 otherwise"
+    },
+    "hit_dice": {
+      "raw": "1d4* per MU level (AB +1)",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "d4  per MU level (AB +1)"
+    },
+    "attacks": {
+      "raw": "1 bite or small weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite or small weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2+poison bite, 1d4 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": "+poison bite, 1d4 or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4, Lair 2d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 1+",
+      "class_name": "Magic-User",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "+"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Chance of magical wand",
+      "types": null,
+      "note": "Chance of magical wand"
+    },
+    "xp": {
+      "raw": "13",
+      "value": 13,
+      "note": null
+    }
+  },
+  "description": [
+    "The term Nazgorean refers to any of a group of monstrous otherworldly creatures believed to be from a realm or dimension called Nazgor. Little is known about this realm or its inhabitants, but all that have been encountered so far share a few common traits.",
+    "In general, a being from Nazgor has a grayish cast to its skin, which is usually wet and slimy. It suffers damage when exposed to sunlight and/or dry air. Sunlight alone causes 1d4 points of damage per hour, as does dry air; exposure to both causes 1d8 points of damage per hour unless the being can periodically wet its skin and move into areas of shadow or darkness.",
+    "Nazgoreans are truly alien, so much so that their brains are effectively immune to all forms of sleep, charm, or hold magic. Attempting to read the mind of a Nazgorean (via ESP, for example) causes the character who made the attempt to save vs. Spells or become confused (as the spell) for 2d6 rounds. Those which are apparently sentient cannot learn any normal language, nor is it generally possible for normal characters or creatures to learn their language (if indeed they have one; none have ever been witnessed engaging in any sort of conversation). Finally, they cannot perform magic in any normal way; even magic items that normally work for any character or creature will not function in their hands.",
+    "About the size of an average dog, a Nehnite has a segmented chitinous body similar to what one might see on certain spider or insect species. From this lower portion the nehnite's head and small manipulating arms and hands can be extended to give the creature an almost centaur-like form. The similarity ends there as the upper portion resembles something like a slimy salamander or eel. This soft vulnerable portion (AC 11) can be fully retracted into the carapace (AC 15) when threatened, with only its alien face showing through.",
+    "A nehnite avoids combat, preferring to command other Nazgoreans (see the Basic Fantasy Field Guide) to protect it, but if cornered may bite with its poisonous fangs. Those bitten must save vs. Poison or suffer an additional 2d6 points of damage.",
+    "Like other Nazgoreans, nehnites have an alien intelligence which is impossible for others to understand, causing them to be immune to charm magic as well as ESP or any other form of mind-reading. Each can cast spells like a Magic-User, but with unfamiliar, even strange displays. For instance, one might produce a fireball effect made of green lightning, or magic missiles in the form of acid globes.",
+    "Nehnites are fond of carrying wands; each has a 10% per hit die chance of owning one, and if one is indicated, another 5% per hit die chance of owning a second. Such a wand has a 75% chance of being of Nazgorean origin, and thus possibly unusable by a normal character. However, a nehnite can always use a wand of the more common type, even without knowing (or speaking!) the command word or words.",
+    "Nehnites can command certain other Nazgoreans. One is almost never found without some frogmen around to serve it, and occasionally one might encounter a powerful nehnite protected by a gray render.",
+    "Nehnites, like other outsiders from Nazgor, suffer damage when exposed to sunlight or dry air. Sunlight alone causes 1d4 points of damage per hour, as does dry air; exposure to both results in 1d8 points of damage per hour."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Nazgorean, Nehnite",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Nazgorian, Nehnite",
+      "Nehnite (Nazgorian)"
+    ],
+    "duplicated_in": []
+  }
+}

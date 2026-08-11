@@ -1,0 +1,104 @@
+{
+  "id": "bloodshroud",
+  "name": "Bloodshroud",
+  "sort_name": "bloodshroud",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4**",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 whip or enshroud, 1 blood spray",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 whip, if whip is at 5 over AC victim is enshrouded and suffers an energy drain, blindness blood spray",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "whip, if whip is at 5 over AC victim is enshrouded and suffers an energy drain, blindness blood spray"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 60’",
+      "modes": null,
+      "note": "Fly 60’"
+    },
+    "no_appearing": {
+      "raw": "1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "320",
+      "value": 320,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bloodshroud resembles a floating man covered in a bed sheet, soaked in dripping fresh blood. It takes half damage from bludgeoning weapons, and only 1 point from piercing weapons (plus any magical bonus).",
+    "A bloodshroud attacks by spraying blood up to 5 feet at any opponent's eyes. An opponent hit must save vs. Poison or be blinded permanently. It can also attack by whipping with its cloak. If the bloodshroud hits and surpasses the victim's AC by 5 points, the victim will be pulled under the shroud, where they will be paralyzed and suffer 1 energy drain per round due to bloodsucking until death. The bloodshroud’s victim receives half of any damage suffered by the shroud, except for piercing or bludgeoning damage, which will be normal.",
+    "While bloodsucking a victim, the shroud may only move 20 feet per round, may not fly, and suffers a -2 penalty to Armor Class. Anytime the bloodshroud receives damage, the victim is entitled to a save vs. Paralysis to escape.",
+    "As undead monsters, bloodshrouds are immune to sleep, charm, and hold magic, as well as any spells affecting the mind. A bloodshroud can be Turned by a Cleric as if it were a Wraith."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bloodshroud",
+    "variant_label": null,
+    "page": 12,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bloodshroud"
+    ],
+    "duplicated_in": []
+  }
+}

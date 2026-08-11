@@ -1,0 +1,112 @@
+{
+  "id": "vermen",
+  "name": "Vermen",
+  "sort_name": "vermen",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (13)",
+      "value": 16,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+1",
+      "value": 1,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d10, Lair 2d6x10",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 10
+      },
+      "lair": null,
+      "note": "Lair 2d6x10"
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "5 (see below)",
+      "value": 5,
+      "note": "5 (see below)"
+    },
+    "treasure_type": {
+      "raw": "P each, E in lair",
+      "types": null,
+      "note": "P each, E in lair"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Vermen is a medium-sized furred humanoid with a rodent-like head and tail. It has a long torso and limbs. It tends to slouch forward when walking upright, giving it a hunched appearance. A vermen’s fur varies in color, but all have red eyes. It wears clothing and armor that is soiled and patched together.",
+    "Individually or in small groups, these creatures are cowardly, but in larger groups they become much braver; any group of 16 or more will have a morale of 8. Any group of 20 or more will have a leader of at least 4 HD, and such a group will have a morale of 10."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Vermen",
+    "variant_label": null,
+    "page": 76,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Vermen"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "infernal-quasit",
+  "name": "Infernal, Quasit",
+  "sort_name": "infernal quasit",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19 ‡",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws / 1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2/1d2 + poison/1d3",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": "+ poison"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 2",
+      "class_name": "Magic-User",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "A Quasit is a diminutive demonic being, roughly humanoid in shape and standing about 2 feet tall. It is a natural shape-shifter, able to change at will into the form of a gigantic centipede, huge bat, or a wolf, all with horrific visages that set it apart from a normal animal. In all forms the quasit has 60 foot Darkvision.",
+    "In its natural demonic form, a quasit attacks with its poisonous claws and bite. The poisonous claws cause an unnatural burning itch that will temporarily reduce the Dexterity of the target by 1 point for each successful attack. The points return 10 minutes after the end of combat. In its other forms, see the relevant monster entry for its attack forms. In addition to physical attacks, a quasit has several magical qualities available in any of its forms. They can detect magic at will, become invisible at will, and once per day can cause fear (reversed remove fear) as a 7th level caster.",
+    "As an infernal being, a quasit is immune to electrical and poison attacks, and receives only half damage from acid, cold, or fire-based attacks. Magical weapons or spells are required to strike a quasit. In addition, so long as it has at least 1 hp remaining, a quasit regenerates 1 hp every round; if reduced below 1 hp a quasit will die. A quasit saves against magic (including wands) with a +4 bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Infernal, Quasit*",
+    "variant_label": null,
+    "page": 42,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Infernal, Quasit",
+      "Quasit (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

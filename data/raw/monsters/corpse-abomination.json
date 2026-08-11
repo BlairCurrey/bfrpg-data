@@ -1,0 +1,113 @@
+{
+  "id": "corpse-abomination",
+  "name": "Corpse Abomination",
+  "sort_name": "corpse abomination",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14, 17, or 20",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": ", 17, or 20"
+    },
+    "hit_dice": {
+      "raw": "6, 12, or 18",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": ", 12, or 18"
+    },
+    "attacks": {
+      "raw": "3 bludgeon",
+      "parsed": [
+        {
+          "count": 3,
+          "label": "bludgeon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 (HD 6), 1d8 (HD 12), or 2d8 (HD 18)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "(HD 6), 1d8 (HD 12), or 2d8 (HD 18)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Jump 60’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Jump 60’"
+    },
+    "no_appearing": {
+      "raw": "1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6, 12, or 18",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": ", 12, or 18"
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "500 (HD 6), 1,875 (HD 12), or 4,000 (HD 18)",
+      "value": 500,
+      "note": "(HD 6), 1,875 (HD 12), or 4,000 (HD 18)"
+    }
+  },
+  "description": [
+    "A Corpse Abomination is the result of a mass grave being animated without any effort to separate the remains. It is a shambling amalgamation of rotting flesh and desiccated bones, packed with clay, soil, and dripping maggots. It stands anywhere from 8 feet to 20 feet tall, possessing many limbs and attacking bare-handed. It produces a constant chorus of wailing as it moves due to the torment suffered by the trapped souls that power the abomination. It exudes such a powerful stench that anything within 40 feet must make a save vs. Poison to avoid a -2 on all rolls. The corpse abomination moves rather slowly due to its considerable bulk; however, to the surprise of many late adventurers, it can leap 60 feet by spreading itself out in the air to achieve maximum reach. It can also protrude the torsos of its attacking sections, which gives it a reach of 10 feet."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Corpse Abomination",
+    "variant_label": null,
+    "page": 17,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Corpse Abomination"
+    ],
+    "duplicated_in": []
+  }
+}

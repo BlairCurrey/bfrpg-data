@@ -1,0 +1,98 @@
+{
+  "id": "spirit-of-vengeance",
+  "name": "Spirit of Vengeance",
+  "sort_name": "spirit of vengeance",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10**",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon + 3",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "20’",
+      "modes": null,
+      "note": "20’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Weapon + 3, 1d10×100 pp",
+      "types": null,
+      "note": "Weapon + 3, 1d10×100 pp"
+    },
+    "xp": {
+      "raw": "1,480",
+      "value": 1480,
+      "note": null
+    }
+  },
+  "description": [
+    "The Spirit of Vengeance is a creature made entirely of a dark and shadowy yet tangible mist. A spirit of vengeance takes the form of a tall heavily-armored and ornate figure wielding a great weapon in its spectral hands. The spirit of vengeance is wreathed in blue spectral flames and its eyes glow a bright blood red. The spirit of vengeance can appear differently to the betrayer, playing off of the betrayer’s fears and memories to take a form most terrible to the beholder. An aura of unease surrounds the spirit and those in proximity can experience cold sweats and an unexplained feeling of dread. Other signs of a spirit of vengeance’s presence include a sudden drastic drop in temperature and a massive increase in storms and lightning in the area. All creatures 4 HD or under (including constructs and undead) must make a save vs. Death Ray or become afraid and act as if Turned for 1d4+1 rounds.",
+    "A spirit of vengeance comes into being in places where a grave betrayal was committed, sometimes even resembling someone who was killed in the event. The spirit of vengeance then relentlessly pursues the betrayer or their descendant and attempts to enact its vengeance upon them, which is normally related to the manner of betrayal if possible. The spirit of vengeance is highly intelligent and can sense the thoughts of humanoids in close proximity, as well as being able to possess them just as a ghost does.",
+    "A spirit of vengeance’s touch can drain the life force from others and it gains half of the hit points drained as health but otherwise this ability functions just as energy drain.",
+    "The spirit of vengeance can be killed in combat but if so it shall rise again upon the next full moon and continue the pursuit of its quarry. The only ways for a spirit of vengeance to die permanently are either for the pursued to die by its hand or for it to be tricked onto consecrated land (which it will normally avoid at all costs), doused in holy water, and then slain under a full moon."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Spirit of Vengeance",
+    "variant_label": null,
+    "page": 71,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Spirit of Vengeance"
+    ],
+    "duplicated_in": []
+  }
+}

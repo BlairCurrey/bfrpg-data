@@ -1,0 +1,124 @@
+{
+  "id": "sasquatch",
+  "name": "Sasquatch",
+  "sort_name": "sasquatch",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5+5",
+      "value": 5,
+      "modifier": 5,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 fists",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "fists"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Unarmored 30' Climb 20'",
+      "modes": [
+        {
+          "type": "unarmored",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "climb",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A Sasquatch is a seldom-seen large humanoid. It is clearly related in some distant way to apes and neanderthals but may be an entirely separate branch of humankind's kin. Each is over 7 feet tall with long arms and walks upright most of the time. A sasquatch is covered in shaggy hair befitting its environment so that it can hide effectively when it does not want to be seen. When more than one is spotted it is usually a family group with young. A sasquatch can communicate with others of its kind, but its actual language is a mystery. That said, it also understands complex concepts and its ability to mimic sounds is extraordinary. It does not keep treasures that other races seek, though one might find various crude objects and trinkets where it lairs.",
+    "The sasquatch has nocturnal vision that is superior to human sight, though it does not have actual Darkvision. A sasquatch climbs nearly as easily as moving about by foot. Even for its size, the sasquatch hides in its home environment as easily as a Halfling can in forested areas (with only 10% chance of detection), however they do not have this ability in other environments such as indoors or underground. A sasquatch is essentially immune to cold environmental effects and even extreme or magical cold causes half-damage. If a save is involved with such a cold-based effect it receives a +4 bonus. It fights effectively with its fists but if a weapon is used the sasquatch gains a +2 bonus on its attacks due to its tremendous strength.",
+    "Most sasquatch encounters have been largely benign meetings where both parties have simply surprised each other. Many sasquatch are generally peaceful denizens of their forest, though local legends speak of brutal hunters among their kind."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Sasquatch",
+    "variant_label": null,
+    "page": 65,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Sasquatch"
+    ],
+    "duplicated_in": []
+  }
+}

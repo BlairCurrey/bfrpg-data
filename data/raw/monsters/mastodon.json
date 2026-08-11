@@ -1,0 +1,116 @@
+{
+  "id": "mastodon",
+  "name": "Mastodon",
+  "sort_name": "mastodon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "15 *(+11)",
+      "value": 15,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 11,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 tusks or 1 trample",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6/2d6 or 4d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "or 4d8"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d8",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 8
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 15",
+      "class_name": "Fighter",
+      "level": 15,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "special",
+      "types": null,
+      "note": "special"
+    },
+    "xp": {
+      "raw": "2,975",
+      "value": 2975,
+      "note": null
+    }
+  },
+  "description": [
+    "Mastodons (and mammoths, which can also be represented by the above statistics) are hairy relatives of the elephant found in cold “lost world” areas.",
+    "A mastodon has no treasure as such, but the tusks of a mastodon are worth 2d4 x 100 gp."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Mastodon",
+    "variant_label": null,
+    "page": 104,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Mastodon"
+    ],
+    "duplicated_in": []
+  }
+}

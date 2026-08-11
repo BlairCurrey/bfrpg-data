@@ -1,0 +1,123 @@
+{
+  "id": "elchman",
+  "name": "Elchman",
+  "sort_name": "elchman",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (14)",
+      "value": 16,
+      "range": null,
+      "unarmored": 14,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 gore or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 gore, by weapon +3",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "gore, by weapon +3"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 4d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,075",
+      "value": 1075,
+      "note": null
+    }
+  },
+  "description": [
+    "An Elchman resembles a bull-headed minotaur, only substantially larger and having the massive head and antlers of a northern moose. Each elchman stands greater than 15 feet tall. Luckily they are largely solitary wanderers of northern marsh or lake-riddled lands. An elchman can be quite aggressive if one comes too near, but are otherwise fairly docile when left alone.",
+    "An elchman usually attacks with its massive antler rack, but may also use a weapon with a +3 damage bonus due to its great strength. An elchman sheds its antlers each year, so there are periods when one's antlers are too small to attack with. While each is completely furred, an elchman will wear additional hides or furs from creatures such as bears or wolves, but never from herbivores. An elchman is essentially immune to cold environmental effects and even extreme or magical cold causes only half-damage. If a save is involved with such a cold-based effect, it receives a +4 bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Elchman",
+    "variant_label": null,
+    "page": 28,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Elchman"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "giant-flying-brain",
+  "name": "Giant Flying Brain",
+  "sort_name": "giant flying brain",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5*+1",
+      "value": 5,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 spells",
+      "parsed": [
+        {
+          "count": 4,
+          "label": "spells"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By spell",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 50'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Lair 1d4",
+      "dungeon": null,
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 5",
+      "class_name": "Magic-User",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "405",
+      "value": 405,
+      "note": null
+    }
+  },
+  "description": [
+    "Created as a unique form of a homunculus, a Giant Flying Brain is a giant disembodied brain that is 6 feet tall and 6 feet wide, and hovers approximately 5 feet to 10 feet in the air. Despite not having limbs it is highly intelligent, able to cast spells to protect itself from potential harm. It also has the ability to read the thoughts of sentient creatures within a 100-foot range. Without appendages, it cannot hold any type of treasure, but can be found guarding places or things containing great knowledge, such as libraries or magical repositories.",
+    "A giant flying brain can cast spells as a 4th level Magic-User. When first encountering a giant flying brain, PCs must save vs. Spells or be paralyzed for 2d8 turns as if targeted by a hold person spell."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Giant Flying Brain",
+    "variant_label": null,
+    "page": 37,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Giant Flying Brain"
+    ],
+    "duplicated_in": []
+  }
+}

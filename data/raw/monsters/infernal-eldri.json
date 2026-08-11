@@ -1,0 +1,113 @@
+{
+  "id": "infernal-eldri",
+  "name": "Infernal, Eldri",
+  "sort_name": "infernal eldri",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (m)",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "9** (AB +7)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +7)"
+    },
+    "attacks": {
+      "raw": "2 claws or fire blast or spell",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws or fire blast or spell"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, 2d6 fire blast, by spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, 2d6 fire blast, by spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' Fly 90’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Fly 90’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 14",
+      "class_name": "Magic-User",
+      "level": 14,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "G, O + 1d4+1 non-weapon magical items",
+      "types": null,
+      "note": "G, O + 1d4+1 non-weapon magical items"
+    },
+    "xp": {
+      "raw": "1225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "The Eldri are a breed of infernals that focus their attentions on the accumulation of dark magical secrets and evil lore. They are incredibly skilled in the use of magic and rival vegas (see Basic Fantasy Field Guide) in power. Both male and female varieties of eldri exist, and regardless of superficial gender they are universally beautiful. Their blood-red skin, bright orange-red hair, and single smooth horn that grows from their forehead gives them a devilish appearance.",
+    "An eldri has the ability to create blasts of flame from its hands up to 120 feet. Its nails are as hard as iron and as sharp as daggers, and will use them only if caught in melee. In addition, an eldri has the ability to fly. It has the ability to cast spells as a 15th-level Magic-User. It prefers spells that deal direct damage over subtler magics. An eldri spends its life in search of new magic and always has a small stock of magical items it has discovered over the course of its existence as reflected in the treasure type above.",
+    "An eldri is immune to lightning and poison, and takes only half damage from acid, cold, or fire-based attacks. In addition, an eldri is only affected by magical weapons and spells of 2nd-level or higher. An eldri that is killed in combat will dissolve to fine ash, leaving only its horn behind. If this horn is not destroyed within 1 year, the eldri will form a new body with all the memories it had up to the time of its death. The exact means to destroy an eldri's horn is up to individual GMs to devise."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Infernal, Eldri*",
+    "variant_label": null,
+    "page": 47,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Infernal, Eldri",
+      "Eldri (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

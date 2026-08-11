@@ -1,0 +1,114 @@
+{
+  "id": "bazeley-s-sphere-recombinant",
+  "name": "Bazeley’s Sphere Recombinant",
+  "sort_name": "bazeley s sphere recombinant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 sphere shots",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "sphere shots"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4+1",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 1
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 80.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 3
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "100 gp worth of crystals",
+      "types": null,
+      "note": "100 gp worth of crystals"
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "The rarest form, the Sphere Recombinant, stands 6 feet tall atop wheels constructed entirely from rigidly-linked spheres. The recombinant is much more streamlined than the minor form, and superficially resembles a skeleton. It has one large arm that can fire out spheres quite rapidly, allowing it to attack twice per round. The fired spheres will quietly return to the recombinant after being fired. Although larger than the minor, the recombinant is less durable due to sacrificing durability for speed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bazeley’s Sphere Recombinant",
+    "variant_label": null,
+    "page": 7,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bazeley’s Sphere Recombinant"
+    ],
+    "duplicated_in": []
+  }
+}

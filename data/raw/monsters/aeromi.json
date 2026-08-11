@@ -1,0 +1,130 @@
+{
+  "id": "aeromi",
+  "name": "Aeromi",
+  "sort_name": "aeromi",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Glide 90' Climb 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "glide",
+          "feet": 90.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "climb",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 3d6, Lair 10d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 10,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, R each; D in lair",
+      "types": null,
+      "note": "Q, R each; D in lair"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The arboreal Aeromi is a fur-covered humanoid about 4 to 5 feet in height with a long bushy tail. It has relatively long limbs ending in claws; they are primarily used for climbing, but make for formidable weapons as well. It is quite dexterous (accounting for the armor class). An aeromi has stretchable skin between its upper and lower limbs and along the side of its body (a patagium) that allows it to glide effectively between trees. This patagium is not continuous but instead is anchored in key points on its body. It speaks its own language that includes various clicks and chittering, but many also speak Common to some degree.",
+    "Aeromi are nocturnal and have Darkvision to a range of 90' when outdoors, even on the darkest of nights. On a clear night with ample star- or moonlight, an aeromi can see nearly as well as a human can in daylight. In indoor areas or underground the aeromi can see with Darkvision out to 30 feet. An aeromi suffers a -1 attack penalty in bright sunlight or within the radius of a light spell.",
+    "An aeromi climbs readily among the massive redwood and sequoia trees that it lives among. Aeromi villages are built upon platforms and bridges in the upper reaches of these forests.",
+    "An aeromi tends to carry little to allow mobility, but may utilize belts and clothing that can be fastened between the anchor points of its patagium. Aeromi may utilize humanoid weaponry when needed.",
+    "One out of every eight aeromi will be a warrior of 2 Hit Dice (75 XP). A regular aeromi gains a +1 bonus to its Morale if it’s led by such a warrior. In aeromi villages, one out of every twelve will be a sub-chief of 4 Hit Dice (240 XP) that does 1d6 damage with each claw attack. In lairs of 30 or more, there will be an aeromi chieftain of 6 Hit Dice (500 XP) that does 2d4 damage with each claw attack. In the village, aeromi never fail a morale check as long as the chieftain is alive. In addition, there is a chance equal to 1-2 on 1d6 of a shaman being present in any village. A shaman is equivalent to a warrior aeromi statistically, but has Clerical (or Druidic if that optional supplement is utilized by the GM) abilities at level 1d4+1. Each village also has a chance equal to 1 on 1d6 of a witch doctor being present; such an aeromi has the abilities of a Magic-User at level 1d4."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Aeromi",
+    "variant_label": null,
+    "page": 2,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Aeromi"
+    ],
+    "duplicated_in": []
+  }
+}

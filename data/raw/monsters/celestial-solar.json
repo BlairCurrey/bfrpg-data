@@ -1,0 +1,112 @@
+{
+  "id": "celestial-solar",
+  "name": "Celestial, Solar",
+  "sort_name": "celestial solar",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7**",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon + 2",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "50' Fly 90'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 90.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Cleric: 10",
+      "class_name": "Cleric",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "A Solar is a zealous champion of justice. It may appear in a variety of forms, but in general it is a very tall and beautiful humanoid figure, with at least one set of golden wings like those of a giant eagle. A solar knows the languages of all but the most utterly mindless of creatures.",
+    "A solar will usually fight in an honorable manner, but is not above pressing an obvious advantage. A solar casts spells as a 9th level Cleric, and can detect the surface thoughts of any creature within 100 feet. Additionally, it is capable of Turning undead and unholy creatures as a Cleric of 9th level.",
+    "A solar takes only half damage from non-magical weapons, and they are immune to sleep, hold, and charm spells, as well as illusions."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Celestial, Solar",
+    "variant_label": null,
+    "page": 17,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Celestial, Solar"
+    ],
+    "duplicated_in": []
+  }
+}

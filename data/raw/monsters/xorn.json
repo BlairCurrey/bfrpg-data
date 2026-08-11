@@ -1,0 +1,125 @@
+{
+  "id": "xorn",
+  "name": "Xorn",
+  "sort_name": "xorn",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "21",
+      "value": 21,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7+1**",
+      "value": 7,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "4d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 4,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Burrow 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "burrow",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "I, J, K, M",
+      "types": [
+        "I",
+        "J",
+        "K",
+        "M"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "A Xorn is an embodiment of the element of Earth. Xorns are about 5 feet tall and wide and weigh about 600 pounds. It speaks Common along with its own elemental language. Because a xorn’s symmetrically-placed eyes allow it to look in any direction, it cannot be flanked. A xorn does not attack fleshy beings except to defend itself or its property since it cannot digest meat. A xorn is indifferent to non-elemental creatures – with the sole exception of anyone carrying a significant amount of precious metals or minerals, which a xorn eats. A xorn can smell food up to 20 feet away and can be quite aggressive when seeking food.",
+    "A xorn’s favorite mode of attack is to wait just beneath a stone surface until a foe comes within reach, then emerge suddenly. Groups of xorns often send one of their number to the surface to negotiate for food while the remainder position themselves for a surprise attack. A xorn can glide through stone, dirt, or almost any other sort of earth (except metal) as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A move earth spell cast on an area containing a burrowing xorn flings the xorn back 30 feet, stunning the creature for 1 round unless it succeeds on a savings throw vs. Spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Xorn",
+    "variant_label": null,
+    "page": 83,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Xorn"
+    ],
+    "duplicated_in": []
+  }
+}

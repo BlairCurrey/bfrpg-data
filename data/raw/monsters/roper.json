@@ -1,0 +1,109 @@
+{
+  "id": "roper",
+  "name": "Roper",
+  "sort_name": "roper",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10* (AB +9) to 12* (AB +10)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +9) to 12  (AB +10)"
+    },
+    "attacks": {
+      "raw": "1 bite + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10 to 12",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": "to 12"
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "I",
+      "types": [
+        "I"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "10 HD 1,390; 11 HD 1,670;12 HD 1,975",
+      "value": 10,
+      "note": "HD 1,390; 11 HD 1,670;12 HD 1,975"
+    }
+  },
+  "description": [
+    "A Roper stands 9 feet tall and tapers from 3 or 4 feet in diameter at the base to 1 foot across at the top. It weighs 2,200 pounds. A roper has 60 foot Darkvision and its coloration and temperature changes to match the features of the surrounding cave. It hunts prey by standing very still and imitating rock. This tactic often allows the roper to attack with surprise. When prey comes within reach, it lashes out with its strands. In melee, it bites adjacent opponents with its powerful maw.",
+    "If a roper hits with a strand attack, the strand latches onto the opponent’s body. This deals no damage but drags the stuck opponent 10 feet closer each subsequent round unless that creature breaks free (requires an open doors check). If a roper can draw in a creature within 10 feet of itself, it will bite with a +4 attack bonus in the same round. A strand has 10 hp and can be attacked instead of the body of the roper. If the strand is currently attached to a target, the attacker takes a -4 penalty on its attack roll. Severing a strand deals no damage to the roper itself.",
+    "A roper is immune to electricity and takes half damage from cold but is vulnerable against fire, saving at -4. It is otherwise very highly magically resistant, making all magical saves (except fire-based) with a +4 bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Roper*",
+    "variant_label": null,
+    "page": 62,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Roper"
+    ],
+    "duplicated_in": []
+  }
+}

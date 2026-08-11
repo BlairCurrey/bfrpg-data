@@ -1,0 +1,130 @@
+{
+  "id": "tendriculos",
+  "name": "Tendriculos",
+  "sort_name": "tendriculos",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9* (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "1 bite/2 tendrils",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        },
+        {
+          "count": 2,
+          "label": "tendrils"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8/1d6/1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,150",
+      "value": 1150,
+      "note": null
+    }
+  },
+  "description": [
+    "A Tendriculos is a voracious plant-like creature that can rear up to a height of 15 feet and weighs about 3,500 pounds. Prowling deep in forests or waiting in vegetated areas, a tendriculos attacks savagely, showing no fear.",
+    "A tendriculos can swallow whole any creature smaller than itself if it hits with a natural 20 on its bite attack. Once inside the plant’s mass, the opponent must succeed on a save vs. Paralysis each round or be paralyzed for 3d6 rounds by the tendriculos’s digestive juices, suffering 2d6 points of acid damage each round. A swallowed creature can cut its way out by using a light slashing or piercing weapon to inflict damage of at least half the monster's hit points to its interior (AC 14). If a victim escapes in this way, the hole he or she made closes instantly; any other swallowed opponents must cut their own way out.",
+    "If a tendriculos loses part of its body mass it can be regrown in 1d6 minutes. Holding the severed portion against the wound enables it to reattach in just one round."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Tendriculos",
+    "variant_label": null,
+    "page": 73,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Tendriculos"
+    ],
+    "duplicated_in": []
+  }
+}

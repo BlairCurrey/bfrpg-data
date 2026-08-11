@@ -1,0 +1,118 @@
+{
+  "id": "bear-ghost",
+  "name": "Bear, Ghost",
+  "sort_name": "bear ghost",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16 (m)",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "9*",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite + hug",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d6 bite, 2d6 hug",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d6 bite, 2d6 hug"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4, Lair 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,150",
+      "value": 1150,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "While the term ghost-bear (or spirit-bear) usually refers to rare black bears with white coats, the Ghost Bear is actually an undead semi-corporeal bear. When a ghost bear roars it causes fear in similar fashion as the reverse of the spell remove fear, except that it causes all creatures within 120 feet to become frightened; those that fail to save vs. Spells will flee for 2 turns. Creatures with 6 or more hit dice are immune to this effect. The ghost bear will roar every 1d4 rounds in addition to any standard attacks.",
+    "The ghost bear confronts opponents in normal bear fashion with claws and bites. Upon scoring a hug attack the target is also drained of 1d3 points of Constitution. Elves and Dwarves (and other long-lived creatures such as dragons) are allowed a savings throw vs. Death Ray to resist this effect, which must be rolled each time a hug attack occurs. Characters who lose Constitution appear to have aged. If a ghost bear is fighting a living creature which does not have a Constitution score, the GM should assign whatever score he or she sees fit.",
+    "Unlike the Constitution loss caused by an actual ghost, the lost points are temporary and can be slowly healed in the manner described in the Encounter section of the Basic Fantasy RPG Core Rules. However, if a victim's Constitution is reduced to zero, he or she dies and returns as a ghost by the next nightfall.",
+    "A ghost bear can only be hit by magical weapons or spells. As with all undead, they can be Turned by a Cleric (as a vampire), and are immune to sleep, charm or hold spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Ghost*",
+    "variant_label": null,
+    "page": 8,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Ghost"
+    ],
+    "duplicated_in": []
+  }
+}

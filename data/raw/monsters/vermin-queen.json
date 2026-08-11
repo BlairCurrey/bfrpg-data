@@ -1,0 +1,132 @@
+{
+  "id": "vermin-queen",
+  "name": "Vermin Queen",
+  "sort_name": "vermin queen",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6**",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or weapon",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws or weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Fly 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d3, Lair 1d3",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 6",
+      "class_name": "Magic-User",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "610",
+      "value": 610,
+      "note": null
+    }
+  },
+  "description": [
+    "A Vermin Queen is a swarm of horrid, intelligent black beetles with the ability to assume the guise of a beautiful human or demihuman. It uses this disguise to waylay travelers in order to devour his or her flesh and steal their skin. When a vermin queen eats a living human, demihuman, or humanoid creature, another beetle is born to the swarm. When the swarm gets too big to comfortably fit into a human skin, half of it splits off and becomes a new vermin queen. The mother swarm typically deposits the daughter swarm in the body of its next victim.",
+    "A vermin queen can freely change between humanoid and swarm forms once per round. The touch of a vermin queen in either form paralyzes (much like a ghoul) and it never takes more than 1d4 points of damage from weapon attacks. While in swarm form, a vermin queen fights just like an insect swarm."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Vermin Queen",
+    "variant_label": null,
+    "page": 76,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Vermin Queen"
+    ],
+    "duplicated_in": []
+  }
+}

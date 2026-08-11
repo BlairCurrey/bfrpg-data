@@ -1,0 +1,114 @@
+{
+  "id": "mummy",
+  "name": "Mummy",
+  "sort_name": "mummy",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 ‡ (see below)",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": "(see below)"
+    },
+    "hit_dice": {
+      "raw": "5**",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch + disease",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12 + disease",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": "+ disease"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Lair 1d12",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 1,
+        "sides": 12
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "450",
+      "value": 450,
+      "note": null
+    }
+  },
+  "description": [
+    "Mummies are undead monsters, linen-wrapped preserved corpses animated through the auspices of dark desert gods best forgotten. Most mummies are 5 to 6 feet tall and weigh about 120 pounds.",
+    "As they are undead, mummies are immune to sleep, charm and hold magic. They can only be injured by spells, fire, or magical weapons; furthermore, magic weapons do only half damage, while any sort of fire-based attack does double damage. Those injured by mummy attacks will contract mummy rot, a disease that prevents normal or magical healing; a cure disease spell must be applied to the victim before he or she may again regain hit points."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Mummy*",
+    "variant_label": null,
+    "page": 107,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Mummy"
+    ],
+    "duplicated_in": []
+  }
+}

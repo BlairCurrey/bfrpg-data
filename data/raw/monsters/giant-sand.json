@@ -1,0 +1,110 @@
+{
+  "id": "giant-sand",
+  "name": "Giant, Sand",
+  "sort_name": "giant sand",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (13)",
+      "value": 15,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "13",
+      "value": 13,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon or 2 fists",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6 giant weapon, 3d6 fist",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": "giant weapon, 3d6 fist"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d10",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 13",
+      "class_name": "Fighter",
+      "level": 13,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E + 1d12x1,000 gp",
+      "types": null,
+      "note": "E + 1d12x1,000 gp"
+    },
+    "xp": {
+      "raw": "2,175",
+      "value": 2175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Sand Giant has dark swarthy skin and is particularly hairy. A sand giant's hair is always black, which only helps its shining blue eyes stand out. A sand giant dresses in flowing white robes and wears a veil over its face to keep out the blowing sand. A sand giant warrior typically wears thick leather armor under its robes. They scorn most decoration, excluding a few pieces of finely-crafted jewelry. An adult male is about 17 feet tall and weighs around 3,500 pounds. Females are the same height and only slightly lighter. A sand giant can live for up to 400 years.",
+    "In the past they once ruled over their own desert kingdoms, but they were driven into the wastes by encroaching humanoids centuries ago. A sand giant lives as a nomad, grazing its herd of cattle upon whatever sparse vegetation it comes across. In some particularly fertile places a tribe of giants will settle down and establish a village where they grow date palms. A sand giant is belligerent and haughty, and sees no problem grazing its cattle on another farmer's crops. In lean times young male giants will often hire themselves out as mercenaries to help support their families.",
+    "A sand giant is a skilled warrior and often fights with well-crafted scimitars and enormous bows; its bow has double the range of a standard longbow. Whether attacking with weapons or its own powerful fists, a sand giant deals 3d6 points of damage."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Giant, Sand",
+    "variant_label": null,
+    "page": 37,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Giant, Sand"
+    ],
+    "duplicated_in": []
+  }
+}

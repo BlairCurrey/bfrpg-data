@@ -1,0 +1,113 @@
+{
+  "id": "dolphin",
+  "name": "Dolphin",
+  "sort_name": "dolphin",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 ram",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "ram"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 120'",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 120.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d10",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "A Dolphin is an aquatic mammal that resembles a large fish. It is highly intelligent and usually acts friendly toward humans and humanoid creatures. Because it is a mammal, a dolphin must surface periodically to breathe air, though it can hold its breath for up to an hour of light activity (or two turns of strenuous action). A dolphin is frequently found in the company of mermaids."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Dolphin",
+    "variant_label": null,
+    "page": 26,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Dolphin"
+    ],
+    "duplicated_in": []
+  }
+}

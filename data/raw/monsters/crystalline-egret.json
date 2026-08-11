@@ -1,0 +1,115 @@
+{
+  "id": "crystalline-egret",
+  "name": "Crystalline Egret",
+  "sort_name": "crystalline egret",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5**",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or 1 breath",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d8 bite, 2d8 breath",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d8 bite, 2d8 breath"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 70'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 70.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "1 diamond (see below)",
+      "types": null,
+      "note": "1 diamond (see below)"
+    },
+    "xp": {
+      "raw": "450",
+      "value": 450,
+      "note": null
+    }
+  },
+  "description": [
+    "A Crystalline Egret is a 5 feet tall white egret made entirely of ice. Due to the its pure white color it can surprise on 1-4 on 1d6 in snowy or foggy conditions. Each crystalline egret has a diamond in its head as a focus for the magic animating it; this gem is worth 300 gp. Once every 1d4+1 rounds the crystalline egret is capable of “breathing” shards of ice at a single opponent up to 10 feet away, instead of performing its normal attacks. These icy shards do 2d8 points of damage, with a successful save vs. Dragon Breath reducing damage by half. This is physical damage from the sharp shards of ice, rather than cold damage, so resistance to cold of any sort provides no protection.",
+    "At temperatures above freezing the egret will begin to melt, suffering 1d4 points of damage per turn. It suffers an extra die (at least 1d6 points) of damage from any attack involving fire or heat."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Crystalline Egret",
+    "variant_label": null,
+    "page": 18,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Crystalline Egret"
+    ],
+    "duplicated_in": []
+  }
+}

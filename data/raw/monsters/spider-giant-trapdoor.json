@@ -1,0 +1,113 @@
+{
+  "id": "spider-giant-trapdoor",
+  "name": "Spider, Giant Trapdoor",
+  "sort_name": "spider giant trapdoor",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + poison or wrestling",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ poison or wrestling"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Trapdoor Spider digs deep tunnels and covers the entrance with a trapdoor-like patch of silk covered in dirt, leaves, and other camouflage. It often lays out camouflaged sensory threads of silk. It springs out to attack passing creatures by detecting vibrations, trying to drag them inside its lair (see the wrestling rules in the Encounters section of the Basic Fantasy RPG Core Rules). The trap doors can be detected as secret doors, but the spider will usually attack long before the search can be completed. When lying in wait in its tunnel, it surprises on 1-4 on 1d6."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Spider, Giant Trapdoor",
+    "variant_label": null,
+    "page": 72,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Spider, Giant Trapdoor"
+    ],
+    "duplicated_in": []
+  }
+}

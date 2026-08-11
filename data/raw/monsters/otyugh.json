@@ -1,0 +1,129 @@
+{
+  "id": "otyugh",
+  "name": "Otyugh",
+  "sort_name": "otyugh",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 tentacles/1 bite + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/1d6 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Lair 1d3+1, Wild 1d2",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3,
+        "mod": 1
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U",
+      "types": [
+        "U"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "An Otyugh stands on 4 large legs and has a body 8 feet in diameter, weighing about 500 pounds. Behind its large mouth are 3 tentacles. When so inclined, an otyugh can communicate verbally using the predominate language of the area, usually Common.",
+    "An otyugh attacks living creatures if it feels threatened or if it is hungry; otherwise it is content to remain hidden. An otyugh slashes and squeezes opponents with its tentacles, which it also uses to drag prey into its mouth. It deals automatic tentacle damage with a successful attack on every round that its prey is held. The bite of an otyugh is diseased and the recipient of the attack must save vs. Poison or contract filth fever (incubation period 1d3 days; 1d3 reduction of Dexterity and 1d3 reduction of reduction of Constitution)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Otyugh",
+    "variant_label": null,
+    "page": 55,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Otyugh"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "mithridatium-bush",
+  "name": "Mithridatium Bush",
+  "sort_name": "mithridatium bush",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11(s)",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(s)"
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "0'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 0.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4+1",
+      "dungeon": {
+        "n": 1,
+        "sides": 4,
+        "mod": 1
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "The Mithridatium Bush is found in the form of a shrub or hedge with numerous tightly-closed pods. When any living creature approaches within 5 feet the pods open, revealing exotic deep crimson flowers edged with black. These blossoms exude soporific pollen which can affect all living creatures within a 5 foot radius. Those within the radius must make a saving throw vs. Poison or fall into a dreamless sleep, with grogginess lasting a full hour after waking (-2 on all attack rolls and saving throws, and -10% for Thief abilities). The bush is not harmed by blunt or piercing weapons or by most missile weapons, but suffers full damage from slashing or chopping weapons.",
+    "Folklore hints at danger if the leaves or branches of this bush are burned, but any actual effects are left for the GM to decide."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Mithridatium Bush",
+    "variant_label": null,
+    "page": 54,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Mithridatium Bush"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "banshee",
+  "name": "Banshee",
+  "sort_name": "banshee",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19 ‡",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7**",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "800",
+      "value": 800,
+      "note": null
+    }
+  },
+  "description": [
+    "Banshees are to the fey what ghosts, wraiths, and spectres are to humans. A banshee usually resembles a colorless, ash-white elf in ragged clothing and chains. The banshee understands whatever languages it spoke in life, but rarely speaks, instead sobbing uncontrollably. Once per day, the banshee's endless weeping reaches a hideous crescendo, and anyone within a 50-foot radius who hears it must save vs. Death Ray or die in 2d6 rounds; those who fail their saving throw may be saved by application of a remove curse spell. The touch of a banshee does no damage, but it drains 1d4 levels. Because it is incorporeal, a banshee can only be hit by magic weapons.",
+    "A banshee is undead, and thus immune to sleep, charm, and hold spells. A banshee can be Turned by a Cleric, as a vampire. A banshee can walk on water, but if it crosses running water, loses the ability to drain energy or wail for 2d12 days."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Banshee*",
+    "variant_label": null,
+    "page": 9,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Banshee"
+    ],
+    "duplicated_in": []
+  }
+}

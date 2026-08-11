@@ -1,0 +1,114 @@
+{
+  "id": "golem-tin",
+  "name": "Golem, Tin",
+  "sort_name": "golem tin",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "golem",
+    "name": "Golem"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "19 (m)",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "7*",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 hands",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "hands"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "J, K",
+      "types": [
+        "J",
+        "K"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "735",
+      "value": 735,
+      "note": null
+    }
+  },
+  "description": [
+    "Golems are magically created automatons of great power. Constructing one involves the employment of mighty magic and elemental forces. The animating force for a golem is an elemental spirit. The process of creating the golem binds the spirit to the artificial body and subjects it to the will of the golem’s creator.",
+    "Being mindless, golems generally do nothing without orders from their creators. They follow instructions explicitly and are incapable of any strategy or tactics. A golem’s creator can command it if the golem is within 60 feet and can see and hear its creator. If not actively commanded, a golem usually follows its last instruction to the best of its ability, though if attacked it returns the attack. The creator can give the golem a simple command to govern its actions in his or her absence. The golem’s creator can order the golem to obey the commands of another person (who might in turn place the golem under someone else’s control, and so on), but the golem’s creator can always resume control over his creation by commanding the golem to obey him alone.",
+    "Golems have immunity to most magical and supernatural effects, except when otherwise noted. They can only be hit by magical weapons.",
+    "A Tin Golem is a man-shaped golem made for heavy labor. It is typically about 8 feet tall, stocky, and as strong as a hill giant. When encountered, a tin golem will generally be operating a heavy work tool such as a sawmill, mangle, or forge press. It is normally passive, but when malfunctioning will tend to see intruders as workpieces or raw materials. In this case the tin golem will attempt to (for example) saw unfamiliar characters into planks. The tin golem will need to score a hit with both hands in melee; if one hand hits then the target is unable to flee, and will effectively have AC 11 against the other hand's attack. Once both hands have hit the golem will place its target into the heavy work tool, inflicting 3d6 damage if it succeeds. Very strong characters can save vs. Death with STR bonus, to resist being forced into the tool."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Golem, Tin*",
+    "variant_label": null,
+    "page": 41,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Golem, Tin"
+    ],
+    "duplicated_in": []
+  }
+}

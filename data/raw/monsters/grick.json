@@ -1,0 +1,149 @@
+{
+  "id": "grick",
+  "name": "Grick",
+  "sort_name": "grick",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 tentacles / 1 bite",
+      "parsed": [
+        {
+          "count": 4,
+          "label": "tentacles"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4/1d4/1d4/1d3",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "V",
+      "types": [
+        "V"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "An adult Grick is a large snake-like creature weighing around 200 pounds and stretching about 8 feet long from the tip of its tentacles to the end of its tail. A grick’s body coloration is uniformly dark with a pale underbelly, and the tentacles attach just behind its head; the tentacles are segmented like the body of an earthworm.",
+    "A grick hunts by hiding near high-traffic areas, using its natural coloration to blend into the shadows; when doing this, the grick surprises on a 1-3 on 1d6. When prey ventures near, a grick lashes out with its tentacles. The jaws are small and weak compared to its body mass, so rather than consume its kill immediately, a grick normally drags victims back to the lair to be eaten at leisure.",
+    "Multiple gricks do not fight in concert; rather, each attacks the prey closest to it, and breaks off the fight as soon as it can drag a dead or unconscious victim away."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Grick",
+    "variant_label": null,
+    "page": 35,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Grick"
+    ],
+    "duplicated_in": []
+  }
+}

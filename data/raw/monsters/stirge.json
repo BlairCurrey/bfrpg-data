@@ -1,0 +1,133 @@
+{
+  "id": "stirge",
+  "name": "Stirge",
+  "sort_name": "stirge",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 + 1d4/round blood drain",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 1
+          },
+          "label": "d4"
+        },
+        {
+          "dice": null,
+          "label": "round blood drain"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d10, Wild 3d12, Lair 3d12",
+      "dungeon": {
+        "n": 1,
+        "sides": 10
+      },
+      "wild": {
+        "n": 3,
+        "sides": 12
+      },
+      "lair": {
+        "n": 3,
+        "sides": 12
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "A stirge’s coloration ranges from rust-red to reddish-brown, with a dirty yellow underside. The proboscis is pink at the tip, fading to gray at its base. A stirge’s body is about 1 foot long, with a wingspan of about 2 feet. It weighs about 1 pound.",
+    "If a stirge hits a creature, it attaches and drains blood equal to 1d4 damage per round (on its Initiative). The creature can only be removed by killing it; any attack on the creature receives an attack bonus of +2, but any attack that misses hits the victim instead."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Stirge",
+    "variant_label": null,
+    "page": 120,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Stirge"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "paper-tiger",
+  "name": "Paper Tiger",
+  "sort_name": "paper tiger",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7*, 9*, or 11*",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 3,
+      "attack_bonus": null,
+      "note": ", 9 , or 11"
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 claw, 2d6 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "claw, 2d6 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60’",
+      "modes": null,
+      "note": "60’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7, 9, or 11",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": ", 9, or 11"
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "735, 1,150, or 1,665",
+      "value": 735,
+      "note": "1,150, or 1,665"
+    }
+  },
+  "description": [
+    "A Paper Tiger initially appears to be an ordinary scroll or book, and will almost always be found in a library or other large cache of similar materials. If opened and perused, the paper will expand and refold into the form of a life-sized origami tiger; this transformation requires a full round, during which time the paper tiger has AC 11, but as the creature surprises on a roll of 1-5 on 1d6 it is likely to complete its transformation unscathed. Paper tigers are white or cream-colored, with stripes made of closely-packed letters, numbers, runes, or other symbols.",
+    "As soon as the paper tiger's transformation is complete it will attack. As a construct created to protect the library in which the paper tiger is found, the paper tiger will prefer to attack the character who activated it, and will continue attacking until the paper tiger is destroyed or all possible opponents have left the area of protection. Note that a paper tiger will not normally leave the vicinity of the library it wards, though if more than half of the books and/or scrolls are removed from the library the paper tiger may choose to pursue the creatures who took the items. Also note that if the paper tiger is taken away in book/scroll form without being opened, as soon as it is opened the paper tiger will attempt to return to the library, attacking anyone who gets in the way.",
+    "As a construct, a paper tiger is immune to sleep, charm, and hold magic, and has no mind which may be read using ESP. It is immune to poison and any other effects that specifically harm living creatures. A paper tiger is especially vulnerable to fire, taking double damage from any fire-based attacks.",
+    "If all interlopers leave the library and remain out of the paper tiger's sight for at least a turn, the creature will resume its original form, hiding among the books or scrolls of the library. In this form the paper tiger is very nondescript; even those who know such a creature is present will not usually be able to identify it, though anyone who previously activated the paper tiger has a chance equal to 1 on 1d6 to do so. Adjust this roll using the creature's Intelligence bonus (i.e. a 13 Intelligence gives a 1-2 on 1d6 chance, etc.). While in book or scroll form, the paper tiger heals 1d6 points of damage each hour.",
+    "If a library contains the sort of knowledge that the curator believes is too dangerous to ever be revealed the library may be warded by a Flash Paper Tiger. These creatures look and behave exactly as a normal paper tiger, but if slain or successfully attacked with fire a flash paper tiger explodes into a fireball (as the spell), dealing a number of dice of damage equal to the creature's HD. This fireball has the usual chance to ignite flammable materials in the area of effect, but as a special feature will instantly ignite any and all unprotected paper items the flames touch (a spellbook inside a backpack counts as \"protected\" and thus receives a saving throw, but a scroll held open by a character will instantly burn to ash)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Paper Tiger",
+    "variant_label": null,
+    "page": 60,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Paper Tiger"
+    ],
+    "duplicated_in": []
+  }
+}

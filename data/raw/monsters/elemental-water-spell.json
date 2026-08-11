@@ -1,0 +1,117 @@
+{
+  "id": "elemental-water-spell",
+  "name": "Elemental, Water (Spell)",
+  "sort_name": "elemental water spell",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "elemental",
+    "name": "Elemental"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "22 ‡",
+      "value": 22,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "16* (+12)",
+      "value": 16,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 12,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "-- 20' (15') Swim 60' --",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": 15.0,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "--  --"
+    },
+    "no_appearing": {
+      "raw": "-- special --",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "-- special --"
+    },
+    "save_as": {
+      "raw": "Fighter: 16",
+      "class_name": "Fighter",
+      "level": 16,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "-- 10 --",
+      "value": null,
+      "note": "-- 10 --"
+    },
+    "treasure_type": {
+      "raw": "-- None --",
+      "types": null,
+      "note": "-- None --"
+    },
+    "xp": {
+      "raw": "3,385",
+      "value": 3385,
+      "note": null
+    }
+  },
+  "description": [
+    "Elementals are incarnations of the elements that compose existence.",
+    "It is possible to summon an elemental by one of three means: By the use of a staff, or of a device, or by casting a spell. For each elemental type, separate statistics are provided for each of these three categories.",
+    "Due to their highly magical nature, elementals cannot be harmed by non-magical weapons.",
+    "Water elementals resemble roiling waves of water, which seem to fall upon any creature attacked, only to reform the next round. They take double damage when attacked with air or wind attacks (including air elementals). A water elemental cannot move more than 60' from a body of water. They do an extra 1d8 points of damage against creatures, vehicles, or structures which are in the water."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Elemental, Water*",
+    "variant_label": "Spell",
+    "page": 79,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Elemental, Water (Spell)"
+    ],
+    "duplicated_in": []
+  }
+}

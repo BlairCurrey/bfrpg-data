@@ -1,0 +1,98 @@
+{
+  "id": "moonlight-butterfly",
+  "name": "Moonlight Butterfly",
+  "sort_name": "moonlight butterfly",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "None",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 30'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 2",
+      "class_name": "Magic-User",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Moonlight Butterfly is a large nocturnal butterfly spanning a foot. During the night it will seek out intelligent creatures that are asleep, consuming the dreams of all within a 30 foot radius. This process takes a turn, during which it will emit a pale white light reminiscent of the moon.",
+    "Creatures that have had their dreams eaten are effectively left in a comatose state, not waking up to mundane stimuli such as to dawn, loud noises, or pain. They are left extremely sensitive to magic and any spell cast within 100 feet of a moonlight butterfly’s victims will cause him or her to awaken violently, losing half their present hit points due to having their senses overloaded."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Moonlight Butterfly",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Moonlight Butterfly"
+    ],
+    "duplicated_in": []
+  }
+}

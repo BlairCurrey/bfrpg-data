@@ -1,0 +1,114 @@
+{
+  "id": "horseman-dread",
+  "name": "Horseman, Dread",
+  "sort_name": "horseman dread",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18 to 20",
+      "value": null,
+      "range": {
+        "min": 18,
+        "max": 20
+      },
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6** to 8** (+7 to +9)",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 6,
+        "max": 8
+      },
+      "special_ability_stars": 4,
+      "attack_bonus": null,
+      "note": "(+7 to +9)"
+    },
+    "attacks": {
+      "raw": "1 slam or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 slam, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "slam, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1 (+ 1 Hell Steed)",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "1 (+ 1 Hell Steed)"
+    },
+    "save_as": {
+      "raw": "Fighter: 6 to 8",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": "to 8"
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "610 to 1,015",
+      "value": 610,
+      "note": "to 1,015"
+    }
+  },
+  "description": [
+    "Dread Horsemen are Hell's light cavalry and outriders. These skeletal warriors wear charred, blackened plate mail and prefer to run-down their foes and dispatch them with a battleaxe +1. A dread horseman also has the spell abilities of cleric of the 3rd to 5th level (based on its hit dice).",
+    "A dread horsemen takes one-half damage from non-magical weapons, and like all undead, it is immune to sleep, charm, and hold magic, and can be Turned by a Cleric according to its hit dice. It is also immune to fear, and has Darkvision out to 60 feet.",
+    "If a dread horsemen stands on hallowed ground, it loses its Cleric abilities and suffers a -4 penalty on all checks and saves. It can instantly tell when it enters a hallowed area and will leave immediately.",
+    "If reduced to 0 Hit Points, a dread horseman is not destroyed but disappears in a blaze of hellish green flames, banished back to the infernal realm, along with all equipment it carries. Once banished, it cannot come back to the mortal world for an entire year. To truly destroy one it must be restrained, its skull removed and placed in a blessed oaken box, and then burned."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Horseman, Dread",
+    "variant_label": null,
+    "page": 46,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Horseman, Dread"
+    ],
+    "duplicated_in": []
+  }
+}

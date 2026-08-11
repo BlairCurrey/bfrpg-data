@@ -1,0 +1,107 @@
+{
+  "id": "cacophony",
+  "name": "Cacophony",
+  "sort_name": "cacophony",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 toot, 2 bang, 1 clash or 1 ding",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 toot, 1d4 bang, 2d8 clash, cause fear ding",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "toot, 1d4 bang, 2d8 clash, cause fear ding"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 30'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special",
+      "types": null,
+      "note": "Special"
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Cacophony consists of a band of magically-animated instruments brought about by the lingering attachments of failed bards. It will attempt to find audiences to perform to, and upon finding one it will “perform” (i.e. attacks) until either the cacophony or the audience is defeated.",
+    "Once every three rounds the cacophony may use its “ding”, causing one target to save vs. Spells or run in fear for 2 turns, as the spell cause fear.",
+    "Instruments worth 2d12x100 gp can be obtained if the cacophony is defeated in a non-destructive manner."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Cacophony",
+    "variant_label": null,
+    "page": 15,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Cacophony"
+    ],
+    "duplicated_in": []
+  }
+}

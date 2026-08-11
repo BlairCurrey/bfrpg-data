@@ -1,0 +1,108 @@
+{
+  "id": "bazeley-s-sphere-major",
+  "name": "Bazeley’s Sphere Major",
+  "sort_name": "bazeley s sphere major",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12*",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 bludgeon or 2d4 sphere shots",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 bludgeon, 1d4 each sphere shot",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "bludgeon, 1d4 each sphere shot"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d10",
+      "dungeon": {
+        "n": 2,
+        "sides": 10
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "1,200 gp worth of crystals",
+      "types": null,
+      "note": "1,200 gp worth of crystals"
+    },
+    "xp": {
+      "raw": "1,975",
+      "value": 1975,
+      "note": null
+    }
+  },
+  "description": [
+    "The most powerful form is the Sphere Major, a towering monstrosity that stands 12 feet high. It uses its club-like arms to bludgeon foes. Alternatively it can shoot out 2d4 clusters of spheres; each of these shots will remove a hit dice from the sphere major. The spheres shot out will then coalesce into a Sphere Recombinant."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bazeley’s Sphere Major",
+    "variant_label": null,
+    "page": 7,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bazeley’s Sphere Major"
+    ],
+    "duplicated_in": []
+  }
+}

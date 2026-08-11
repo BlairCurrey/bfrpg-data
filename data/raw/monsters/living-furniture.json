@@ -1,0 +1,110 @@
+{
+  "id": "living-furniture",
+  "name": "Living Furniture",
+  "sort_name": "living furniture",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2 to 4",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 2,
+        "max": 4
+      },
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Small 10’ Medium 20’ Large 30’",
+      "modes": null,
+      "note": "Small 10’ Medium 20’ Large 30’"
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6, Lair 3d10",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 3,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75 to 240",
+      "value": 75,
+      "note": "to 240"
+    }
+  },
+  "description": [
+    "Living Furniture is furniture that has been animated by a Magic-User to guard his or her tower or lair. A Magic-User will usually animate all the furniture in an attempt to swarm any intruders and make enough noise to alert others to the intrusion. Living furniture is semi-intelligent and will protect its own group of furniture; tables will protect chairs, for example. Living furniture does not need to eat but can consume material it is made from to re-gain hit points. Wooden living furniture takes half damage from sharp objects, and textile-based living furniture takes double; arrows do 1 damage regardless. Metal and stone furniture only take damage from blunt weapons.",
+    "The longer living furniture lives the more intelligent it becomes; after about a decade of animation, it will be clever enough to escape the caster's lair and roam the wild. If enough furniture escapes at once they will usually go on to create small settlements to live.",
+    "Living furniture attacks using its legs and flinging itself at the attacker. Complex furniture such as clocks have a 10% chance to cast two level-one spells from its animator's book per day. All candles can project a small firebolt once per two rounds, dealing 1d4 damage and setting the target on fire unless a save vs. Spells is made. Dispel magic has no affect on these creatures.",
+    "Small furniture such as stools has 2 HD, medium such as chairs have 3 HD, and large such as tables and shelves have 4 HD. All ceramics have 1 HP and will always hit its target when attacking, destroying itself in the process. Ceramics will always go last in a round of combat."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Living Furniture",
+    "variant_label": null,
+    "page": 52,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Living Furniture"
+    ],
+    "duplicated_in": []
+  }
+}

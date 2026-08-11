@@ -1,0 +1,127 @@
+{
+  "id": "octopeople",
+  "name": "Octopeople",
+  "sort_name": "octopeople",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tentacle or by weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "tentacle or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 + paralysis tentacle, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "+ paralysis tentacle, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 1d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "Octopeople are humanoids that resemble blue octopi from the waist up. One is able to disguise itself by wearing the skin of a human or humanoid, appearing for all intents and purposes to actually be that person. This effect can be seen through by means of true seeing, and can be detected (but not seen through) by means of detect illusion. Detect magic will not reveal this power, however. Other means may also be allowed at the GM's option.",
+    "Wearing the skin of a human or humanoid grants a strikingly accurate semblance of the victim. Further, the octoperson can acquire 60-90% (1d4x10+50) of the knowledge of the victim by eating its brain; the GM should use the rolled percentage whenever the octoperson's knowledge of the victim is tested. Skins taken and worn are preserved from rot and decay by the natural secretions of the octoperson, so long as the skin is worn for at least ten hours in any three day period; if this is not done the skin will stiffen and become non-viable. Also, if an octoperson which has already eaten a brain eats another, almost all knowledge from the first brain eaten is lost.",
+    "When in octopus form (i.e. not wearing a disguise), an octoperson can attack using a tentacle that paralyzes on touch unless a save vs. Paralysis is made. This paralysis lasts for 2d8 turns, and is often used to capture victims to either replace or to use as reproductive hosts.",
+    "They use their abilities to replace noble or even royal persons, or other people of influence; in fact, in some lands they have ruled in this way for generations. An octoperson's blood is blue, a fact that is not hidden by their magic, which could thus be used to identify them. However, as a strange consequence of this fact, in those lands where they have ruled for a long time the common people may actually believe that real human nobles and royalty have blue blood.",
+    "An octoperson reproduces by laying eggs in a living humanoid creature, which must be captured and restrained or contained somehow (possibly using their power of paralysis, or the position of power or influence they have assumed). Over time octopeople will replace all people in a settlement; when this is completed the disguises may be removed and the octopeople may then live in the captured settlement as their true selves. They will retain their disguises to use in case of travelers, however, especially as they will still need humanoids for reproductive purposes.",
+    "No one really knows how the octopeople came about; some sages say it was a polymorph spell that was not quite right, while others will swear that they have always been here and have only recently been revealed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Octopeople",
+    "variant_label": null,
+    "page": 58,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Octopeople"
+    ],
+    "duplicated_in": []
+  }
+}

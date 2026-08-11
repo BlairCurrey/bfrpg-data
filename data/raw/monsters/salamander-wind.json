@@ -1,0 +1,128 @@
+{
+  "id": "salamander-wind",
+  "name": "Salamander, Wind",
+  "sort_name": "salamander wind",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "salamander",
+    "name": "Salamander"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "24 (m)",
+      "value": 24,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "10* (+7)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 7,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d8 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d8 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 2d3, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Salamanders are large, lizard-like elemental creatures. They arrive through the conjuring of nature forces by high-level Magic-Users. Due to their highly magical nature, they cannot be harmed by non-magical weapons.",
+    "Wind Salamanders come from the Element of Air. A wind salamander looks like a giant winged lizard, similar to a dragon but more sleek. It is nearly transparent, making them hard to spot and surprising on 1-4 on 1d6.",
+    "A wind salamander is constantly surrounded by strong winds, and all creatures within 20 feet must save vs. Petrify or be pushed 1d6×10 feet away. Those who succeed at this saving throw are reduced to half movement. This powerful wind deflects missile weapons in a fashion nearly identical to the spell protection from normal missiles.",
+    "Wind salamanders are intelligent and can speak the language of the Element of Air, and many will also know Elvish, Common, or Dragon."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Salamander, Wind*",
+    "variant_label": null,
+    "page": 65,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Salamander, Wind*"
+    ],
+    "duplicated_in": []
+  }
+}

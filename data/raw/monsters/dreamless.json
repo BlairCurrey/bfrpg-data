@@ -1,0 +1,104 @@
+{
+  "id": "dreamless",
+  "name": "Dreamless",
+  "sort_name": "dreamless",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13 (m)",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Dreamless appears as an indefinite humanoid shade, pale blue in color. It stalks the wilderness at night, targeting weary travelers and novice adventurers.",
+    "It attacks by touching its opponents; those touched by a dreamless must save vs. Spells or be unable to sleep until the effect is dispelled with a casting of remove curse.",
+    "Being unable to sleep does not cause immediate detriment. Spell-casters may still memorize their spells, though it takes twice the normal time, and others are unaffected. That is for the first day; after that a d20 must be rolled everyday, with the character’s Constitution bonus added and the number of days they have been awake subtracted, with a 1 or less indicating that the character has gone insane due to the sleep deprivation. Such a character may be cured with a casting of remove fear, but in the interim he or she may try and take their own life."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dreamless*",
+    "variant_label": null,
+    "page": 26,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dreamless"
+    ],
+    "duplicated_in": []
+  }
+}

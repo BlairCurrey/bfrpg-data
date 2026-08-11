@@ -1,0 +1,121 @@
+{
+  "id": "boggart",
+  "name": "Boggart",
+  "sort_name": "boggart",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 1",
+      "class_name": "Magic-User",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "What a Boggart's true form is none can say, but given the marks they leave on the bodies of its victims, one can be reasonably sure that it is clawed. A boggart does not appear to truly understand language, but it is capable of imitating a wide range of sounds, including speech. It feeds on fear, especially from a creature about to be slain.",
+    "A boggart prefers not to attack with its claws until it absolutely has to; instead it will use its inherent magical abilities. A boggart has a passive form of telepathy so it knows the greatest fear of any opposing creature. The boggart then projects an illusory image of the feared item over itself. Creatures of 1 HD or less that view such an image must save vs. Death Ray or die of fright. Should this fail, the boggart will resort to its claws. While it relishes the sound of screaming, the boggart finds laughter unbearable and must check morale if it hears the sounds of genuine mirth.",
+    "In all other respects the illusion of a boggart functions like the spell phantasmal force. Although intelligent, a boggart is not affected by charm or sleep spells, nor illusions of any kind."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Boggart",
+    "variant_label": null,
+    "page": 12,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Boggart"
+    ],
+    "duplicated_in": []
+  }
+}

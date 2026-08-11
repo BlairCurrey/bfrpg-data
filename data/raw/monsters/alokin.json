@@ -1,0 +1,114 @@
+{
+  "id": "alokin",
+  "name": "Alokin",
+  "sort_name": "alokin",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 fist or beam weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "fist or beam weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d3 fist, 1d8 beam weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 3
+          },
+          "label": "fist, 1d8 beam weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "90' (30')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 90.0,
+          "encounter_feet": 30.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "An Alokin is an alien creature that stands about 4 feet tall and has rubbery reddish skin. Its thick skin helps absorb blows, which gives it a natural armor class of 13. It prefers to use a beam weapon that does 1d8 points of damage. If captured, this weapon may be used by player characters, but with a -2 penalty to a ranged attack roll. The captured weapon will have 2d6 charges remaining.",
+    "An alokin has the ability to stretch one of its arms to a length of 10 feet; this counts as its movement action for that round. It grants a +2 bonus to hit on a single melee attack the first time it uses this ability during an encounter."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Alokin",
+    "variant_label": null,
+    "page": 3,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Alokin"
+    ],
+    "duplicated_in": []
+  }
+}

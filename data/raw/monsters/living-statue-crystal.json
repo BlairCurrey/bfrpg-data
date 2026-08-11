@@ -1,0 +1,125 @@
+{
+  "id": "living-statue-crystal",
+  "name": "Living Statue, Crystal",
+  "sort_name": "living statue crystal",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "living-statue",
+    "name": "Living Statue"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 fists",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "fists"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "Living statues are magically animated. They are true automatons, unlike golems, which are animated by elemental spirits. While this means that living statues have no chance of going “berserk,” it also means that they may only perform simple programmed activities. They may not be commanded in any meaningful fashion. They make very effective guards for tombs, treasure rooms, and similar places.",
+    "Living statues can be crafted to resemble any sort of living creature, but most commonly are made to look like humans or demi-humans.",
+    "Crystal living statues have no particular special powers, unlike those made of iron or stone."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Living Statue, Crystal",
+    "variant_label": null,
+    "page": 100,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Living Statue, Crystal"
+    ],
+    "duplicated_in": []
+  }
+}

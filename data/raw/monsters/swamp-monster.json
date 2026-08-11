@@ -1,0 +1,119 @@
+{
+  "id": "swamp-monster",
+  "name": "Swamp Monster",
+  "sort_name": "swamp monster",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 strikes",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "strikes"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d8, Lair 4d8",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 8
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "L",
+      "types": [
+        "L"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A Swamp Monster is a humanoid creature that stands around 7 feet tall. Moss, vines, and other small vegetation grow all over a swamp monster’s body, giving its skin a greenish hue as it ages; when a swamp monster is born its skin is a dull blue color. Due to its natural camouflage, in swamps, marshes, and bogs swamp monsters surprise on a roll of 1-4 on a d6. Anyone encountering a swamp monster will flee immediately unless a save vs. Petrify is made; those surprised attempt the save at a -5. A swamp monster dares not stray from its habitat, as it believes that the sticky ground holds it down.",
+    "A swamp monster is a semi-intelligent being and lives in a small mud hut it builds; these require a secret door check to find. All treasure recovered from a swamp monster will be covered in mud; it will take 4 turns to find all the treasure in a swamp monster village. There are normally 4 swamp monsters living in a single hut. Creatures that stray into a swamp monster's hut must make a save vs. Death Ray or be stuck in the mud until a successful save is made on a successive round."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Swamp Monster",
+    "variant_label": null,
+    "page": 73,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Swamp Monster"
+    ],
+    "duplicated_in": []
+  }
+}

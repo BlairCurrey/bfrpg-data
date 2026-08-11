@@ -1,0 +1,112 @@
+{
+  "id": "ape-orangutan",
+  "name": "Ape, Orangutan",
+  "sort_name": "ape orangutan",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2 or 3",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "or 3"
+    },
+    "attacks": {
+      "raw": "1 maul",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "maul"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or 1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or 1d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6 or 1-2",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "2d6 or 1-2"
+    },
+    "save_as": {
+      "raw": "Fighter: 2 or 3",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": "or 3"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75 or 145",
+      "value": 75,
+      "note": "or 145"
+    }
+  },
+  "description": [
+    "Orangutans are usually heavier than humans (averaging 225 to 250 pounds or so) and stronger. The statistics for a 2 HD individual represent adult females or younger males, while the 3 HD statistics are for larger mature males; there will usually only be one such in a group of orangutans.",
+    "Orangutans are shy creatures and would generally prefer to be left alone, but they are physically powerful and may be very dangerous if cornered or provoked."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ape, Orangutan",
+    "variant_label": null,
+    "page": 7,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ape, Orangutan",
+      "Orangutan (Ape)"
+    ],
+    "duplicated_in": []
+  }
+}

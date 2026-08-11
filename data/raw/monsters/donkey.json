@@ -1,0 +1,119 @@
+{
+  "id": "donkey",
+  "name": "Donkey",
+  "sort_name": "donkey",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "beasts-of-burden",
+    "name": "Beasts of Burden"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d4",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "For convenience, animals commonly used to carry loads and/or characters are listed here together. Such creatures obviously have no treasure.",
+    "Camels are known for their ability to travel long distances without food or water. The statistics presented here are for the dromedary, or one-humped camel, which thrives in warm deserts. A dromedary stands about 7 feet tall at the shoulder, with its hump rising 1 foot higher. The two-humped, or Bactrian, camel is suited to cooler, rocky areas. It is stockier, slower (speed given in brackets), and tougher than the dromedary. A light load for a camel is up to 400 pounds; a heavy load, up to 800 pounds.",
+    "Donkeys are long-eared, horselike creatures. They are surefooted and sturdy, and can be taken into dungeons or caverns. The statistics presented here could also describe burros. A light load for a donkey is up to 70 pounds; a heavy load, up to 140 pounds.",
+    "Draft Horses include large breeds of working horses such as Clydesdales. These animals are usually ready for heavy work by age three. A light load for a draft horse is up to 350 pounds; a heavy load, up to 700 pounds.",
+    "Riding Horses include smaller breeds of working horses such as quarter horses and Arabians as well as wild horses. These animals are usually ready for useful work by age two. Riding horses cannot fight while a rider is mounted. A light load for a riding horse is up to 250 pounds; a heavy load, up to 500 pounds.",
+    "War Horses are trained and bred for strength and aggression. They usually are not ready for warfare before age three. A light load for a warhorse is up to 350 pounds; a heavy load, up to 700 pounds.",
+    "Mules are sterile crossbreeds of donkeys and horses. They can be taken into dungeons or caverns. A mule is similar to a riding horse, but slightly stronger and more agile. A light load for a mule is up to 300 pounds; a heavy load, up to 600 pounds.",
+    "A Pony is a small horse, under 5 feet tall at the shoulder. Ponies are otherwise similar to riding horses and cannot fight while carrying a rider. Ponies can be trained for war, and the morale in parentheses above is for a war pony; this does not allow them to fight while carrying a rider. A light load for a pony is up to 275 pounds; a heavy load, up to 550 pounds.",
+    "Monster Descriptions"
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Beasts of Burden",
+    "variant_label": "Donkey",
+    "page": 55,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Donkey"
+    ],
+    "duplicated_in": []
+  }
+}

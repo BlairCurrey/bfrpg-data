@@ -1,0 +1,117 @@
+{
+  "id": "phoenix",
+  "name": "Phoenix",
+  "sort_name": "phoenix",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 (m)",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "9**",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 2d6 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 2d6 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Fly 90'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 90.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "A Phoenix is a huge, magnificent scarlet-plumed magical bird of surprising intelligence. An adult has a wingspan of over 25 feet and a body about 10 feet long from beak to tail, not counting a few long reeves like those of a pheasant, and weighs just under a 2,000 pounds. A phoenix can telepathically communicate with nearly any other intelligent creature.",
+    "A phoenix can only be harmed by magical weapons, and is immune to any hold or charm magic, as well as all fire damage (both mundane and magical). A phoenix is a powerful ally to the forces of good, and is sometimes said to be a spirit of rebirth and renewal.",
+    "When threatened, a phoenix cloaks itself in flames which deal 3d6 points of damage to any creature within 10 feet each round. Undead creatures and infernals suffer double damage from the flames of a phoenix due to its celestial nature.",
+    "When a phoenix dies, its body vanishes in a burst of flame equivalent to a fireball spell dealing 9d6 points of damage; a normal saving throw vs. Spells is allowed for half damage, but note that this effect also deals double damage to undead and infernals. After this explosion a single egg will be found in the ashes, and in 2d12 hours a new phoenix will hatch from this egg. No power short of a wish can prevent the phoenix's rebirth.",
+    "A phoenix will occasionally grant a tail feather as a gift to those who aid it. This feather can be brewed into a potion with the combined effect of the raise dead and heal spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Phoenix*",
+    "variant_label": null,
+    "page": 61,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Phoenix"
+    ],
+    "duplicated_in": []
+  }
+}

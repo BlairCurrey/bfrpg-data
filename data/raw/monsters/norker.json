@@ -1,0 +1,121 @@
+{
+  "id": "norker",
+  "name": "Norker",
+  "sort_name": "norker",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+2",
+      "value": 1,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon + 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon, 1d4 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon, 1d4 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 4d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, R each; D, K in lair",
+      "types": null,
+      "note": "Q, R each; D, K in lair"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Norkers are fully subterranean members of the goblin races. A norker most closely resembles a hobgoblin but tends towards a more primitive demeanor. Each has long protruding fangs which sets it apart from its hobgoblin kin. A norker is hairless with tough leathery skin. It does not normally utilize armor or even clothing, wearing a belt with a loincloth at most. When using a small- or medium-sized melee weapon, a norker may also bite for 1d4 damage with its long fangs. It has Darkvision with a 90 feet range.",
+    "One out of every five norkers will be a warrior of 3+6 HD (145 XP) and even tougher skin (AC 15). Regular norkers gain a +1 bonus to their morale if they are led by a warrior. In norker lairs, one out of every ten will be a chieftain of 5+10 HD (360 XP) with AC 16 and a +1 bonus to damage due to strength."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Norker",
+    "variant_label": null,
+    "page": 57,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Norker"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "bruhl",
+  "name": "Bruhl",
+  "sort_name": "bruhl",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (11)",
+      "value": 14,
+      "range": null,
+      "unarmored": 11,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 3d6, Lair 10d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": {
+        "n": 10,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, R each; D in lair",
+      "types": null,
+      "note": "Q, R each; D in lair"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bruhl appears to be a feral proto-human similar to a Neanderthal (caveman), but slightly smaller and more simian-like. Despite its appearance, a bruhl is intelligent, wielding weaponry, wearing skins and leathers for clothing or armor, and even has an occasional shaman or witch doctor amongst its population. However, its tribal society is brutal and destructive, and bruhls nearly universally seek to subjugate other races to keep them as slaves.",
+    "A bruhl has Darkvision with a 60 feet range. It suffers a penalty of -1 on attack rolls in bright sunlight or within the radius of a light spell. Bruhl speak their own rough and simple language, but many also speak Common to some degree. A bruhl is densely-muscled, receiving a +1 bonus to hit and damage due to strength.",
+    "One out of every eight bruhl will be a warrior of 2 Hit Dice (75 XP). Regular bruhl gain a +1 bonus to their morale if they are led by such a warrior. In bruhl lairs, one out of every twelve will be a sub-chief of 4 Hit Dice (240 XP) with better armor and equipment, AC 15 (11), 20’ movement, and a +2 bonus to damage due to strength. In lairs of 30 or more, there will be a bruhl chieftain of 6 Hit Dice (500 XP), with an AC of 16 (11), 20’ movement, and a +3 bonus to damage. In the lair, bruhl never fail a morale check as long as the bruhl chieftain is alive. In addition, a lair has a chance equal to 1-2 on 1d6 of a shaman being present. A shaman is equivalent to a warrior bruhl statistically, but has Cleric abilities at level 1d4+1. In a similar fashion, there is a chance equal to 1 on 1d6 that a witch doctor is present, having Magic-User abilities at level 1d4."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bruhl",
+    "variant_label": null,
+    "page": 14,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bruhl"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "giant-frost",
+  "name": "Giant, Frost",
+  "sort_name": "giant frost",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 (13)",
+      "value": 17,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10+1* (+9)",
+      "value": 10,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 giant weapon or 1 thrown rock",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "4d6 or 3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 4,
+            "sides": 6
+          },
+          "label": "or 3d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Unarmored 40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Wild 1d4, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E plus 1d10x1000 gp",
+      "types": null,
+      "note": "E plus 1d10x1000 gp"
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Frost giants have pale, almost white skin. A frost giant’s hair can be light blue or dirty yellow, and its eyes usually match its hair color. Frost giants dress in skins and pelts, along with any jewelry they own. Frost giant warriors add chain shirts and metal helmets decorated with horns or feathers.",
+    "An adult male is about 15 feet tall and weighs about 2,800 pounds. Females are slightly shorter and lighter, but otherwise identical with males. Frost giants can live to be 250 years old.",
+    "Frost giants are, first and foremost, cunning. They dislike the smaller races as much as any giant, but rather than attacking outright they will try to use their advantages to convince those weaker than them to submit. If faced with a stronger force, frost giants will parley or withdraw if possible, attacking only if victory seems assured.",
+    "A frost giant can throw large stones up to 200' for 3d6 damage. Frost giants are immune to all ice or cold-based attacks."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Giant, Frost",
+    "variant_label": null,
+    "page": 85,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Giant, Frost"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "giant-stone",
+  "name": "Giant, Stone",
+  "sort_name": "giant stone",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 (15)",
+      "value": 17,
+      "range": null,
+      "unarmored": 15,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9 (+8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 8,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 stone club or 1 thrown rock",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6 or 3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": "or 3d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Wild 1d6, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E plus 1d8x1000 gp",
+      "types": null,
+      "note": "E plus 1d8x1000 gp"
+    },
+    "xp": {
+      "raw": "1,075",
+      "value": 1075,
+      "note": null
+    }
+  },
+  "description": [
+    "Stone giants prefer thick leather garments, dyed in shades of brown and gray to match the stone around them. Adults are about 12 feet tall and weigh about 1,500 pounds. Stone giants can live to be 800 years old.",
+    "A stone giant can throw large stones up to 300' for 3d6 damage.",
+    "Stone giants are reclusive, but they will defend their territory (typically in rocky mountainous terrain) against any who trespass therein."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Giant, Stone",
+    "variant_label": null,
+    "page": 86,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Giant, Stone"
+    ],
+    "duplicated_in": []
+  }
+}

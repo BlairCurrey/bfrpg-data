@@ -1,0 +1,115 @@
+{
+  "id": "chupacabra",
+  "name": "Chupacabra",
+  "sort_name": "chupacabra",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Hop 30'",
+      "modes": [
+        {
+          "type": "hop",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "3d6 (with Cheiropterans), Wild 1d2",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": null,
+      "note": "3d6 (with Cheiropterans)"
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "A Chupacabra is a nocturnal reptile with a row of spines running down its back. It moves by hopping like a kangaroo. Its eyes glow red and its screech is awful to hear.",
+    "A chupacabra is feared in farming communities because it kills far more livestock than it needs to eat. It particularly likes the taste of goat.",
+    "Owing to a chubacabra's excellent sense of smell, cheiropterans train and use them as hounds."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Chupacabra",
+    "variant_label": null,
+    "page": 16,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Chupacabra"
+    ],
+    "duplicated_in": []
+  }
+}

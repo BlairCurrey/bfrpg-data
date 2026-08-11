@@ -1,0 +1,125 @@
+{
+  "id": "deep-one-hybrid",
+  "name": "Deep One, Hybrid",
+  "sort_name": "deep one hybrid",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1+1",
+      "value": 1,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or by weapon",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2 claw, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": "claw, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Swim 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Lair 4d8",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Hybrid Deep One starts off life as a normal member of its humanoid parent's race. In fact, in the beginning it is completely unaware of its connection to the dwellers of the deep. Over time the hybrid slowly transforms into a true deep one as it takes on traits such as glassy unblinking eyes, small or a complete lack of ears, webbing between fingers and toes, or folds along its neck that eventually become gills. As the traits develop the hybrid individual becomes reclusive and of an increasingly alien mindset. The full transformation takes a variable amount time, though not usually completing before the individual becomes middle-aged. When the traits become too obvious to conceal the hybrid departs society to join with the deep ones.",
+    "While still within its humanoid community, a hybrid deep one will continue with a traditional trade or profession while operating in secret cults with dark rituals, furthering the sect's vile goals. It is possible that such a hybrid has class-based abilities; as such, the individual may have substantially different stats than those listed above, which represent a basic mid-point in the hybrid's transformation."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Deep One, Hybrid",
+    "variant_label": null,
+    "page": 21,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Deep One, Hybrid"
+    ],
+    "duplicated_in": []
+  }
+}

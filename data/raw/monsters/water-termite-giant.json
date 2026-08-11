@@ -1,0 +1,110 @@
+{
+  "id": "water-termite-giant",
+  "name": "Water Termite, Giant",
+  "sort_name": "water termite giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1 to 4",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 spray",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "spray"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Stun",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "Swim 30'",
+      "modes": [
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 to 4 (as Hit Dice)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": true,
+      "note": "to 4"
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25 - 240",
+      "value": 25,
+      "note": "- 240"
+    }
+  },
+  "description": [
+    "Giant water termites vary from 1' to 5' in length. They attack using a noxious spray with a range of 5' which stuns the target for a full turn on a hit; a save vs. Poison is allowed to avoid the effect. A stunned character can neither move nor take action for the remainder of the current round and all of the next one.",
+    "However, the primary concern regarding these monsters is the damage they can do to boats and ships. Each creature can do 2d4 points of damage to a ship's hull per round (no roll required) for a number of rounds equal to 1d4 plus the creature's hit dice total; after this time, the monster is full. They eat noisily.",
+    "These creatures are found in fresh and salt water as well as in swamps. The freshwater variety tend to be smaller, 1-2 hit dice, the saltwater variety 3-4 hit dice, and those found in swamps range from 2-3 hit dice."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Water Termite, Giant",
+    "variant_label": null,
+    "page": 125,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Water Termite, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

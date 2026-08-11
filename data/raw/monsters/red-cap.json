@@ -1,0 +1,110 @@
+{
+  "id": "red-cap",
+  "name": "Red Cap",
+  "sort_name": "red cap",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (14)",
+      "value": 14,
+      "range": null,
+      "unarmored": 14,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Thief: 6",
+      "class_name": "Thief",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Red Cap is a murderous fey that preys upon travelers seeking refuge in ruins or abandoned castles. Distantly related to both goblins and fairies, it appears as a small ugly man with unkempt hair, red eyes, and wickedly crooked teeth. A red cap wears small iron shoes and a blood-red hat upon its head; its shoes magically enhance its speed, so that if somehow removed the red cap's movement rate is halved. These shoes are useless to anyone other than a red cap. A red cap prefers to attack only helpless targets, usually with a knife or other bladed weapon that will spill blood.",
+    "Within its lair a red cap has the abilities of a 6th-level Thief, including the sneak attack ability. Outside its lair a red cap's Thief abilities are only 3rd level.",
+    "A red cap can cast sleep once daily, which it uses to incapacitate those it intends to murder. When hard pressed, it will flee and hide, counting on its speed to evade any pursuers.",
+    "The hat of a red cap must be soaked in blood regularly, lest the being wither and fade away. This hat, even if inert for years, can summon a red cap if soaked in blood anew. Only total destruction of the hat guarantees a true end."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Red Cap",
+    "variant_label": null,
+    "page": 61,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Red Cap"
+    ],
+    "duplicated_in": []
+  }
+}

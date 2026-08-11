@@ -1,0 +1,115 @@
+{
+  "id": "plague-hound",
+  "name": "Plague Hound",
+  "sort_name": "plague hound",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 + paralysis",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "+ paralysis"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8, Wild 2d8, Lair 3d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 2,
+        "sides": 8
+      },
+      "lair": {
+        "n": 3,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "A Plague Hound is an undead canine with an infliction similar to a ghoul or ghast. It appears as a ravenous beast with patches of fur or skin sloughing off.",
+    "Those bitten by a plague hound must save vs. Paralyze or be paralyzed for 2d8 turns; elves are immune to this effect. The plague hound's bite also carries the ghoul fever affliction, but it is even more virulent. Each bite has a 10% cumulative chance of infecting the victim with ghoul fever (roll once per bitten character, after the encounter is over, at 10% per each bite; for example, a character bitten three times has a 30% likelihood of being infected). If afflicted, the victim must save vs. Death Ray (at a penalty of -4) or die within a day, only to rise at the next sunset as a ghoul. Any dog or wolf will return as a plague hound. A plague hound can be Turned by a Cleric (as a wight) and it shares the common undead traits of immunity to sleep, charm, and hold spells."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Plague Hound",
+    "variant_label": null,
+    "page": 57,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Plague Hound"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "scarecrow-living-normal",
+  "name": "Scarecrow, Living (Normal)",
+  "sort_name": "scarecrow living normal",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "scarecrow-living",
+    "name": "Scarecrow, Living"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4 + 2* (+5)",
+      "value": 4,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 5,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 slam or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6+1 slam, by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6,
+            "mod": 1
+          },
+          "label": "slam, by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "Living Scarecrows are mindless and less sophisticated constructs. Commonly called harvest golems, they are created from a wooden frame with some old worn clothing, stuffed with hay, and topped with a carved pumpkin for a head. It is commonly seen in the fields during the harvest.",
+    "While most are unarmed, some living scarecrows are equipped with a threshing flail (treat as a mace), a pitchfork (treat as spear), or a harvesting scythe (treat as a pole arm). These farming tools are listed with stats as weapons in the Basic Fantasy Equipment Emporium. A normal living scarecrow has a +1 bonus to both attack and damage rolls in melee combat due to its magical strength. The living scarecrow also has Darkvision out to 60 feet and is immune to fear.",
+    "Unlike other golems, living scarecrows are not immune to mundane forms of attack and only has 25% resistance to magic spells. In addition, due to the materials in their construction the living scarecrow is weak against fire, taking 1 extra point per die of damage from fire attacks and suffers a -2 penalty to saves against fire-based attacks. It also has a -1 penalty to initiative rolls.",
+    "Small Living Scarecrows are just like their bigger cousins, but are about the size of a Halfling or a Human child."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Scarecrow, Living",
+    "variant_label": "Normal",
+    "page": 66,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Scarecrow, Living (Normal)"
+    ],
+    "duplicated_in": []
+  }
+}

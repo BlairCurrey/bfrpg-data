@@ -1,0 +1,112 @@
+{
+  "id": "elemental-cold-staff",
+  "name": "Elemental, Cold (Staff)",
+  "sort_name": "elemental cold staff",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "elemental",
+    "name": "Elemental"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18 ‡",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or stomp + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "-- special --",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "-- special --"
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "-- 10 --",
+      "value": null,
+      "note": "-- 10 --"
+    },
+    "treasure_type": {
+      "raw": "-- None --",
+      "types": null,
+      "note": "-- None --"
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "Elementals are incarnations of the elements that compose existence.",
+    "It is possible to summon an elemental by one of three means: By the use of a staff, or of a device, or by casting a spell. For each elemental type, separate statistics are provided for each of these three categories.",
+    "Due to their highly magical nature, elementals cannot be harmed by non-magical weapons.",
+    "The Core Rules present elementals conforming to the classical elements of European tradition (air, earth, fire, and water). Asian traditions present a different group: fire, earth, metal, water, and wood. Metal and wood elementals are presented below, completing this set (when added to the fire, earth, and water elementals found in the Core Rules). Additionally, cold and lightning elementals are provided for those who wish to be less traditional. As always, the Game Master decides what sort of monsters appear in his or her world.",
+    "A Cold Elemental resembles a crude, headless ice statue with long, sharp icicles in place of hands. A cold elemental takes double damage from fire attacks. It deals an additional 1d8 points of damage against creatures that are hot or flaming in nature, as well as creatures made of liquids or oozes. A cold elemental's body is so bitterly cold that creatures within 5 feet take 1d6 points of damage automatically, unless they are immune to the effects of cold. Any liquids the cold elemental touches immediately freezes solid. A cold elemental cannot enter places where the temperature is above 50 degrees Fahrenheit."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Elemental, Cold*",
+    "variant_label": "Staff",
+    "page": 29,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Elemental, Cold (Staff)"
+    ],
+    "duplicated_in": []
+  }
+}

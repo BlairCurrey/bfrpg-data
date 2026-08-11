@@ -1,0 +1,105 @@
+{
+  "id": "great-orb-of-eyes",
+  "name": "Great Orb of Eyes",
+  "sort_name": "great orb of eyes",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12* (AB +10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "1d4 rays or spell-like ability",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "By ray or spell",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 30'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1 Wild, 1 Lair",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "1 Wild; 1 Lair"
+    },
+    "save_as": {
+      "raw": "Magic-User: 12",
+      "class_name": "Magic-User",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,975",
+      "value": 1975,
+      "note": null
+    }
+  },
+  "description": [
+    "A Great Orb of Eyes is a living mass of pulsing and ever-moving eyes. It is highly intelligent but is unable to communicate vocally. A great orb of eyes can see in all directions, making it nearly impossible to surprise. It has Darkvision out to 120 feet, and with concentration may detect magic or detect invisible (see below). In combat a great orb of eyes usually levitates high, trying to avoid melee combat. From this vantage, it fires its eye rays, preferring to cause fear, hold, or charm as many foes as possible. Each round it fires 1d4 rays, each at a different target. If the die roll is greater than the number of possible targets, the extra rays are lost. The GM may roll to determine which rays fires or choose those with the most destructive effect(s).",
+    "Great Orb of Eyes Rays",
+    "1. Death: target must save vs. Death Ray or die.",
+    "2. Draining: target takes 3d6 points of damage. He or she may save vs. Spells for half damage. The great orb of eyes heals half that many hit points.",
+    "3. Fear: target is affected by cause fear (reversed remove fear) spell, as cast by a 12th-level Cleric.",
+    "4. Charm: target is affected by charm monster spell, as cast by a 12th-level Magic-user.",
+    "5. Hold: target is affected by hold monster spell, as cast by a 12th-level Magic-user.",
+    "6. Blinding: target is affected by cause blindness (reversed remove blindness) spell, as cast by a 12th-level Cleric.",
+    "A great orb of eyes rarely ever uses its death ray unless its very life depends on it, instead preferring to drain foes for sustenance. A great orb of eyes can also cast telekinesis three times per day (as a 12th-level caster). Charmed individuals become slaves, providing any necessary manual labor, and a great orb of eyes can communicate telepathically with any such charmed being. When their usefulness fades, these slaves are drained for sustenance."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Great Orb of Eyes",
+    "variant_label": null,
+    "page": 34,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Great Orb of Eyes"
+    ],
+    "duplicated_in": []
+  }
+}

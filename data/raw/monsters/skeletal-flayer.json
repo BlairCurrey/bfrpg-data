@@ -1,0 +1,115 @@
+{
+  "id": "skeletal-flayer",
+  "name": "Skeletal Flayer",
+  "sort_name": "skeletal flayer",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 whip, 1 blade",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + 2 whip, 1d6 blade",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6,
+            "mod": 2
+          },
+          "label": "whip, 1d6 blade"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6, Lair 3d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 3,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "A",
+      "types": [
+        "A"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "The Skeletal Flayer appears to be a regular skeleton with its forearms and hands replaced with a long whip and a steel curved blade. A skeletal flayer is disturbingly unique in its method of attack; attempting to flay the skin off its victim during combat, using the blade and whip to brutal and grisly effect. If successful a skeletal flayer will proceed to wear the victim’s skin as a grotesque mockery of life, and is often mistaken for a zombie as a result of the skin’s progressive decomposing.",
+    "A skeletal flayer that has not recently killed and skinned a victim is mechanically similar to a regular skeleton, but when wearing the skin of a humanoid of roughly the same size it gains the following benefits: +2 to all damage, half damage from both bladed and blunt weapons, and a 10 foot movement bonus. As a skeleton it can be Turned as a regular skeleton; if wearing skin it can be Turned as a zombie."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Skeletal Flayer",
+    "variant_label": null,
+    "page": 69,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Skeletal Flayer"
+    ],
+    "duplicated_in": []
+  }
+}

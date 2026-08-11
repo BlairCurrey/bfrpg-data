@@ -1,0 +1,107 @@
+{
+  "id": "the-quizmaster",
+  "name": "The Quizmaster",
+  "sort_name": "the quizmaster",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "Special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,300",
+      "value": 1300,
+      "note": null
+    }
+  },
+  "description": [
+    "The Quizmaster was created by the human wizard White in an attempt to get students to remember answers to questions. The quizmaster killed White after he failed to answer the questions given to him. The quizmaster is a slender humanoid with pale skin and stands almost 10 feet tall. It wears a gray suit at all times. The quizmaster can be found wandering the wilderness.",
+    "When the quizmaster is within 50 feet all intelligent living creatures must make a save vs. Paralysis (modified by Wisdom bonus or penalty, if any) or be unable to move and too afraid to speak unless answering questions. A new save is made every 5 rounds. Any creature which makes the save is free to move about, but a second saving throw is needed in order to speak freely.",
+    "The quizmaster will approach creatures and in a deep slow voice will ask up to 1d6 difficult questions; if a question is not answered within 1d4 rounds, the quizmaster will attack the questioned creature until the question is correctly answered or the questioned creature is dead. An incorrect answer will provoke an immediate psychic attack that cannot be avoided doing 2d8 points of damage. If the questioned creature tries to run away, the quizmaster will pursue it until the questions are answered or the creature is dead."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "The Quizmaster",
+    "variant_label": null,
+    "page": 62,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "The Quizmaster"
+    ],
+    "duplicated_in": []
+  }
+}

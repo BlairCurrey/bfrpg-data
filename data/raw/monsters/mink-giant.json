@@ -1,0 +1,124 @@
+{
+  "id": "mink-giant",
+  "name": "Mink, Giant",
+  "sort_name": "mink giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "mink",
+    "name": "Mink (and Giant Mink)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4+4",
+      "value": 4,
+      "modifier": 4,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Swim 50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None*",
+      "types": null,
+      "note": "None*"
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "A Mink is a common name for an alert semi-aquatic carnivorous mammal of the mustelidae family. A mink falls somewhere between basically land-dwelling weasels and the even more aquatic otters. The furs of a mink are highly prized for its use in clothing. A mink uses quick darting attacks (+1 initiative), scoring vicious bites. Once a mink bites it can choose to hold on, causing automatic damage each round.",
+    "The Giant Mink is more commonly found in areas where other prehistoric (ice-age) creatures are found but otherwise conforms to typical mink behavior, being only larger and more dangerous.",
+    "* Minks and their giant kin have valuable furs which keeps their numbers down in regions near settlements."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Mink (and Giant Mink)",
+    "variant_label": "Giant Mink",
+    "page": 54,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Mink, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

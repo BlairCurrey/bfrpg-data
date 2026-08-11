@@ -1,0 +1,112 @@
+{
+  "id": "gold-slime",
+  "name": "Gold Slime",
+  "sort_name": "gold slime",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 dissolve",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "dissolve"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "3d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Special",
+      "types": null,
+      "note": "Special"
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Gold Slime is an oozing blob of gelatinous golden slime, about 3 feet in diameter, which lives by devouring gold. It can sense the presence and general direction of any gold within a mile of itself.",
+    "A gold slime will attack anyone carrying gold and will attempt to envelope their limbs, dissolving the victim with a strong acid. Once it neutralizes the victim, the gold slime will devour any gold the victim had.",
+    "While a gold slime does not carry any treasure, all of the gold it has devoured is still present, dissolved in the slime’s body. This gold can be extracted by boiling off the slime, which can be done over a hot fire. The amount of gold is left up to the GM, but should include any gold that the party knows to have been dissolved."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Gold Slime",
+    "variant_label": null,
+    "page": 38,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Gold Slime"
+    ],
+    "duplicated_in": []
+  }
+}

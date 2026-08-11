@@ -1,0 +1,268 @@
+{
+  "id": "dracomander-flame",
+  "name": "Dracomander, Flame",
+  "sort_name": "dracomander flame",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "dracomander",
+    "name": "Dracomander"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "19 (m)",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "8**",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or breath, 2 claws, 1 tail + heat",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 bite, 8d8 breath, 1d6 claw, 1d6 tail, 1d8 per round heat",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "bite, 8d8 breath, 1d6 claw, 1d6 tail, 1d8 per round heat"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 80' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1, Lair 1d4",
+      "dungeon": 1,
+      "wild": 1,
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8 (as Hit Dice)",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": true,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,015",
+      "value": 1015,
+      "note": null
+    }
+  },
+  "description": [
+    "Dracomanders are weird monsters combining features of dragons and salamanders. They conform to the rules provided for true dragons in most cases (i.e. they have a breath weapon, age categories, may or may not speak, may or may not cast spells, and so on); exceptions will be noted below. Despite its dragon-like appearance, a dracomander also possesses the elemental powers of salamanders, in particular their area effect damage and resistance to non-magical weapons.",
+    "In general, a dracomander will resemble the \"normal\" salamander of the same type with the addition of dragon wings. It is not known whether dracomanders are actually natural creatures from the Elemental Planes, or if they are in fact the result of magical hybridization.",
+    "Dracomanders are known to associate with normal salamanders of the same sort, though they will not generally share lairs with them due to greed (i.e. allowing another intelligent monster in the lair is risking the theft of some of the dracomander's treasure). Likewise, dracomanders are known to hate both salamanders and dracomanders of other types.",
+    "A Flame Dracomander looks like a giant snake more than 12' long, with a dragon-like head and wings and lizard forelimbs. Its scales are all the colors of flame: red, orange, and yellow. A flame dracomander is flaming hot, and all non-fire-resistant creatures within 20' of the monster suffer 1d8 points of damage per round from the heat. It is immune to damage from any fire or heat attack."
+  ],
+  "tables": [
+    {
+      "title": "Flame Dracomander Age Table",
+      "rows": [
+        [
+          "Age Category",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        [
+          "Hit Dice",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        [
+          "Attack Bonus",
+          "+5",
+          "+6",
+          "+7",
+          "+8",
+          "+8",
+          "+9",
+          "+9"
+        ],
+        [
+          "Breath Weapon",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)"
+        ],
+        [
+          "Length",
+          "-",
+          "40'",
+          "50'",
+          "60'",
+          "70'",
+          "80'",
+          "90'"
+        ],
+        [
+          "Width",
+          "-",
+          "15'",
+          "20'",
+          "25'",
+          "30'",
+          "35'",
+          "40'"
+        ],
+        [
+          "Chance/Talking",
+          "0%",
+          "25%",
+          "30%",
+          "35%",
+          "45%",
+          "60%",
+          "70%"
+        ],
+        [
+          "Spells by Level",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Level 1",
+          "-",
+          "1",
+          "2",
+          "3",
+          "4",
+          "4",
+          "4"
+        ],
+        [
+          "Level 2",
+          "-",
+          "-",
+          "1",
+          "1",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Level 3",
+          "-",
+          "-",
+          "-",
+          "-",
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "Claw",
+          "1d4",
+          "1d4",
+          "1d6",
+          "1d6",
+          "1d6",
+          "1d8",
+          "1d8"
+        ],
+        [
+          "Bite",
+          "2d4",
+          "2d4",
+          "2d6",
+          "2d6",
+          "2d6",
+          "2d8",
+          "2d8"
+        ],
+        [
+          "Tail",
+          "1d4",
+          "1d4",
+          "1d4",
+          "1d6",
+          "1d6",
+          "1d8",
+          "1d8"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dracomander, Flame*",
+    "variant_label": null,
+    "page": 23,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dracomander, Flame"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "fool-s-idol",
+  "name": "Fool’s Idol",
+  "sort_name": "fool s idol",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or 1 spray of coins",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 1d12 spray of coins",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 1d12 spray of coins"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Fool's Idol appears as a golden, grotesque humanoid statue, roughly 2 to 4 feet in height. They appear to be constructs of some kind, or perhaps relatives of the gargoyle; though golden in appearance, they are actually made of fool's gold (iron pyrite). Though small, a fool's idol is very strong, and has a pair of vicious claws with which it attacks. A fool's idol may, alternately, choose to grab and throw a shower of gold pieces (common in their \"natural\" habitat) at foes up to 40 feet away, doing significant damage due to their great strength.",
+    "A fool's idol can be found in large concentrations of gold; for example, a large treasure hoard. They are often kept in the hoards of dragons or other powerful monsters as guardians for the treasure."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Fool’s Idol",
+    "variant_label": null,
+    "page": 31,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Fool’s Idol"
+    ],
+    "duplicated_in": []
+  }
+}

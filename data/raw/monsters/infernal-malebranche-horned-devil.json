@@ -1,0 +1,111 @@
+{
+  "id": "infernal-malebranche-horned-devil",
+  "name": "Infernal, Malebranche (Horned Devil)",
+  "sort_name": "infernal malebranche horned devil",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "24 (m)",
+      "value": 24,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "5+5**",
+      "value": 5,
+      "modifier": 5,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tail, 1 weapon or spell",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 tail, by weapon, by spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "tail, by weapon, by spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 20’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Fly 20’"
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "450",
+      "value": 450,
+      "note": null
+    }
+  },
+  "description": [
+    "A Malebranche is a devil far larger than any man. Its skin is crimson or dark gray and is extremely thick and sturdy. It has a large set of horns on its head owing to its name. The horn tends to be used to rank hierarchy and not as an offensive weapon. A malebranche also has large bat-like wings which it can use to fly short or medium distances.",
+    "Most malebranche will be armed with a two-tined fork that causes 2d6 damage, although a minority of them will be armed with a barbed whip instead. The barbed whip only deals 1d4 damage but will also stun an opponent for the same amount of rounds (unless a save vs. Magic Wands is made). A stunned opponent cannot attack but can still defend him- or herself (no loss to AC). With either one of these weapons the malebranche will still make use of its very sharp tail. It deals 1d4 damage but also causes the struck opponent to lose 1 HP every following round unless a healing spell or potion is used.",
+    "As the malebranche is an infernal, it can only be hurt by magical weapons (+1 or better). It can also cast wall of fire and cause fear once per day."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Infernal, Malebranche (Horned Devil)*",
+    "variant_label": null,
+    "page": 48,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Infernal, Malebranche (Horned Devil)*",
+      "Malebranche (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

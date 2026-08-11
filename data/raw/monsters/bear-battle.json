@@ -1,0 +1,114 @@
+{
+  "id": "bear-battle",
+  "name": "Bear, Battle",
+  "sort_name": "bear battle",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws + hug or 2 spears",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4+1 claw, 2d8 hug, 1d6 spear",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4,
+            "mod": 1
+          },
+          "label": "claw, 2d8 hug, 1d6 spear"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4, Patrol 2d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": "Patrol 2d4"
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "A Battle Bear is a large bear covered in wiry black fur with smooth, hardened plates of bone covering vital areas. A pair of short spears are held by two additional stubby arms attached at its shoulders. It attacks by charging at a foe to skewer them on its spears before clawing and hugging, much like other bears. The hardened plates on its head cause it to be unable to effectively bite in combat.",
+    "A patrol of 2d4 battle bears may occasionally be found in areas of the forest with a high bear population, acting as guardians for other bear species."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Battle",
+    "variant_label": null,
+    "page": 7,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Battle"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "locathah",
+  "name": "Locathah",
+  "sort_name": "locathah",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 spear or 1 light crossbow",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or 1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or 1d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10' Swim 60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d20, Lair 3d10+70",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 20
+      },
+      "lair": {
+        "n": 3,
+        "sides": 10,
+        "mod": 70
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "Although humanoid in shape, a Locathah is more fish than man. The average locathah stands 5 feet tall and weighs 175 pounds. Females and males look very much alike, although the former can be recognized by the two ochre stripes marking its egg sacs. A locathah speaks its own language.",
+    "Any attack from a locathah usually begins with it loosing volleys of bolts from its unique crossbow; this special crossbow has a range of 60 feet underwater as well as normal ranges on the surface. If it manages to set up an ambush or other trap, it continues to employ its crossbow for as long as possible, otherwise wielding a spear. Although primarily used for fishing, this spear makes a formidable weapon. A locathah lacks teeth, claws, and other natural weapons, so it is not especially dangerous if unarmed; it will generally flee if caught unarmed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Locathah",
+    "variant_label": null,
+    "page": 47,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Locathah"
+    ],
+    "duplicated_in": []
+  }
+}

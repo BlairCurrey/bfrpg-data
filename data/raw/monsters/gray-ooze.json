@@ -1,0 +1,111 @@
+{
+  "id": "gray-ooze",
+  "name": "Gray Ooze",
+  "sort_name": "gray ooze",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 pseudopod",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "pseudopod"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "1'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 1.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "Gray oozes are amorphous creatures that live only to eat. They inhabit underground areas, scouring caverns, ruins, and dungeons in search of organic matter, living or dead. A gray ooze can grow to a diameter of up to 10 feet and a thickness of about 6 inches. A typical specimen weighs about 700 pounds.",
+    "A gray ooze secretes a digestive acid that quickly dissolves organic material and metal, but not stone. After a successful hit, the ooze will stick to the creature attacked, dealing 2d8 damage per round automatically. Normal (non-magical) armor or clothing dissolves and becomes useless immediately. A non-magical metal or wooden weapon that strikes a gray ooze also dissolves immediately. Magical weapons, armor, and clothing are allowed a saving throw (use the wearer's save vs. Death Ray, adding any magical “plus” value to the roll if applicable)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Gray Ooze",
+    "variant_label": null,
+    "page": 94,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Gray Ooze"
+    ],
+    "duplicated_in": []
+  }
+}

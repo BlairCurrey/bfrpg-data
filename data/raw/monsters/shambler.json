@@ -1,0 +1,124 @@
+{
+  "id": "shambler",
+  "name": "Shambler",
+  "sort_name": "shambler",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "13** (AB +10)",
+      "value": 13,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "2 slam + constrict",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6/2d6 + 4d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6,
+            "mod": 4
+          },
+          "label": "d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Swim 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 13",
+      "class_name": "Fighter",
+      "level": 13,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B, O",
+      "types": [
+        "B",
+        "O"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "2,395",
+      "value": 2395,
+      "note": null
+    }
+  },
+  "description": [
+    "A Shambler appears to be a heap of rotting vegetation. It is actually an intelligent, carnivorous plant with sensory organs located in its upper body. A shambler’s body has an 8 foot girth and is about 6 feet tall when the creature stands erect. It weighs about 3,800 pounds. It is typically encountered in temperate marshes or other warm wetlands, but it may also be found in other areas where rotting vegetation can accumulate in large quantities.",
+    "A shambler batters its opponents with two huge arm-like appendages. If a shambler hits with both slam attacks, it will automatically constrict for 4d6 points of damage on the next and subsequent rounds. Because it has only a plant's intelligence, it will fight to the death. It will constrict an opponent until it is dead before moving on to another foe.",
+    "A shambler takes no damage from electricity; any electrical attack against a shambler will heal 1d6 hp instead."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Shambler",
+    "variant_label": null,
+    "page": 65,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Shambler"
+    ],
+    "duplicated_in": []
+  }
+}

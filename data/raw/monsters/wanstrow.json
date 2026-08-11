@@ -1,0 +1,114 @@
+{
+  "id": "wanstrow",
+  "name": "Wanstrow",
+  "sort_name": "wanstrow",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 strikes",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "strikes"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "Wanstrows resemble tall and hideously-mutated orcs with a single eye. Wanstrows vary greatly in coloration and may possess an unusual number of limbs, some having their lower half shaped like that of a snake, others having limbs replaced by strange bundles of prehensile tentacles that function similarly to a regular limb. Many wanstrows will appear to have been partially-melted with facial features being partially obscured underneath flaps of skin. All wanstrow share a few features however. All wanstrow have a set of three mandibles instead of a mouth, all have small sections of lung protruding from the skin that will inflate and deflate as the creature breathes, and all possess only one eye.",
+    "Some believe that wanstrows are the unfortunately fertile result of a failed magical experiment attempting to change orc physiology, however none can say for sure. Wanstrows seem to possess a base level of intelligence similar to that of a dog or wolf. Most wanstrows exhibit signs of being in physical pain such as infrequent muscles spasms and constant loud screaming. Wanstrow are highly aggressive and inhumanly strong."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Wanstrow",
+    "variant_label": null,
+    "page": 80,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Wanstrow"
+    ],
+    "duplicated_in": []
+  }
+}

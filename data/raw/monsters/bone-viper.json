@@ -1,0 +1,109 @@
+{
+  "id": "bone-viper",
+  "name": "Bone Viper",
+  "sort_name": "bone viper",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14 (special, see below)",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(special, see below)"
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 spit",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 + poison bite, save vs. Poison or blind spit",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "+ poison bite, save vs. Poison or blind spit"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bone Viper is an undead creature created to be used as a defender of some wizard's tower or evil priest's temple. Its poison is magically potent, and it is able to spit its poison up to 5 feet. Anyone hit by a spit attack must make a save vs. Poison or become blinded, while anyone bitten must make a save vs. Poison or die in 1d3 rounds.",
+    "As they are undead, bone vipers are immune to sleep, charm, and hold magic, and like other animated skeletons they suffer half damage from edged weapons and one point only (plus any magical bonus) from small missile weapons like arrows or sling stones. They may be Turned as a skeleton."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bone Viper",
+    "variant_label": null,
+    "page": 14,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bone Viper"
+    ],
+    "duplicated_in": []
+  }
+}

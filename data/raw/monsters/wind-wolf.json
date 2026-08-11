@@ -1,0 +1,99 @@
+{
+  "id": "wind-wolf",
+  "name": "Wind Wolf",
+  "sort_name": "wind wolf",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20 (m)",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or 1 howl",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d12 claw, special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 12
+          },
+          "label": "claw, special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30’ Fly 120’",
+      "modes": null,
+      "note": "30’ Fly 120’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "No",
+      "types": null,
+      "note": "No"
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "A Wind Wolf is an ethereal wolf composed of intricate air currents. It has a set of tempestuous claws that it uses to rend through foes. Once every other round it can release a howl that summons a gale strong enough to push even the bulkiest adventurer back 5d10 feet.",
+    "A wind wolf is most commonly found in windy places, enjoying the tempest at the tops of tall towers and the squall at the summits of mountains."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Wind Wolf*",
+    "variant_label": null,
+    "page": 80,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Wind Wolf*"
+    ],
+    "duplicated_in": []
+  }
+}

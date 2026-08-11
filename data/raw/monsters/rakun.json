@@ -1,0 +1,130 @@
+{
+  "id": "rakun",
+  "name": "Rakun",
+  "sort_name": "rakun",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1d6 HP",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": {
+        "n": 1,
+        "sides": 6
+      },
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon or one bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon or one bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or by weapon or 1d3 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon or 1d3 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Unarmored 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 4d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 4,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q, R each; D, K in lair",
+      "types": null,
+      "note": "Q, R each; D, K in lair"
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "The Rakun (pronounced as raccoon but also known as Vaskebjørn) are a race of what can best be described as talking raccoons, speaking their own unique language. Unlike their less-evolved kin, rakun will readily use tools and weapons, having a particular fondness for crossbows of various types (or fire-arms if the setting allows), receiving a +1 bonus to attacks with such device-propelled weaponry. It stands slightly taller than a Halfling but tends to be leaner. Its eyesight is keen at night (double that of a human's nightvision), and even in total darkness has Darkvision out 30 feet. Just like halflings, Rakuns are prohibited from using large weapons.",
+    "When cornered it will bite opponents. A rakun shares the Halfling ability to hide in natural surroundings, so that outdoors (its preferred forest terrain) there is only a 10% chance of being detected. Even indoors or in non-preferred terrain it can hide such that there is only a 30% chance of detection. A rakun's ability to climb is extraordinary, receiving a substantial bonus to any such attempt, and when climbing trees the rakun almost never fails such a check under normal circumstances (effectively 100% unless circumstances carry substantial penalties).",
+    "Rakun do not often mix with other races due to their wild, fierce personalities. Within communities of rakun one can find members with additional (class-based) abilities. When classed a rakun uses one HD type smaller than normally utilized (d8 becomes d6, d6 becomes d4, and d4 becomes d3)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Rakun",
+    "variant_label": null,
+    "page": 63,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Rakun"
+    ],
+    "duplicated_in": []
+  }
+}

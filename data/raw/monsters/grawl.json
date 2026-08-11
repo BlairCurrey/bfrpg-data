@@ -1,0 +1,120 @@
+{
+  "id": "grawl",
+  "name": "Grawl",
+  "sort_name": "grawl",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2+2*",
+      "value": 2,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, 1d6 bite, by weapon +1",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, 1d6 bite, by weapon +1"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Climb 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "climb",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6, Lair 8d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": {
+        "n": 8,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B, L in lair",
+      "types": null,
+      "note": "B, L in lair"
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "Grawls are a savage race of subterranean dwelling humanoids. They have pale gray fur, sharp claws, a wide panther-like head, and a short bobbed tail. An adult male stands on average 6 foot 5 inches tall and weighs around 260 pounds; females are slightly smaller than males. A grawl typically goes about naked but sometimes paints itself to better blend into the darkness of its tunnel homes. It constantly prowls its territory, and will attack any creature that strays into the area. Most grawls do not carry weapons and fight only with their teeth and claws. The remainder carry stone clubs and axes and occasionally can be found carrying higher-quality weapons taken from prior victims.",
+    "A grawl has Darkvision to a range of 120 feet. It suffers a ‑2 attack penalty in bright sunlight or within the radius of a light spell. A grawl can speak a pidgin of Orc, Goblin, Dwarf, and Common, although its speech sounds like animal growls to most humanoids.",
+    "Grawls are vicious and wild in battle, showing little discipline or forethought. A tool-using grawl is more likely to use rudimentary tactics, like feigned retreats into waiting ambushes. If a grawl is reduced to 25% or less of its original hit points, it enters a berserk fury and gains a +2 bonus to its attack and damage rolls, but suffers a -2 penalty to its armor class. This rage lasts until the grawl is dead or all enemies are dead or out of sight.",
+    "One out of every 12 grawls will be a leader with 3+3* HD (175 XP), 16 (11) AC, and a +2 bonus to damage. In lairs of 30 or more, there will be 1d3 grawl shamans present. A shaman is equivalent to a grawl leader statistically, but has Clerical abilities at level 1d4+2."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Grawl",
+    "variant_label": null,
+    "page": 43,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Grawl"
+    ],
+    "duplicated_in": []
+  }
+}

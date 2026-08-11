@@ -1,0 +1,114 @@
+{
+  "id": "rock-bat",
+  "name": "Rock Bat",
+  "sort_name": "rock bat",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 stab",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "stab"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 150' (50')",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 150.0,
+          "encounter_feet": 50.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A rock bat is a silicate creature that resembles a large, irregular, generally rounded rock with a horn on the bottom of its body. It floats by emitting a glowing gravity ray from gem-like growths on the sides of its body. Its rocky hide and floating ability give it a respectable armor class.",
+    "A rock bat attacks by dropping directly down on its prey. On a natural 20 the victim is impaled by the rock bat, receiving 1d6 points of damage each round until either the victim or rock bat is slain."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Rock Bat",
+    "variant_label": null,
+    "page": 64,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Rock Bat"
+    ],
+    "duplicated_in": []
+  }
+}

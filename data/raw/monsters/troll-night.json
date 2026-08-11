@@ -1,0 +1,119 @@
+{
+  "id": "troll-night",
+  "name": "Troll, Night",
+  "sort_name": "troll night",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 claw, 1d12 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "claw, 1d12 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d6, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "F",
+      "types": [
+        "F"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "Night Trolls are a shadowy relative of the common troll an embodiment of the element of shadow. They are rarely found and are summoned from the element of shadow. Night trolls lurk in areas shrouded in perpetual darkness and are fearsome predators. A night troll is similar to a common troll in size and stature, but night troll’s skin is a purplish black in hue and their long, lank hair is universally dark blue in color. Night trolls are incredibly quiet and stealthy and can hide and move silently as a Thief equal to their hit dice.",
+    "Like common trolls, night trolls have the power of regeneration. However, their regenerative power is far greater when in areas of darkness. Night trolls heal 3 HP each round after being injured when standing in dark or dim conditions. This rate is reduced to 1 HP when the night troll is in brightly-lit areas. A night troll reduced to 0 HP is not dead but only disabled for 2d6 rounds, at which point it will heal either 3 or 1 HP depending on the lighting conditions. Note that night trolls are far more cunning and sinister than common trolls and will often “play dead”. Unlike common trolls, fire and acid do not stop a night troll’s regeneration. However, if a continual light spell is cast upon the troll, its regeneration ceases completely for the duration of the spell.",
+    "Exposing a night troll to direct sunlight is also a method to destroy the creature. A night troll can only act for three rounds and is destroyed completely on the fourth should it not escape the sun's rays. If a night troll loses a limb or body part, the lost portion regrows in one turn; or, the creature can reattach the severed member instantly by holding it against the stump.",
+    "Night trolls are far more cunning and patient than normal trolls, and are willing to stalk potential prey for hours or even days before attacking."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Troll, Night",
+    "variant_label": null,
+    "page": 77,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Troll, Night"
+    ],
+    "duplicated_in": []
+  }
+}

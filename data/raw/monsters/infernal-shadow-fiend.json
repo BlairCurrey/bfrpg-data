@@ -1,0 +1,106 @@
+{
+  "id": "infernal-shadow-fiend",
+  "name": "Infernal, Shadow Fiend",
+  "sort_name": "infernal shadow fiend",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18 (m)",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "6*, 8*, 10*, or 12*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 4,
+      "attack_bonus": null,
+      "note": ", 8 , 10 , or 12"
+    },
+    "attacks": {
+      "raw": "1 touch or 1 spell",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 touch, 2d6 spell",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "touch, 2d6 spell"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 180’",
+      "modes": null,
+      "note": "Fly 180’"
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Thief: 14",
+      "class_name": "Thief",
+      "level": 14,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555, 945, 1,390, or 1,975",
+      "value": 555,
+      "note": "945, 1,390, or 1,975"
+    }
+  },
+  "description": [
+    "A Shadow Fiend is an insubstantial infernal that feeds off the fears, doubts, and nightmares of living creatures. When seen in well-lit areas it appears as a horned and winged humanoid figure whose lower body trails off into nothing. It lacks any facial features, and its body appears to be composed of dense smoke. It is subtle for an infernal, and can remain hidden among populations of humanoids or monsters for years without being detected. It prefers abandoned homes, old ruins, dark sewers, and tunnels as lairs. A shadow fiend grows stronger the more it feeds, as reflected in the variable HD amount above. When in darkness a shadow fiend is effectively invisible as per the spell. Regardless of whether it is in darkness or not, it moves in complete silence; only the stirring of the air is a hint as to a shadow fiend's passage.",
+    "A shadow fiend that hits a living target with its touch attack deals the listed amount of damage and at the same time regenerates the shadow fiend. A shadow fiend has the power to move objects up to 10 pounds up to 50 feet away from itself via magic. It can move said objects about 5 feet a round. It will typically use this power to open and close doors, knock over objects, or throw small objects about. The goal is to terrorize and demoralize creatures it is “haunting”, to induce fear and paranoia. In addition to this ability a shadow fiend can cast darkness and phantasmal force each once per day. However, a shadow fiend caught in areas of bright light (such as the area of a light spell or a torch) takes 1d6 damage per round as the light burns away its shadowy form.",
+    "Due to its insubstantial nature, a shadow fiend is immune to poison, acid, and cold. It only takes half damage from lightning or fire-based attacks. Magical weapons are required to hit a shadow fiend in combat."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Infernal, Shadow Fiend*",
+    "variant_label": null,
+    "page": 49,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Infernal, Shadow Fiend*",
+      "Shadow Fiend (Infernal)*"
+    ],
+    "duplicated_in": []
+  }
+}

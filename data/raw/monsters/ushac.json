@@ -1,0 +1,108 @@
+{
+  "id": "ushac",
+  "name": "Ushac",
+  "sort_name": "ushac",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11 (or armor worn)",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(or armor worn)"
+    },
+    "hit_dice": {
+      "raw": "1-1*",
+      "value": 1,
+      "modifier": -1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Q each; C in lair",
+      "types": null,
+      "note": "Q each; C in lair"
+    },
+    "xp": {
+      "raw": "13",
+      "value": 13,
+      "note": null
+    }
+  },
+  "description": [
+    "Cheerful and willing to help, Ushac are sadly the perfect minion race. Dwarf-sized with purple skin, gray eyes, cat-like ears, and bushy dodger-blue hair and beards, ushac are not inherently bad creatures. However, an ushac is quite easy to charm or otherwise dominate, much to the delight of wicked spellcasters.",
+    "An ushac can cast light (or its reverse, darkness) and purify food and water once per day. These innate powers are cast at first-level ability. In addition to these spell-like powers, an ushac not in metal armor is as stealthy as a Thief, having a 25% chance to Move Silently and a 10% chance to Hide in Shadows.",
+    "Most ushac are unarmored and carry only a dagger for defense. Tribal protectors (about one-third of the population) wear leather or chain mail armor and will carry a medium-sized weapon such as a short sword, hammer, hand axe, or sometimes a sling. Their Dwarf-like stature likewise limits weapon choice to those a Dwarf can use (specifically excluding two-handed swords, polearms, and longbows).",
+    "Noted for their gullibility and lack of resistance to charms, an ushac saves against such related effects and spells at -4 penalty (charm, suggestion, illusions, siren's songs, among others). Such effects tend to have longer duration as well when used against an ushac (double any such duration). Note that illusions and the like do not last longer, only the ongoing or lingering effects upon the ushac itself."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Ushac",
+    "variant_label": null,
+    "page": 79,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Ushac"
+    ],
+    "duplicated_in": []
+  }
+}

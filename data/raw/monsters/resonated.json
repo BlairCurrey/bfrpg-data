@@ -1,0 +1,110 @@
+{
+  "id": "resonated",
+  "name": "Resonated",
+  "sort_name": "resonated",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "See Deadringer entry",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "See Deadringer entry"
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "A Resonated is an undead skeletal being created by a deadringer. It will seek anyone who bears the deadringer's curse. A resonated has such strong magic running through it that it regenerates 1d8 HP per hour. Upon reaching 0 HP it must wait until it reaches full HP before moving again. A resonated will continue to regenerate until the deadringer's curse is removed or the PCs kill the one who is cursed; after this the deadringer can be killed permanently. A resonated takes half damage from edged weapons and only 1 from bolts arrows or sling bullets. It is immune to control magic but can be Turned."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Resonated",
+    "variant_label": null,
+    "page": 63,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Resonated"
+    ],
+    "duplicated_in": []
+  }
+}

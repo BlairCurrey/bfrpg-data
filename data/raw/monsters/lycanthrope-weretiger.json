@@ -1,0 +1,151 @@
+{
+  "id": "lycanthrope-weretiger",
+  "name": "Lycanthrope, Weretiger",
+  "sort_name": "lycanthrope weretiger",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "lycanthrope",
+    "name": "Lycanthrope"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "17 †",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5*",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6/2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' Human Form 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "human form",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d4, Lair 1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "405",
+      "value": 405,
+      "note": null
+    }
+  },
+  "description": [
+    "Lycanthropes are humans who can transform themselves into animals. In its natural form, a lycanthrope looks like any other human, though those who have been afflicted for a long time tend to acquire features reminiscent of their animal forms. In animal form, a lycanthrope resembles a powerful version of the normal animal, but on close inspection, its eyes (which often glow red in the dark) show a faint spark of unnatural intelligence.",
+    "Lycanthropy is spread like a disease. Any human who loses half or more of his or her hit points due to lycanthrope bite and/or claw attacks will subsequently contract the same form of lycanthropy in 3d6 days. For demi-humans and humanoids, contracting the disease is fatal in the same time period. A cure disease cast before the onset is complete will stop the progress of the disease, but once the time has elapsed, the transformation is permanent.",
+    "In animal form, lycanthropes may be hit only by silver or magical weapons.",
+    "Weretigers are humans that can transform into tigers. In human form, they tend to be tall, trim, and very agile. They tend to live and hunt close to human settlements, and are excellent trackers (5 in 6 chance to track prey in either form). Weretigers will typically only attack if provoked."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Lycanthrope, Weretiger*",
+    "variant_label": null,
+    "page": 103,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Lycanthrope, Weretiger"
+    ],
+    "duplicated_in": []
+  }
+}

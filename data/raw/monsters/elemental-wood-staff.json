@@ -1,0 +1,117 @@
+{
+  "id": "elemental-wood-staff",
+  "name": "Elemental, Wood (Staff)",
+  "sort_name": "elemental wood staff",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "elemental",
+    "name": "Elemental"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18 ‡",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or stomp",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "punch or stomp"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d12",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 12
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "-- special --",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "-- special --"
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "-- 10 --",
+      "value": null,
+      "note": "-- 10 --"
+    },
+    "treasure_type": {
+      "raw": "-- None --",
+      "types": null,
+      "note": "-- None --"
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "Elementals are incarnations of the elements that compose existence.",
+    "It is possible to summon an elemental by one of three means: By the use of a staff, or of a device, or by casting a spell. For each elemental type, separate statistics are provided for each of these three categories.",
+    "Due to their highly magical nature, elementals cannot be harmed by non-magical weapons.",
+    "The Core Rules present elementals conforming to the classical elements of European tradition (air, earth, fire, and water). Asian traditions present a different group: fire, earth, metal, water, and wood. Metal and wood elementals are presented below, completing this set (when added to the fire, earth, and water elementals found in the Core Rules). Additionally, cold and lightning elementals are provided for those who wish to be less traditional. As always, the Game Master decides what sort of monsters appear in his or her world.",
+    "A Wood Elemental superficially resembles a treant, but closer inspection reveals that rather than a single tree it is made up of dozens of interlinked trees. A wood elemental takes double damage from fire attacks of any kind, and does 1d8 points of extra damage to creatures in contact with vegetation (including weapons or shields made mainly of wood), as well as to earthen or stone structures."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Elemental, Wood*",
+    "variant_label": "Staff",
+    "page": 29,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Elemental, Wood (Staff)"
+    ],
+    "duplicated_in": []
+  }
+}

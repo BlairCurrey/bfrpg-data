@@ -1,0 +1,140 @@
+{
+  "id": "sahuagin",
+  "name": "Sahuagin",
+  "sort_name": "sahuagin",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2+2*",
+      "value": 2,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 trident/1 bite, 2 talons/1 bite, or heavy crossbow or net",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8/1d4 bite, 1d4/1d4/1d4,or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "bite, 1d4"
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": ",or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Swim 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8, Lair 1d6 x10, Wild 1d10+10",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 1,
+        "sides": 10,
+        "mod": 10
+      },
+      "lair": null,
+      "note": "Lair 1d6 x10"
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "Individuals N; Lair E, I, O",
+      "types": null,
+      "note": "Individuals N; Lair E, I, O"
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "The Sahuagin are a predatory fish-man race that feature green coloration, darker along the back and lighter on the belly. An adult male sahuagin stands roughly 6 feet tall and weighs about 200 pounds. A sahuagin can sense movement underwater within a 30-foot radius. It speaks its own language, as well as Common and usually one other language. A sahuagin can survive out of the water for 1d8 hours before dying from exposure. A sahuagin tears with its feet as it strikes with its talons, or with a weapon. About half of any group of sahuagin are also armed with nets.",
+    "A sahuagin fully immersed in fresh water must succeed on a save vs. Poison or become fatigued. Even on a success, it must repeat the save attempt every 10 minutes it remains immersed. Abrupt exposure to bright light blinds a sahuagin for 1d4 rounds. On subsequent rounds, it is dazzled while operating in bright light."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Sahuagin",
+    "variant_label": null,
+    "page": 63,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Sahuagin"
+    ],
+    "duplicated_in": []
+  }
+}

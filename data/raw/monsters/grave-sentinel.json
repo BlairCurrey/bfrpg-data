@@ -1,0 +1,110 @@
+{
+  "id": "grave-sentinel",
+  "name": "Grave Sentinel",
+  "sort_name": "grave sentinel",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3**",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d8, Lair 8d10",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 8
+      },
+      "lair": {
+        "n": 8,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U, Lair G and H",
+      "types": null,
+      "note": "U, Lair G and H"
+    },
+    "xp": {
+      "raw": "205",
+      "value": 205,
+      "note": null
+    }
+  },
+  "description": [
+    "A grim presence in thick mist and on stormy nights, a Grave Sentinel prowls in the darkness around its final resting place, dutiful in its eternal watch, eerily silent, and implacable in combat. It is the personal retinues of mighty warlords and great kings from times long-forgotten. It is a warrior who fell in battle alongside its leader and now stands watch over its charge. As a result of this it inhabits ancient battlefields, graveyards, tombs, burial mounds, and catacombs, rarely seen elsewhere. It appears in smooth black plate armor with subtle gold and silver etchings, denoting the rank and deeds of the wearer, and a nearly featureless helmet that has a completely smooth face plate, as the dead do not require eyes to see. It most commonly wields a sword and shield, but can theoretically wield any weapon reasonably available. It possesses the ability to pass through any material less than 40 feet thick, with the exception of lead and copper. They are Turned as a 5 HD undead creature, and can also become incorporeal for one round, preventing it from causing and receiving damage, and causing it to appear as a being of smoke, with flashes of lightning swirling inside. Once per encounter it can teleport 10 feet in any direction.",
+    "One in every ten grave sentinels is a grave watcher (610 XP) with 6 HD and high Intelligence. A Grave Watcher is accompanied by a group of ten grave sentinels and directs them in combat to attack the weakest or most dangerous enemies, such as Magic-Users and Clerics, before surrounding others. If the grave watcher is killed, the morale of the remaining sentinels suffers a penalty of -3, and if the check is failed they will retreat to the nearest watcher within 200 feet or become mindless and attack the nearest available target, be it friend or foe.",
+    "One in every 50 grave sentinels is a grave guardian (2,730 XP) with 14 HD and 22 AC. This towering warrior, normally between 7 foot and 8 foot tall, wears scratched and tarnished but otherwise featureless armor of burnished gold that glows a subtle white and emits a mist that carpets the floor of any room it occupies. It is often the corpse of a fallen champion or king, a warrior of unparalleled ability in its time, now long past. It is a cunning and capable commander and will make short work of an unprepared or unorganized force. A grave guardian can cast haste as an 8th-level Magic-User once per day, and is always accompanied by a personal guard of two grave watchers. It normally wields a magical great sword or great axe and can deal 4d6 damage per hit at a rate of 3/2 attacks per round. It can also create new grave sentinels from Fighters of level 3 or above. This process takes four days and can be used to return slain sentinels to activity."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Grave Sentinel",
+    "variant_label": null,
+    "page": 42,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Grave Sentinel"
+    ],
+    "duplicated_in": []
+  }
+}

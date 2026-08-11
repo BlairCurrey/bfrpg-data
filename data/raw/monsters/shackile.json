@@ -1,0 +1,114 @@
+{
+  "id": "shackile",
+  "name": "Shackile",
+  "sort_name": "shackile",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon, 1 beak",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon, 1d4 beak",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon, 1d4 beak"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 10’",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "Fly 10’"
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d6, Lair 3d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 3,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "S each, D lair",
+      "types": null,
+      "note": "S each, D lair"
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "A Shackile is a humanoid creature with the head, neck, and wings of a goose; on its humanoid torso is the face of a human. This human face has control over the legs; the goose head controls its arms and wings. A shackile’s goose head attacks anything that gets close to it apart from its own kind. A shackile cannot fly well and will only do so to escape an opponent. Shackiles are shunned by mankind and live in tribes far from civilization. In each tribe of shackiles there will be a leader with 4 HD and AC 18. A shackile speaks Common and will attempt to negotiate before getting too close to enemies. If a shackile surprises an opponent and hits on its first attack, the victim must save vs. Death Ray or suffer a broken arm."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Shackile",
+    "variant_label": null,
+    "page": 68,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Shackile"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "spitting-slug",
+  "name": "Spitting Slug",
+  "sort_name": "spitting slug",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or spit",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite or spit"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 + special bite, 1d8 + special spit",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "+ special bite, 1d8 + special spit"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 2",
+      "class_name": "Magic-User",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "The Spitting Slug is a gastropod generally about the size of a medium pig and weighs about 500 lbs, although some have been seen that are larger than oxen. It can be found in damp shaded areas feeding on detritus and anything else that it can catch.",
+    "Although generally slow-moving, the spitting slug possesses a muscular internal \"mouth\" that it can extend outward rapidly to engulf a limb-sized object and latch on. Inside its mouth are small spines that secrete a paralyzing toxin (save vs. Paralysis + Constitution bonus or be unable to move) and digestive acids dealing 1 point of damage per round for as long as the slug is attached. A character wearing armor automatically saves, and does not take the acid damage* (see below). Characters that are affected by the toxin get a save each round to overcome the poison. If the victim is not paralyzed treat this similar to wrestling with the victim as the defender.",
+    "A slug which has successfully paralyzed its prey will attempt to swallow the victim, expanding its body to fit as much food as it can. Most human-sized creatures take 1d6+3 rounds to be engulfed, and as little as 1d4+1 rounds for smaller player races. Even when engulfed a player may continue to make a saving throw or try to escape if not paralyzed. Any attacks against the slug while it is attached will deal half-damage to the victim.",
+    "Additionally, true to its name once per day the spitting slug is able to spit a glob of its digestive acid that does 1d8 points of damage + 1 point of damage per round for 3 rounds on a hit (a save vs. Death Ray + Dexterity bonus negates the damage per round). Armor may also negate the damage from the acid*. The acid is stored in special glands within the slug, so simply touching or even stabbing into the slug will not cause the object to dissolve.",
+    "*The acid is capable of dissolving armor. Every point of damage from the acid reduces the armor’s AC by 1 to a minimum of 11, at which point the armor has dissolved beyond being useful, and the acid thereafter deals damage to the victim instead."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Slug, Spitting",
+    "variant_label": null,
+    "page": 71,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Spitting Slug"
+    ],
+    "duplicated_in": []
+  }
+}

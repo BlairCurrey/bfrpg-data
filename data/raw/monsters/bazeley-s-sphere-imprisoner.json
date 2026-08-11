@@ -1,0 +1,97 @@
+{
+  "id": "bazeley-s-sphere-imprisoner",
+  "name": "Bazeley’s Sphere Imprisoner",
+  "sort_name": "bazeley s sphere imprisoner",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "20",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "None",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "None",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 20'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "800 gp worth of crystals",
+      "types": null,
+      "note": "800 gp worth of crystals"
+    },
+    "xp": {
+      "raw": "875",
+      "value": 875,
+      "note": null
+    }
+  },
+  "description": [
+    "A rarely-seen form of Bazeley's Marvelous Spheres, the Sphere Imprisoner will only assemble if there is a single intruder. Standing 8 feet tall, it lacks arms and appears to be a large sphere made of smaller spheres on legs. Once triggered, the imprisoner will assemble around the intruder. On a failed save vs. Dragon Breath, all spheres in the room will fly towards the target simultaneously, encasing the victim in a cage of moving metal. The imprisoner will then become dormant until either attacked or the correct command word is given. Most victims of the imprisoner die of starvation or thirst."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bazeley’s Sphere Imprisoner",
+    "variant_label": null,
+    "page": 6,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bazeley’s Sphere Imprisoner"
+    ],
+    "duplicated_in": []
+  }
+}

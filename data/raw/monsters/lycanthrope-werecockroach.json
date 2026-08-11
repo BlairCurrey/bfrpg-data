@@ -1,0 +1,131 @@
+{
+  "id": "lycanthrope-werecockroach",
+  "name": "Lycanthrope, Werecockroach",
+  "sort_name": "lycanthrope werecockroach",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 †",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3**",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' Human Form 40' Fly 10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "human form",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 2d10, Lair 2d10",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 10
+      },
+      "lair": {
+        "n": 2,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3*",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": "*"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "205",
+      "value": 205,
+      "note": null
+    }
+  },
+  "description": [
+    "A Werecockroach is a human (or occasionally other humanoid) who can transform into a gigantic cockroach. In human form, a werecockroach tends to be a thin, unkempt person, usually walking a bit hunched and typically fond of wearing long, brown overcoats or robes. A werecockroach dislikes sunlight and other bright lights, preferring to wander about at night or underground even when in human form. Regardless of current form, a werecockroach tends to scurry, stopping from time to time to sniff and look around.",
+    "A werecockroach can assume the form of an enormous, unsightly 6 foot long cockroach. When in this insect form, a werecockroach is able to fly, albeit clumsily and slowly, and attacks by biting. In addition to this insect form, a werecockroach can also assume an intermediate form (a \"roachman\"). In this form, the werecockroach cannot fly and looks generally humanoid in shape, but has insect mandibles protruding from its mouth, two thin, long antennae on its head, shiny black bug eyes, spikes sticking out of its limbs, and four dark brown wings on its back. The roachman form shares the insect form's immunity to normal weapons, but must use a weapon to attack instead of biting.",
+    "In any form, a werecockroach is immune to normal weapons, and one must use silver or magical weapons in order to harm it. A werecockroach has a bonus of +5 on saves vs. Poison, and is immune to most forms of disease, saving at +5 against any disease that the GM rules may harm them. However, a werecockroach has a weakness: it recoils from bright lights (as bright as sunlight or a continual light spell; twilight, torches, light, or lanterns won't affect one); a werecockroach must make a Morale check when exposed to such a light, with failure causing it to scurry away to the nearest dark place."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Lycanthrope, Werecockroach*",
+    "variant_label": null,
+    "page": 47,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Lycanthrope, Werecockroach",
+      "Werecockroach (Lycanthrope)"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "roc-giant",
+  "name": "Roc, Giant",
+  "sort_name": "roc giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "roc",
+    "name": "Roc"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "32 (+16)",
+      "value": 32,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 16,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws/1 bite",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        },
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6/3d6/6d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 6,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Fly 160' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 160.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1",
+      "dungeon": null,
+      "wild": 1,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 20at +5",
+      "class_name": "Fighter",
+      "level": 20,
+      "as_hit_dice": false,
+      "note": "at +5"
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "I",
+      "types": [
+        "I"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "14,250",
+      "value": 14250,
+      "note": null
+    }
+  },
+  "description": [
+    "Rocs are birds similar to eagles, but even a “normal” roc is huge, being about 9 feet long and having a wingspan of 24 feet. Large rocs are about 18 feet long and have wingspans of around 48 feet; giant rocs average 30 feet long and have massive wingspans of around 80 feet. A roc’s plumage is either dark brown or golden from head to tail. Like most birds, the males have the brighter plumage, with females being duller in color and thus more easily hidden (if anything so large can even be hidden, that is).",
+    "A light load for a normal roc is 150 pounds, while a heavy load is 300 pounds. Obviously only the smallest characters can hope to ride upon a normal roc. For a large roc, a light load is up to 600 pounds and a heavy load up to 1200. Giant rocs can easily lift up to 3000 pounds, and are heavily loaded when carrying up to 6000 pounds. Tales of giant rocs carrying off full-grown elephants are somewhat exaggerated, but note that a young elephant would be reasonable prey for these monstrous birds.",
+    "A roc attacks from the air, swooping earthward to snatch prey in its powerful talons and carry it off for itself and its young to devour. Any successful hit with both claw (talon) attacks against a single creature results in that creature being carried off, unless of course the creature is too large for the roc to carry. While being carried, the victim will not be further attacked, so as to be as “fresh” as possible when given to the hatchlings (or consumed by the roc itself if it is solitary). A solitary roc is typically hunting and will attack any man-sized or larger creature that appears edible. A mated pair of rocs attack in concert, fighting to the death to defend their nests or hatchlings."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Roc",
+    "variant_label": "Giant",
+    "page": 112,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Roc, Giant"
+    ],
+    "duplicated_in": []
+  }
+}

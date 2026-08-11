@@ -1,0 +1,124 @@
+{
+  "id": "shocker-lizard",
+  "name": "Shocker Lizard",
+  "sort_name": "shocker lizard",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Swim 20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Shocker Lizard has a pale gray or blue underside and a darker hue on its back. It is about 1 foot tall at the shoulder and weighs 25 pounds. This lizard is typically found in warm marshes.",
+    "Once per round, a shocker lizard can deliver an electrical shock to a single opponent within 5 feet. This attack will stun on a failed save vs. Death Ray. Whenever two or more shocker lizards are within 20 feet of each other, they can work together to create a lethal shock. This effect has a radius of 20 feet, centered on any one contributing lizard. The shock deals 2d8 electrical damage for each lizard contributing to it (maximum 12d8); a successful save vs. Death Ray reduces the damage by half.",
+    "A shocker lizard relies on its electrical abilities in combat and can automatically detect any electrical discharges within 100 feet. It tends to bite only after attempting to shock an opponent. A solitary lizard flees once it delivers its shocks, but if other shocker lizards are nearby, it will home in on its comrades’ discharges."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Lizard, Shocker",
+    "variant_label": null,
+    "page": 67,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Shocker Lizard"
+    ],
+    "duplicated_in": []
+  }
+}

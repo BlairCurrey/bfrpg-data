@@ -1,0 +1,107 @@
+{
+  "id": "spider-humming",
+  "name": "Spider, Humming",
+  "sort_name": "spider humming",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 slices",
+      "parsed": [
+        {
+          "count": 4,
+          "label": "slices"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60’ Jump 15’",
+      "modes": null,
+      "note": "60’ Jump 15’"
+    },
+    "no_appearing": {
+      "raw": "2d4",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The Humming Spider is a dinner plate-sized arachnid shaped almost like a disk with an elongated head sporting two long prehensile probosces. Its rear four legs are thick and sturdy, easily able to bear its whole weight as well as being able to propel the spider into the air. The front four legs are long, thin, and extremely sharp. Humming spiders are nomadic and travel in small groups of two to eight.",
+    "The humming spider is cowardly and will flee if faced with large numbers or particularly able enemies. When it does attack, the results are fast and bloody. The humming spider will quickly jump at its target, flying through the air with its sharp forelegs slicing in a frenzied pattern. This produces the infamous humming that is normally the only warning a victim gets before being assaulted. The blades are so sharp that any non-magical armor is completely ignored. The spider feeds by blending the flesh of its victim, preferably human or Elven, into a thin red paste that it will then suck up through its proboscis."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Spider, Humming",
+    "variant_label": null,
+    "page": 71,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Spider, Humming"
+    ],
+    "duplicated_in": []
+  }
+}

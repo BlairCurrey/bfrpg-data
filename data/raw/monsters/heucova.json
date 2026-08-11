@@ -1,0 +1,125 @@
+{
+  "id": "heucova",
+  "name": "Heucova",
+  "sort_name": "heucova",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 †",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4/1d4 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 2d4, Lair 2d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Cleric: 2",
+      "class_name": "Cleric",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "A Heucova is a Cleric who has been cursed to undeath for his or her faithlessness. It resembles a skeleton wrapped in old, tattered robes or rusting armor. Small points of red light can be seen in each of its empty eye sockets. A heucova speaks and reads all the languages it knew in life.",
+    "A heucova is a cowardly combatant, preferring to set up traps and ambushes for potential interlopers. It will attack Clerics before anyone else. Those struck by the heucova's claws must save vs. Poison or contract a terrible wasting disease. Each day the target takes 1d3 points of Constitution damage. Those reduced to 0 Constitution die, and rise as a zombie on the following day, under the control of the heucova. A cure disease spell must be used to prevent death. Ability points lost due to a heucova's disease return at a rate of 1 per day of complete rest. All heucova are capable of casting spells as a Cleric (level 1d4+1), however these spells are always reversed.",
+    "A heucova can be Turned by a Cleric (as a wight), and like all undead are immune to sleep, charm, and hold spells. A heucova can only harmed by silver or magical weapons. In addition, it takes 1d6 points of damage from the touch of a holy symbol."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Heucova*",
+    "variant_label": null,
+    "page": 38,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Heucova"
+    ],
+    "duplicated_in": []
+  }
+}

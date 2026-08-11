@@ -1,0 +1,126 @@
+{
+  "id": "salamander-lightning",
+  "name": "Salamander, Lightning",
+  "sort_name": "salamander lightning",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "salamander",
+    "name": "Salamander"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "20 (m)",
+      "value": 20,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "10* (+9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 bites + lightning",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 bite, 1d8/round lightning",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "bite, 1d8"
+        },
+        {
+          "dice": null,
+          "label": "round lightning"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 2d4, Lair 2d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 2,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Salamanders are large, lizard-like elemental creatures. They arrive through the conjuring of nature forces by high-level Magic-Users. Due to their highly magical nature, they cannot be harmed by non-magical weapons.",
+    "Lightning Salamanders come from the Element of Air. A lightning salamander resembles a giant snake more than 12 feet long with two dragon-like heads (on short but flexible necks). Its scales are all the colors of lightning: white, blue, purple, and yellow. A lightning salamander constantly emits little bolts of lightning; all creatures within 20 feet of the salamander that are not lightning-resistant suffer 1d8 points of damage per round. A lightning salamander is immune to damage from any type of electrical or lightning attack. It is intelligent and can speak the language of the Element of Air, and many will also know Elvish, Common, and/or Dragon.",
+    "Despite having two heads a lightning salamander has only one mind; either head may speak or both may, but it is very rare to meet a lightning salamander who can speak different words with each head at the same time (although those who can are known to sing duets with themselves, which may give away its location to those listening).",
+    "Flame, frost, and lightning salamanders hate each other, and each type will attack the others on sight, in preference to any other nearby foe."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Salamander, Lightning*",
+    "variant_label": null,
+    "page": 64,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Salamander, Lightning*"
+    ],
+    "duplicated_in": []
+  }
+}

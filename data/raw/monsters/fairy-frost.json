@@ -1,0 +1,104 @@
+{
+  "id": "fairy-frost",
+  "name": "Fairy, Frost",
+  "sort_name": "fairy frost",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "fairy",
+    "name": "Fairy"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18 (m)",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "10*",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "4 icy shards + slow",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 (all + slow)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "(all + slow)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30’",
+      "modes": null,
+      "note": "30’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-user: 10",
+      "class_name": "Magic-user",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Fairies are sentient manifestations of a natural environment, such as a forest or a mountain. They appear in a form familiar to the viewer, coupled with attributes of their environment. They prefer taking on forms that are gentle and graceful, with female Elves being a particular favorite.",
+    "A fairy will respond harshly to anyone who disparages its environment and will be pleased if it is protected, but beyond that they care little about the actions of mortals, appearing apathetic in anything they do.",
+    "A Frost Fairy is a manifestation of the consciousness of a frozen tundra, appearing with translucent crystalline shards, a halo of snow, and a blue-white motif as its attributes.",
+    "It attacks by throwing shards of ice. The extreme cold of the shards reduces movements similar to a slow spell."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Fairy, Frost*",
+    "variant_label": null,
+    "page": 29,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Fairy, Frost*"
+    ],
+    "duplicated_in": []
+  }
+}

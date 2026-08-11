@@ -1,0 +1,118 @@
+{
+  "id": "monkey-baboon",
+  "name": "Monkey, Baboon",
+  "sort_name": "monkey baboon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "monkey-common-baboon",
+    "name": "Monkey, Common & Baboon"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d6",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 6
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "A Common Monkey weighs about 30-40 pounds. They are usually shy, but if one or more of them becomes comfortable around humans they can be quite a nuisance. This smaller type of monkey is generally inconsequential to adventurers.",
+    "A Baboon (the natural form of the baboon, as opposed to the rock baboon in the Basic Fantasy RPG Core Rules) weighs 60-90 pounds. It lives in packs and often hunts other small game. It will face down predators on occasion. An ordinary baboon does not normally present a threat to adventurers, but if cornered or threatened it will become hostile."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Monkey, Common & Baboon",
+    "variant_label": "Baboon",
+    "page": 49,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Monkey, Baboon",
+      "Baboon (Monkey)"
+    ],
+    "duplicated_in": []
+  }
+}

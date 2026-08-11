@@ -1,0 +1,126 @@
+{
+  "id": "nixie",
+  "name": "Nixie",
+  "sort_name": "nixie",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1*",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 dagger",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "dagger"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Swim 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d20, Lair 2d20",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 20
+      },
+      "lair": {
+        "n": 2,
+        "sides": 20
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "37",
+      "value": 37,
+      "note": null
+    }
+  },
+  "description": [
+    "Nixies are small water fairies. As far as anyone knows, all nixies are female. Most nixies are slim and comely, with lightly scaled, pale green skin and dark green hair. They often twine shells and pearl strings in their hair and dress in wraps woven from colorful seaweed. Nixies prefer not to leave their lakes. A nixie stands about 4 feet tall and weighs about 45 pounds.",
+    "Ten or more nixies can work together to cast a powerful charm (similar to charm person). The charm lasts one year (unless dispelled). A save vs. Spells is allowed to resist. Each nixie can cast water breathing once per day, with a duration of one day. Finally, a group of nixies will often have a school of giant bass living nearby who can be called to their aid (see Fish, Giant Bass for details).",
+    "Nixies are fey creatures, and thus unpredictable. However, they are rarely malicious, attacking only when they feel threatened."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Nixie",
+    "variant_label": null,
+    "page": 107,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Nixie"
+    ],
+    "duplicated_in": []
+  }
+}

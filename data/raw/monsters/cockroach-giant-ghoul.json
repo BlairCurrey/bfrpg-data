@@ -1,0 +1,115 @@
+{
+  "id": "cockroach-giant-ghoul",
+  "name": "Cockroach, Giant Ghoul",
+  "sort_name": "cockroach giant ghoul",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2**",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + paralysis + disease",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ paralysis + disease"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "125",
+      "value": 125,
+      "note": null
+    }
+  },
+  "description": [
+    "Animated through the use of foul magics, a Giant Ghoul Cockroach is a ravenous monster, seeking to devour all flesh. Those bitten by this monstrosity must save vs. Paralysis or be paralyzed for 2d8 turns; elves are immune to this effect, just as with the paralysis of the ordinary ghoul. In addition to paralysis, the giant ghoul cockroach's bite may carry disease, much like a giant rat's bite. Any successful bite has a 5% chance of causing a disease.",
+    "A character who suffers one or more ghoul cockroach bites where the die roll indicates disease will sicken in 3d6 hours. The infected character will lose one point of Constitution per hour; after losing each point, the character is allowed a save vs. Death Ray (adjusted by the current Constitution bonus or penalty) to break the fever and end the disease. Any character reduced to zero Constitution is dead (see Constitution Point Losses in the Encounter section of the Basic Fantasy RPG Core Rules for details on regaining lost Constitution).",
+    "As with all undead, it can be Turned by a Cleric (as a ghoul), and is immune to sleep, charm, or hold spells. As it is mindless, no form of mind reading is of any use against it. A giant ghoul cockroach never fails morale, and always fights until destroyed."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Cockroach, Giant Ghoul",
+    "variant_label": null,
+    "page": 20,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Cockroach, Giant Ghoul"
+    ],
+    "duplicated_in": []
+  }
+}

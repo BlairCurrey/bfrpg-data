@@ -1,0 +1,117 @@
+{
+  "id": "odeum",
+  "name": "Odeum",
+  "sort_name": "odeum",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 ‡",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + Wisdom drain",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ Wisdom drain"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 60'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "An Odeum is a foul undead spirit, the revenant of a person who was murderously insane. They exist only to inflict similar madness upon others, driving them to perform heinous acts. Unlike many other kinds of spectral undead, an odeum is not necessarily bound to a specific location; most can move about at will, though they are drawn to places tainted by great suffering and torment. An odeum knows and can speak the languages it knew in life, but being insane, its utterances may still be incomprehensible to those who hear it speak.",
+    "An odeum attacks the minds of living creatures, damaging them with its icy touch. In addition to normal damage done, any living creature touched by an odeum takes 1d4 points of Wisdom damage. A creature reduced to less than 3 points of Wisdom by this attack is driven insane and acts as if under the effects of a confusion spell until its Wisdom is restored to at least 3 points. (Assume that non-character monsters have a Wisdom of 9 for this purpose).",
+    "Instead of attacking, an odeum can attempt to possess a living creature using a magical ability similar to magic jar (as if cast by a 10th level Magic-User), except that no receptacle is required. The target is allowed a save vs. Spells modified its Wisdom bonus to resist this attack. A creature who successfully saves is immune to possession by that odeum for a full day; for this reason, an odeum may delay using this power until its victim has suffered several attacks, and thus has a Wisdom penalty. If this attack succeeds the odeum disappears into the target's body and assumes control.",
+    "Once an odeum has possessed a host, it has complete control of the host's actions, though the host remains awake and aware. Attacking a host creature will damage the victim, not the odeum; if the host dies, the odeum leaves its body and resumes its normal nebulous form.",
+    "Outside a host an odeum can only be struck by magical weapons and spells. Like all undead it is immune to sleep, charm, and hold spells. It can be Turned by a Cleric (as a wraith). If successfully Turned by a Cleric while possessing a host, the host is allowed a new saving throw, with success resulting in the expulsion of the odeum. An odeum may also be driven from a host by means of dispel evil.",
+    "An odeum will possess a host for as a long as possible, until the host is driven mad by the horrors the odeum forces it to perform. Only then will the odeum willingly abandon the host and seek out a new victim."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Odeum*",
+    "variant_label": null,
+    "page": 53,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Odeum"
+    ],
+    "duplicated_in": []
+  }
+}

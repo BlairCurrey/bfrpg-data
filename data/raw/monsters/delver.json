@@ -1,0 +1,125 @@
+{
+  "id": "delver",
+  "name": "Delver",
+  "sort_name": "delver",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "24",
+      "value": 24,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "18** (AB +12)",
+      "value": 18,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +12)"
+    },
+    "attacks": {
+      "raw": "2 flippers",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "flippers"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6/1d6 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Burrow 10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "burrow",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 18",
+      "class_name": "Fighter",
+      "level": 18,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "4,320",
+      "value": 4320,
+      "note": null
+    }
+  },
+  "description": [
+    "A Delver resembles a cross between an enormous centipede and a slug. A delver is roughly 15 feet long and 12 feet tall. It has a huge mouth and slits for eyes. Delvers have spongy flipper-like arms, each of which ends in six black digging nails. A delver’s ability to sense vibrations gives the equivalent of Darkvision with a 60 foot range.",
+    "A delver produces a mucus-like slime that is highly corrosive. Merely touching it causes 2d6 points of damage to organic creatures. The slime deals 4d8 points of damage to metallic creatures or objects, while against stony creatures (including earth elementals) the slime causes 8d10 points of damage. A delver prefers to fight from its tunnel, which it uses to protect its flanks while lashing out with its two flippers, causing 1d6 points of damage each (plus the corrosive damage noted above). On the round following a successful hit, the victim takes 1d6 points of damage from the slime unless is it washed off with at least a quart of fluid. For metal or stone creatures, this damage is half of the noted corrosive damage listed (2d8 or 4d10 respectively). Anyone attacking a delver with natural weapons will take damage from the corrosive slime each time an attack succeeds unless they succeed on a save vs. Paralysis.",
+    "Each time a delver strikes, the individual's shield, armor, and clothing (in that order) may be destroyed. The victim must make a save vs. Paralysis for each item; any successful saving throw means subsequent items are unaffected. For example: a Fighter is struck by a delver; he fails his first saving throw, and his shield is destroyed. He succeeds at his second save, so his armor and clothing are safe... for this round, at least. Magic shields or armor will lose one “plus” each time they are damaged, instead of being destroyed outright."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Delver",
+    "variant_label": null,
+    "page": 23,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Delver"
+    ],
+    "duplicated_in": []
+  }
+}

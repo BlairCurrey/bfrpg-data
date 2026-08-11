@@ -1,0 +1,122 @@
+{
+  "id": "giant-fire",
+  "name": "Giant, Fire",
+  "sort_name": "giant fire",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "17 (13)",
+      "value": 17,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "11+2* (+9)",
+      "value": 11,
+      "modifier": 2,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 giant weapon or 1 thrown rock",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "5d6 or 3d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 5,
+            "sides": 6
+          },
+          "label": "or 3d6"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' Unarmored 40' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 40.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Wild 1d3, Lair 1d3",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": {
+        "n": 1,
+        "sides": 3
+      },
+      "lair": {
+        "n": 1,
+        "sides": 3
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 11",
+      "class_name": "Fighter",
+      "level": 11,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E plus 1d10x1000 gp",
+      "types": null,
+      "note": "E plus 1d10x1000 gp"
+    },
+    "xp": {
+      "raw": "1,670",
+      "value": 1670,
+      "note": null
+    }
+  },
+  "description": [
+    "An adult male fire giant is 14 feet tall, has a chest that measures 9 feet around, and weighs about 3,200 pounds. Females are slightly shorter and lighter. Fire giants can live to be 350 years old. Fire giants wear sturdy cloth or leather garments colored red, orange, yellow, or black. Warriors wear helmets and half-plate armor of blackened steel.",
+    "Fire giants are unfriendly to almost all other human, demi-human, and humanoid races, though they sometimes subjugate nearby humanoid races to act as their servants.",
+    "A fire giant can throw large stones up to 200' for 3d6 damage. Fire giants are immune to all fire-based attacks."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Giant, Fire",
+    "variant_label": null,
+    "page": 85,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Giant, Fire"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "dancing-shadow",
+  "name": "Dancing Shadow",
+  "sort_name": "dancing shadow",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19 (m)",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": "(m)"
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 claw + dance",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d6+CON modifier hours die of exhaustion dance",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d6+CON modifier hours die of exhaustion dance"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40’",
+      "modes": null,
+      "note": "40’"
+    },
+    "no_appearing": {
+      "raw": "1d6-1",
+      "dungeon": {
+        "n": 1,
+        "sides": 6,
+        "mod": -1
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "A",
+      "types": [
+        "A"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "The Dancing Shadow is a rare and unusual monster that seemingly requires no sustenance and acts randomly and without reason. Careful observation may reveal patterns in its actions which may suggest some strange or nefarious agenda, but such discoveries often come too late.",
+    "A dancing shadow appears to be a regular shadow at a cursory glance; upon contact with a humanoid creature it latches on, disguising itself as the person’s shadow almost flawlessly. The observant, however, may notice that it never flickers and sometimes is not in the direction that the local light source would cause. It will then remain dormant for a period of several days before striking, often at highly inopportune moments. With a successful attack roll the target must succeed a save vs. Spells. If the save is passed, the shadow will transfer to the nearest humanoid unless it is warded with a circle of salt. If the save fails, the target will lose control of its body to the shadow, causing the victim to dance uncontrollably. At this moment the shadow is vulnerable to attacks from magical weapons and spells. If not saved from its fate, the victim will die of exhaustion in 1d6 (+ Constitution modifier) hours."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dancing Shadow*",
+    "variant_label": null,
+    "page": 19,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dancing Shadow"
+    ],
+    "duplicated_in": []
+  }
+}

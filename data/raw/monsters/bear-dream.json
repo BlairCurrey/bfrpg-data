@@ -1,0 +1,118 @@
+{
+  "id": "bear-dream",
+  "name": "Bear, Dream",
+  "sort_name": "bear dream",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claw+hug, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 claw, 2d8 hug, 1d8 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "claw, 2d8 hug, 1d8 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "A Dream Bear appears like a black bear, but is phantasmal in nature, hazy and partially transparent with misty currents visible within it.",
+    "It attacks by biting and clawing its foes with its front paws; if it succeeds both claw attacks against the same target it performs a hug attack.",
+    "Anyone bitten by a dream bear must save vs. Spells or suffer from a curse known only as “bear in mind.” This curse causes the victim to have vivid, realistic dreams of living as a bear, and strongly compels the afflicted person to behave like a bear. The victim may save vs. Magic Wands to resist these impulses for a day. The curse may be removed with a casting of remove curse. After a month of this curse the victim must save vs. Spells or turn into a dream bear. This check should be performed every month until the curse is removed. This change, if it happens, can only be reversed by a wish.",
+    "Dream bears live in small communities of a dozen or less deep in the most ancient forests of the world. They are fiercely territorial and will fiercely attack interlopers."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Dream",
+    "variant_label": null,
+    "page": 8,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Dream"
+    ],
+    "duplicated_in": []
+  }
+}

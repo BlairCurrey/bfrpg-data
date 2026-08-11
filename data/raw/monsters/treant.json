@@ -1,0 +1,127 @@
+{
+  "id": "treant",
+  "name": "Treant",
+  "sort_name": "treant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 fists",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "fists"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6/2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d8, Lair 1d8",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 8
+      },
+      "lair": {
+        "n": 1,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "A treant is a large, roughly humanoid tree-man. Treants have leaves of deep green in the spring and summer. In the fall and winter the leaves change to yellow, orange, or red, but they rarely fall out. A treant’s legs fit together when closed to look like the trunk of a tree, and a motionless treant is nearly indistinguishable from a tree. A treant is about 30 feet tall, with a “trunk” about 2 feet in diameter. It weighs about 4,500 pounds.",
+    "Treants speak their own language, plus Common and Elvish. Most also can manage a smattering of just about all other humanoid tongues, at least enough to say “Get away from my trees!” Treants prefer to watch potential foes carefully before attacking. They often charge suddenly from cover to trample the despoilers of forests. If sorely pressed, they animate trees as reinforcements.",
+    "A treant can animate trees within 180' at will, controlling up to two trees at a time. It takes one round for a normal tree to uproot itself. Thereafter it moves at a speed of 10' and fights as a treant in all respects. Such trees lose their ability to move if the treant that animated them is incapacitated or moves out of range."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Treant",
+    "variant_label": null,
+    "page": 121,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Treant"
+    ],
+    "duplicated_in": []
+  }
+}

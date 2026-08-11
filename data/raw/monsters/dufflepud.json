@@ -1,0 +1,116 @@
+{
+  "id": "dufflepud",
+  "name": "Dufflepud",
+  "sort_name": "dufflepud",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16 (13)",
+      "value": 16,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 spear",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "spear"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "4d8",
+      "dungeon": {
+        "n": 4,
+        "sides": 8
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 (with Dwarf bonuses)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(with Dwarf bonuses)"
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "The Dufflepud is a strange dwarf-like creature whose primary means of locomotion is its enormous single foot that it uses to make long hops, enabling it to travel at a surprising speed. A dufflepud is of foul temperament, cursing frequently and bemoaning its unique condition. Despite this it is a highly courageous and capable warrior, wielding long spears and shields and wearing heavy chain into combat. A dufflepud is also an excellent miner and fisherman, even able to use its single foot as a canoe.",
+    "Once a day a dufflepud can turn itself invisible as the spell invisibility, although it is loud and clumsy enough that this does not help its ability to sneak around. One in every five dufflepuds is a veteran warrior of 2 Hit Dice (75 XP), and one in every 20 is a dufflepud captain of 3 Hit Dice (145 XP), armored in plate (AC 18) and wielding a notched great axe. The leader of the dufflepuds is known as the chief duffer; he or she has 6 Hit Dice, wears gold gilt plate armor (AC 18) and wields a magical weapon with a bonus of +1 to +3 (as rolled or chosen by the GM), and has an experience point value of 500 XP."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dufflepud",
+    "variant_label": null,
+    "page": 27,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dufflepud"
+    ],
+    "duplicated_in": []
+  }
+}

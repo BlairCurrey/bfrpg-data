@@ -1,0 +1,139 @@
+{
+  "id": "alicorn",
+  "name": "Alicorn",
+  "sort_name": "alicorn",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "unicorn",
+    "name": "Unicorn (and Alicorn)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 hooves/1 horn",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "hooves"
+        },
+        {
+          "count": 1,
+          "label": "horn"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4/2d4/2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "70'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 70.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d8",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 8
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "Unicorns are horselike creatures having a single spirally-twisted horn in the middle of the forehead. A typical adult unicorn grows to 8 feet in length, stands 5 feet high at the shoulder, and weighs 1,200 pounds. Females are slightly smaller and slimmer than males. A unicorn has deep sea-blue, violet, brown, or fiery gold eyes. Males sport a white beard.",
+    "Unicorns normally attack only when defending themselves or their forests. They either charge, impaling foes with their horns like lances, or strike with their hooves. The horn is a +3 magic weapon, though its power fades if removed from the unicorn.",
+    "Three times per day a unicorn can cast cure light wounds by a touch of its horn. Once per day a unicorn can transport itself 360' (as the spell dimension door), and can carry a full load (possibly including a rider) while doing so. A light load for a unicorn is up to 300 pounds; a heavy load, up to 550 pounds.",
+    "An Alicorn resembles a unicorn in all details, save that they always have yellow, orange or red eyes, and (if one gets close enough to see) pronounced, sharp canine teeth. Alicorns are as evil as unicorns are good, using their razor-sharp horns and clawlike hooves as weapons. They attack any weaker creatures for the sheer pleasure of killing, but will try to avoid stronger parties.",
+    "Alicorns cannot heal or transport themselves by magic as unicorns do. However, alicorns may become invisible at will, exactly as if wearing a ring of invisibility."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Unicorn (and Alicorn)",
+    "variant_label": "Alicorn",
+    "page": 123,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Alicorn (and Unicorn)",
+      "Unicorn (and Alicorn)"
+    ],
+    "duplicated_in": []
+  }
+}

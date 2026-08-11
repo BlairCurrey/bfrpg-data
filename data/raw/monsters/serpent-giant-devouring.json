@@ -1,0 +1,99 @@
+{
+  "id": "serpent-giant-devouring",
+  "name": "Serpent, Giant Devouring",
+  "sort_name": "serpent giant devouring",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "24",
+      "value": 24,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "36**",
+      "value": 36,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite, 1 tail or special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "5d8 + poison bite, 5d12 tail, special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 5,
+            "sides": 8
+          },
+          "label": "+ poison bite, 5d12 tail, special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60’",
+      "modes": null,
+      "note": "60’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 20",
+      "class_name": "Fighter",
+      "level": 20,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "18,450",
+      "value": 18450,
+      "note": null
+    }
+  },
+  "description": [
+    "A Giant Devouring Serpent is an enormous snake thousands of feet in length. It has jet-black and extraordinarily hard scales that are covered in faintly-purple pulsating runes. It is the scourge of cities, devouring them entirely and leaving only a featureless crater. They are extraordinarily rare; it is common for there to be not a single sighting in a century.",
+    "It attacks by biting, with a successful hit delivering a potent toxin; the victim must save vs. Poison or die. While biting it may thrash its colossal body around, causing massive destruction to everything around it. Once every 5 rounds it may choose to devour those in its surroundings. This affects all within 100 feet of the mouth of the serpent, dealing 5d6 points of damage and healing the serpent by half of the total damage inflicted. Additionally this will annihilate any buildings or terrain within this 100-foot radius."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Serpent, Giant Devouring",
+    "variant_label": null,
+    "page": 67,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Serpent, Giant Devouring"
+    ],
+    "duplicated_in": []
+  }
+}

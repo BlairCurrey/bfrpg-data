@@ -1,0 +1,114 @@
+{
+  "id": "boar-polar",
+  "name": "Boar, Polar",
+  "sort_name": "boar polar",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "5",
+      "value": 5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 tusk",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "tusk"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 5",
+      "class_name": "Fighter",
+      "level": 5,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "360",
+      "value": 360,
+      "note": null
+    }
+  },
+  "description": [
+    "A Polar Boar is covered in thick mottled white fur and an even thicker layer of fatty blubber. Adults are about 6 feet long and 4 feet high at the shoulder. While quite rare due to the difficulty in domesticating, a polar boar is large enough to be ridden or to pull a sled. They are used by some northern Dwarf clans.",
+    "Due to the extremes of its habitat, a polar boar has an even nastier temperament than a regular boar. It will typically charge and gore its opponent with its sharp tusks. Females and males are equally dangerous. A polar boar is essentially immune to cold environmental effects and even extreme or magical cold causes only half-damage. If a save is involved with such a cold-based effect, it receives a +4 bonus."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Boar, Polar",
+    "variant_label": null,
+    "page": 13,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Boar, Polar"
+    ],
+    "duplicated_in": []
+  }
+}

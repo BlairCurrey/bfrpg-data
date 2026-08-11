@@ -1,0 +1,112 @@
+{
+  "id": "skeleton-pitch",
+  "name": "Skeleton, Pitch",
+  "sort_name": "skeleton pitch",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch or weapon + special",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 or by weapon +special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "or by weapon +special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "B",
+      "types": [
+        "B"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "A Pitch Skeleton is a skeletal undead that is covered in a black oily or tarry substance, giving it a slick and blackened appearance. Unlike other skeletons, a pitch skeleton has a low level of intelligence and evil intent; they will use basic strategies in combat, such as changing opponents after a successful strike so as to ignite as many of their enemies as possible.",
+    "When a pitch skeleton strikes in combat, a thick black substance is left behind which promptly ignites, causing 1d6 points of fire damage on the round following the successful attack. On the next round the fire does 1d4 points of damage, then 1d2 points, and finally a 1 point on the fifth round. Additional successful strikes from the pitch skeleton restarts this process at 1d6 points of damage on the next round.",
+    "Like other skeletons, a pitch skeleton takes only half damage from edged weapons, and only a single point from arrows, bolts, and sling stones (plus any magical bonus). A pitch skeleton is completely immune to fire-based attacks. As with all undead, it can be Turned by a Cleric (as a wraith), and is immune to sleep, charm, and hold magic."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Skeleton, Pitch",
+    "variant_label": null,
+    "page": 68,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Skeleton, Pitch"
+    ],
+    "duplicated_in": []
+  }
+}

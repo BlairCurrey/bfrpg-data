@@ -1,0 +1,114 @@
+{
+  "id": "infernal-spined-devil",
+  "name": "Infernal, Spined Devil",
+  "sort_name": "infernal spined devil",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19 ‡",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8*",
+      "value": 8,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 2 blades (horns) or spines or by weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 + poison or 1d8+2 or 4d6 or by weapon + 2",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "+ poison or 1d8+2 or 4d6 or by weapon + 2"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4+1, Lair 3d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4,
+        "mod": 1
+      },
+      "lair": {
+        "n": 3,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "945",
+      "value": 945,
+      "note": null
+    }
+  },
+  "description": [
+    "A Spined Devil is a fearsome beastman who stands taller than the tallest man. A spined devil appears to be a powerfully-built humanoid with thick gray hides of leather-like scales and small thorny spines protruding from the crevices. A pair of thick bony blades protrude from its elbows; these blades can be retracted into the monster's body at will. A male will also have an impressive rack of curved horns protruding from its head. Spined devils tend to favor spears and swords as weapons.",
+    "Magic or magical weapons are needed to harm a spined devil, which are immune to non-magical fire and poison; further, they take only half damage from magical fire. The bite of a spined devil is poisonous, but not fatal; anyone bitten must make a saving throw vs. Poison or fall unconscious for 1d6 minutes. Once every 1d6 rounds, a spined devil can fire a burst of small barbed spines from its arms and legs, covering a 5 foot radius around the monster; any creature within the area takes 4d6 points of damage from the spines. A successful saving throw vs. Dragon Breath reduces damage from this attack by half."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Infernal, Spined Devil*",
+    "variant_label": null,
+    "page": 42,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Infernal, Spined Devil",
+      "Spined Devil (Infernal)"
+    ],
+    "duplicated_in": []
+  }
+}

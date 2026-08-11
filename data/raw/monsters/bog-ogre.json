@@ -1,0 +1,105 @@
+{
+  "id": "bog-ogre",
+  "name": "Bog Ogre",
+  "sort_name": "bog ogre",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4+1",
+      "value": 4,
+      "modifier": 1,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 fists + swallow",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 fist + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "fist + special"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30’",
+      "modes": null,
+      "note": "30’"
+    },
+    "no_appearing": {
+      "raw": "1d6, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D + 2d10x100 gp",
+      "types": null,
+      "note": "D + 2d10x100 gp"
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bog Ogre is a magical crossbreed between an ogre and a wug (see the Basic Fantasy Field Guide Volume 1). Believed to have been created by some demented wizard in ages past, a bog ogre looks like a standard ogre in most respects, but has warty green skin, a grotesquely-wide mouth, and generally frog-like features. Each is 8 foot to 10 foot tall and weighs anywhere from 400 to 500 pounds. Like a common ogre, a bog ogre tends to carry large sacks containing acquired treasures.",
+    "Due to its powerful stature, a bog ogre attacks with its massive fists. If both attacks hit and the target is Halfling-sized or smaller, the bog ogre will attempt to stuff the hapless victim into its frog-like maw and swallow it whole. The target may make a saving throw vs. Death Ray. If successful, the victim has managed to break free of the bog ogre's grip and has avoided being eaten. If the save fails, the target is swallowed whole and suffers 1d6 points of damage each round until killed or cut free of the bog ogre's stomach (the stomach is sufficiently cramped that swallowed characters may not attack from within)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Ogre, Bog",
+    "variant_label": null,
+    "page": 13,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bog Ogre"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "nazgorean-hydramander",
+  "name": "Nazgorean, Hydramander",
+  "sort_name": "nazgorean hydramander",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "nazgorean",
+    "name": "Nazgorean"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18 to 21",
+      "value": null,
+      "range": {
+        "min": 18,
+        "max": 21
+      },
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "8 to 12 (AB +10)",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 8,
+        "max": 12
+      },
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "5 to 8 bites",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6(x5 to x8)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "(x5 to x8)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Lair 1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": 1,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 8 to 12",
+      "class_name": "Fighter",
+      "level": 8,
+      "as_hit_dice": false,
+      "note": "to 12"
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "8 HD 825; 9 HD 1075; 10 HD 1,300;11 HD 1,575; 12 HD 1,875",
+      "value": 8,
+      "note": "HD 825; 9 HD 1075; 10 HD 1,300;11 HD 1,575; 12 HD 1,875"
+    }
+  },
+  "description": [
+    "The term Nazgorean refers to any of a group of monstrous otherworldly creatures believed to be from a realm or dimension called Nazgor. Little is known about this realm or its inhabitants, but all that have been encountered so far share a few common traits.",
+    "In general, a being from Nazgor has a grayish cast to its skin, which is usually wet and slimy. It suffers damage when exposed to sunlight and/or dry air. Sunlight alone causes 1d4 points of damage per hour, as does dry air; exposure to both causes 1d8 points of damage per hour unless the being can periodically wet its skin and move into areas of shadow or darkness.",
+    "Nazgoreans are truly alien, so much so that their brains are effectively immune to all forms of sleep, charm, or hold magic. Attempting to read the mind of a Nazgorean (via ESP, for example) causes the character who made the attempt to save vs. Spells or become confused (as the spell) for 2d6 rounds. Those which are apparently sentient cannot learn any normal language, nor is it generally possible for normal characters or creatures to learn their language (if indeed they have one; none have ever been witnessed engaging in any sort of conversation). Finally, they cannot perform magic in any normal way; even magic items that normally work for any character or creature will not function in their hands.",
+    "A Hydramander is a multi-headed creature from the dimension of Nazgor. The body of a hydramander is similar to the body of a hydra; however, the hydramander has no eyes. It depends on sound to locate prey (treat as Darkvision out to 60 feet). Thus, a silent opponent is as good as invisible to the monster.",
+    "The individual heads of a hydramander may be attacked; 12 points of damage must be dealt to disable each head."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Nazgorean, Hydramander",
+    "variant_label": null,
+    "page": 52,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Nazgorian, Hydramander",
+      "Hydramander (Nazgorian)"
+    ],
+    "duplicated_in": []
+  }
+}

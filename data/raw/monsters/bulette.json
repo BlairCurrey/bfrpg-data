@@ -1,0 +1,130 @@
+{
+  "id": "bulette",
+  "name": "Bulette",
+  "sort_name": "bulette",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "22",
+      "value": 22,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9** (AB +8)",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": "(AB +8)"
+    },
+    "attacks": {
+      "raw": "1 bite/2 claws or 4 claws",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d8/2d6/2d6 or 2d6(x4)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 8
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "or 2d6(x4)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Burrow 10'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "burrow",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,225",
+      "value": 1225,
+      "note": null
+    }
+  },
+  "description": [
+    "The Bulette (pronounced Boo-lay) is a terrifying predator that lives only to eat. Almost 10 feet tall and 15 feet long, it resembles something akin to a gigantic armadillo crossed with a snapping turtle. A bulette moves by quickly burrowing through the earth, leaping out to attack those on the surface.",
+    "A bulette attacks anything it regards as edible, biting for 3d8 points of damage and clawing for 2d6 points of damage with each fore claw. It can leap 10 feet through the air and attack prey with all four claws but cannot bite with such an attack. If somehow one gets on top of a bulette, the area behind its head plates is only AC 15. It is effectively immune to most types of attacks while burrowing.",
+    "A bulette senses vibrations in the earth, and is able to sense positions and numbers of creatures with a range of 60 feet while burrowing."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Bulette",
+    "variant_label": null,
+    "page": 15,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Bulette"
+    ],
+    "duplicated_in": []
+  }
+}

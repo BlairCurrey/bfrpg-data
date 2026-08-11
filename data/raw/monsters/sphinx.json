@@ -1,0 +1,128 @@
+{
+  "id": "sphinx",
+  "name": "Sphinx",
+  "sort_name": "sphinx",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12* (AB +10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "2 claws",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "claws"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4+5/2d4+5",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4,
+            "mod": 5
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4,
+            "mod": 5
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' Fly 40' (20')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 40.0,
+          "encounter_feet": 20.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 12",
+      "class_name": "Fighter",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E",
+      "types": [
+        "E"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,975",
+      "value": 1975,
+      "note": null
+    }
+  },
+  "description": [
+    "A Sphinx is a massive winged lion with a human-like face. A typical sphinx is nearly 10 feet long and weighs over 800 pounds. A sphinx has Darkvision with a range of 60 feet, and can detect magic and detect invisible automatically. It can speak all languages of men and dragons, as well as its own tongue. It prefers witty discourse over open combat, but will defend itself and its home if threatened.",
+    "Because its flight is rather clumsy, a sphinx prefers to fight on the ground, tearing with its razor-sharp claws. A sphinx's roar causes all creatures within 100 feet to be affected with fear for 2d6 rounds (as the spell) unless they save vs. Spells. After a roar, a sphinx must wait 1d4 rounds before roaring again. A sphinx casts spells as either a Magic-user (40%), Cleric (40%), or sometimes as both (20%) equivalent to half its HD (6th level)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Sphinx",
+    "variant_label": null,
+    "page": 70,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Sphinx"
+    ],
+    "duplicated_in": []
+  }
+}

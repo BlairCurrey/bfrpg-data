@@ -1,0 +1,114 @@
+{
+  "id": "dynamo",
+  "name": "Dynamo",
+  "sort_name": "dynamo",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "3 lightning bolts",
+      "parsed": [
+        {
+          "count": 3,
+          "label": "lightning bolts"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "Fly 40'",
+      "modes": [
+        {
+          "type": "fly",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "2d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "A Dynamo is a six inch metal sphere that floats a few feet off the ground and is enveloped by an aura of lightning. This lightning ranges from a pale blue to a deep purple. Anyone who touches the lightning with something conductive (such as a metal sword) must save vs. Spells or receive a -3 penalty on attack rolls due to numbness for 1 turn. This penalty is not cumulative.",
+    "A dynamo fires bolts of lightning at its foes. Despite appearances these spheres are quite cowardly, each making a morale check at half health."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Dynamo",
+    "variant_label": null,
+    "page": 28,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Dynamo"
+    ],
+    "duplicated_in": []
+  }
+}

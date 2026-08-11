@@ -1,0 +1,112 @@
+{
+  "id": "brownie",
+  "name": "Brownie",
+  "sort_name": "brownie",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19 ‡ (also invisibility)",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": "(also invisibility)"
+    },
+    "hit_dice": {
+      "raw": "1**",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 miniature weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "miniature weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d2",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 2
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Magic-User: 1 (with bonuses)",
+      "class_name": "Magic-User",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": "(with bonuses)"
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "49",
+      "value": 49,
+      "note": null
+    }
+  },
+  "description": [
+    "A Brownie is a small fey being closely related to pixies and sprites, as it is an elf-like creature about 2 feet tall. A brownie is able to shape-change at will into the form of a small deer, hawk, or an otter. A brownie is industrious and predisposed to tinkering with and fixing things. In all forms the brownie has Darkvision with a range of 60 feet. A brownie can speak Common as well as the languages of pixies and sprites.",
+    "In its natural humanoid form, a brownie attacks with its miniature weapon, sometimes with paralytic poison applied (save vs. Poison or be held for 2d4 rounds as per the hold person spell). In its other forms, see the relevant monster entry in the Core Rules; none of these other forms will have the poison attack. In addition to its weapon attack, a brownie has several magical qualities available in any of its forms. It can detect magic at will, become invisible at will, and once per day can cast confusion as a 7th level caster. A brownie can attack while completely invisible without disrupting the effect (generally each opponent must take a -4 penalty on attacks against the brownie).",
+    "Silver or magical weapons are required to strike a brownie. So long as one has at least 1 hit point remaining, it regenerates 1 hit point each round; however, if reduced below 1 hp a brownie will die like any other creature. A brownie saves against magic (including wands) with a +4 bonus, and has a +1 bonus with respect to paralysis or petrify saves."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Brownie*",
+    "variant_label": null,
+    "page": 14,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Brownie"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "bear-migou",
+  "name": "Bear, Migou",
+  "sort_name": "bear migou",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6*",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite, 1 hug or 1 spell",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 claw, 1d12 bite, 2d6 hug, spell (see below)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "claw, 1d12 bite, 2d6 hug, spell (see below)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "555",
+      "value": 555,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "The Migou, or Yueh-Teh, is strange, magical creature. Migou are solitary; mating is a yearly event and a female gives birth to live young that follow her around for a year before going their own way. The migou is a relentless and extremely savage predator, preferentially attacking humanoids and canines as delicacies. The migou’s hind paws bear a strange resemblance to humanoid feet, and they can move rapidly on two legs as well as four. The front paws of the migou are covered in long shaggy fur, and its claws run in a vertical row on the front paws, resembling a spiky fin.",
+    "Migou have a mental power which make them a vastly more formidable opponent than a normal bear. This attack is called phantasmal visions and is a form of illusion that creates an effect similar to hold person. Any normal living creature within a 60-foot radius of the migou must save vs. Paralysis or enter a kind of mental freeze, standing still and staring off into space for at most ten minutes. Each time a paralyzed victim suffers an injury he or she may immediately re-roll this saving throw. Creatures within the area who make their saving throw are not immune, and must save again if the migou uses its power again. If the migou chooses to use this power it must forego its normal attacks. Migou are immune to the powers of other migou."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Migou",
+    "variant_label": null,
+    "page": 9,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Migou"
+    ],
+    "duplicated_in": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "gorophont",
+  "name": "Gorophont",
+  "sort_name": "gorophont",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 punch, 1 weapon or 1 trample",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 punch, by weapon, 3d6 trample",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "punch, by weapon, 3d6 trample"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d4, Lair 5d4",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 5,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,075",
+      "value": 1075,
+      "note": null
+    }
+  },
+  "description": [
+    "A Gorophont is a centaur-type creature, with the upper body of a gorilla and the lower body of a small elephant. It is a fierce territorial creature, and typically fights with a very large lance.",
+    "A gorophont is a great tracker and hunter. It only has a 1 in 6 chance of being surprised. A gorophont also has a 1 in 6 chance of casually observing tracks on the road, and a 3 in 6 chance to actively track a quarry; against known quarries, this increases to a 5 in 6 chance.",
+    "There is a 1 in 10 chance that a gorophont will be a silverback; these have an extra +2 to any damage roll, a morale score of 12, and are worth 1,150 XP. Any gorophont fighting alongside a silverback counts its morale as if it where 12; the loss of a silverback results in a morale check with a -6 penalty."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Gorophont",
+    "variant_label": null,
+    "page": 41,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Gorophont"
+    ],
+    "duplicated_in": []
+  }
+}

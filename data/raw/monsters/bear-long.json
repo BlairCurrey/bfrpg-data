@@ -1,0 +1,113 @@
+{
+  "id": "bear-long",
+  "name": "Bear, Long",
+  "sort_name": "bear long",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "bear",
+    "name": "Bear"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "7",
+      "value": 7,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite + hug + additional set of legs",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 2d6 bite, 2d6 hug, use of additional sets of legs until a claw attack misses. (see below)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 2d6 bite, 2d6 hug, use of additional sets of legs until a claw attack misses. (see below)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (20’)",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(20’)"
+    },
+    "no_appearing": {
+      "raw": "1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 7",
+      "class_name": "Fighter",
+      "level": 7,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "670",
+      "value": 670,
+      "note": null
+    }
+  },
+  "description": [
+    "Bears attack by rending their opponent with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
+    "A Long Bear is an abomination created by some botched growth or enlargement magic. An adult is over 30 feet long and has a dozen legs. They may be found in a variety of colors ranging from black to golden tan.",
+    "It attacks first with its claws and powerful bite. Where a normal bear only has one pair of forelegs with which to hug, a long bear effectively has many pairs of forelegs; if both of its normal claw attacks hit, it hugs for an additional 2d6 points of damage, and may roll two additional attacks for the second pair of forelegs, doing the same claw damage as for the first. If both of these attacks hit, it may proceed to the next pair in the same way. If any of the attacks miss the next pair of legs are needed for balance and the attacks stop. The opponents size will determine how many pairs of legs can be used for attacks against a single opponent. If the opponent is small one pair of legs can be used, two pair if the opponent is medium (i.e. man sized), and at most three pair if the opponent is large sized. If a long bear's attacks are not all against the same opponent, it may not hug, but if both paws in one \"rank\" hit, it may then attack with the next rank, and even a third if both of the second-rank attacks hit. In no case can it perform a hug if it has attacked more than one opponent in the round."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Bear, Long",
+    "variant_label": null,
+    "page": 9,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Bear, Long"
+    ],
+    "duplicated_in": []
+  }
+}

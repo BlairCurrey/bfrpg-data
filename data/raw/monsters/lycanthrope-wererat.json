@@ -1,0 +1,124 @@
+{
+  "id": "lycanthrope-wererat",
+  "name": "Lycanthrope, Wererat",
+  "sort_name": "lycanthrope wererat",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "lycanthrope",
+    "name": "Lycanthrope"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "13 †",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "silver_or_magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite or 1 weapon",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or 1d6 or by weapon",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or 1d6 or by weapon"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8, Wild 2d8, Lair 2d8",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 2,
+        "sides": 8
+      },
+      "lair": {
+        "n": 2,
+        "sides": 8
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "Lycanthropes are humans who can transform themselves into animals. In its natural form, a lycanthrope looks like any other human, though those who have been afflicted for a long time tend to acquire features reminiscent of their animal forms. In animal form, a lycanthrope resembles a powerful version of the normal animal, but on close inspection, its eyes (which often glow red in the dark) show a faint spark of unnatural intelligence.",
+    "Lycanthropy is spread like a disease. Any human who loses half or more of his or her hit points due to lycanthrope bite and/or claw attacks will subsequently contract the same form of lycanthropy in 3d6 days. For demi-humans and humanoids, contracting the disease is fatal in the same time period. A cure disease cast before the onset is complete will stop the progress of the disease, but once the time has elapsed, the transformation is permanent.",
+    "In animal form, lycanthropes may be hit only by silver or magical weapons.",
+    "A wererat in human form tends to be a thin, wiry individual of shorter than average height, with eyes constantly darting around. A wererat's nose and mouth may twitch if he or she is excited. Males often wear thin, ragged mustaches.",
+    "In addition to assuming the form of a giant rat, wererats can assume an intermediate form (a “ratman”). The ratman form shares the animal form's immunity to normal weapons, and can deliver an identical bite, but in this form the wererat may use a normal weapon instead of biting. Note that the wererat in ratman form cannot bite and use a weapon in the same round.",
+    "Unlike most lycanthropes, wererats prefer to inhabit civilized areas, particularly cities. They frequently lair in sewers or other underground areas, coming out by night to steal from or kill city folk."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 107,
+    "heading": "Lycanthrope, Wererat*",
+    "variant_label": null,
+    "page": 103,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Lycanthrope, Wererat"
+    ],
+    "duplicated_in": []
+  }
+}

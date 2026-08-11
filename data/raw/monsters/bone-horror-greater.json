@@ -1,0 +1,125 @@
+{
+  "id": "bone-horror-greater",
+  "name": "Bone Horror, Greater",
+  "sort_name": "bone horror greater",
+  "flags": {
+    "special_weapon_required": true
+  },
+  "family": {
+    "id": "bone-horror",
+    "name": "Bone Horror"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "19 ‡",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": "magic",
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "12* (AB +10)",
+      "value": 12,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "2 claws or 1 sting",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10+4/1d10+4 or 1d6+poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10,
+            "mod": 4
+          },
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10,
+            "mod": 4
+          },
+          "label": "or 1d6+poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Varies",
+      "dungeon": null,
+      "wild": null,
+      "lair": null,
+      "note": "Varies"
+    },
+    "save_as": {
+      "raw": "Cleric: 12",
+      "class_name": "Cleric",
+      "level": 12,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,975",
+      "value": 1975,
+      "note": null
+    }
+  },
+  "description": [
+    "A Bone Horror is a large, vaguely humanoid creature constructed from bones and parts from several creatures, magically animated in service to its master. One has a massive zombie-like head flanked by twin skulls, large desiccated bat wings, and a gigantic scorpion-like tail. The bone horror attacks with its two sharp claws or its skeletal stinger; those struck by it must save vs. Poison or die.",
+    "Magical weapons, fire, or spells are required to damage a bone horror. One can be Turned by a Cleric (as a wight). As with other undead creatures, they are immune to sleep, charm or hold spells.",
+    "A Greater Bone Horror is simply a much larger and stronger version of the bone horror. The save against the greater bone horror's poison sting is made at a -4 penalty. Greater bone horrors are Turned as vampires."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Bone Horror*",
+    "variant_label": "Greater",
+    "page": 13,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Bone Horror, Greater"
+    ],
+    "duplicated_in": []
+  }
+}

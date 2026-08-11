@@ -1,0 +1,107 @@
+{
+  "id": "ettin",
+  "name": "Ettin",
+  "sort_name": "ettin",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "13 (AB +10)",
+      "value": 13,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(AB +10)"
+    },
+    "attacks": {
+      "raw": "2 weapons",
+      "parsed": [
+        {
+          "count": 2,
+          "label": "weapons"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "By weapon",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 13",
+      "class_name": "Fighter",
+      "level": 13,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7",
+      "value": 7,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "J (Y in lair)",
+      "types": null,
+      "note": "J (Y in lair)"
+    },
+    "xp": {
+      "raw": "2,175",
+      "value": 2175,
+      "note": null
+    }
+  },
+  "description": [
+    "An Ettin is a vicious and unpredictable hunter. An ettin rarely bathes, resulting in grimy and dirty skin resembling a thick, gray hide. An adult ettin is about 13 feet tall. It has no language of its own, but speaks a pidgin of orc and giant. Creatures that can speak any of these languages can understand only bits and pieces of an ettin’s speech.",
+    "Although an ettin is not very intelligent, it is a cunning fighter, preferring to ambush victims rather than charge into a fair fight. An ettin typically wields a spear in each hand, adding +4 to damage rolls due to its great strength. Because each arm is controlled by one head, the ettin does not suffer penalties for attacking with two weapons.",
+    "An ettin is almost never surprised. The GM rolls once for each head, and only if both heads fail will the monster suffer surprise."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 42,
+    "heading": "Ettin",
+    "variant_label": null,
+    "page": 31,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Ettin"
+    ],
+    "duplicated_in": []
+  }
+}

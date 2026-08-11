@@ -1,0 +1,112 @@
+{
+  "id": "syrinx",
+  "name": "Syrinx",
+  "sort_name": "syrinx",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "19",
+      "value": 19,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d10 claw, 1d6 + poison bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 10
+          },
+          "label": "claw, 1d6 + poison bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 2d6, Lair 2d6x5",
+      "dungeon": null,
+      "wild": {
+        "n": 2,
+        "sides": 6
+      },
+      "lair": null,
+      "note": "Lair 2d6x5"
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "The Syrinx is a quadrupedal insect-like creature with four long segmented legs ending in long and sharp blade-like protrusions. It stands 9 feet tall with its legs supporting a central torso, plated in shimmering black chitin, with two arms identical to its legs. The torso ends in a bulbous appendage covered in matte white eyes of various sizes as well as a pair of spiked and razor sharp mandibles.",
+    "Extremely aggressive, the syrinx commonly exhibits swarm behavior in combat and will attack intelligently, preferring opponents with little to no armor. The syrinx prefers to attack by clawing at its victims with its forelegs. If both attacks hit a single enemy, it will be impaled and then the syrinx will bite its enemy, injecting poison. This is oddly enough less poisonous than its flesh and saves at a -3.",
+    "If injured, its insides are spongy, porous, and matte white, with many smaller creatures existing within. Wounds will leak a viscous black liquid that will quickly solidify and then sublime into the air as a dark poisonous gas. The flesh and liquids are extremely poisonous and any attempt to consume them will require a save vs. Poison at a penalty of -5.",
+    "The syrinx is a nocturnal hunter and lives primarily underground. Its long, blade-like limbs are excellent at mining and it tends to carve its hive into solid rock, creating perfectly circular passages 15-20 feet across; it also secretes a hard black resin onto the walls. The passages created can extend for miles in all directions depending on the size of the hive, and will join together at several spherical central chambers.",
+    "The cry of the syrinx has been described as a single high-pitched and baleful note that fluctuates slightly and known to inflict gut-wrenching fear upon those who hear it, even if they do not know of the creature it belongs to. Any within earshot must roll beneath their Wisdom on 1d20 or flee in terror. Creatures and characters above 6 HD are immune to this effect unless extremely cowardly."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Syrinx",
+    "variant_label": null,
+    "page": 73,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Syrinx"
+    ],
+    "duplicated_in": []
+  }
+}

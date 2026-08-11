@@ -1,0 +1,120 @@
+{
+  "id": "snake-uktena",
+  "name": "Snake, Uktena",
+  "sort_name": "snake uktena",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "9*",
+      "value": 9,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Swim 30'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 9",
+      "class_name": "Fighter",
+      "level": 9,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9",
+      "value": 9,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "J, L",
+      "types": [
+        "J",
+        "L"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,150",
+      "value": 1150,
+      "note": null
+    }
+  },
+  "description": [
+    "The Uktena is a great horned water serpent as big around as a tree trunk with a bright blazing crest on its forehead and scales that glow along the edges like some inner fire. Some have described the horns as ram-like and others as moose or stag antlers. It does not use the horns for attack. Uktena fear thunderbirds and will usually retreat to watery depths when one is near. An uktena keeps some treasures in its lair, generally acquired from victims.",
+    "The uktena's bite is powerful and those bitten must also save vs. Poison with a -2 penalty or fall comatose immediately and die within 2d4 turns. Making matters worse, the uktena's brilliant crest allows it to charm monster once per turn; those affected will simply move towards the horned serpent and remain charmed so that the uktena may consume them at leisure. An opponent that averts its gaze, is blinded, or otherwise cannot see the jewel-like crest will not be affected by the charm attack."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg2",
+    "book_release": 49,
+    "heading": "Snake, Uktena",
+    "variant_label": null,
+    "page": 70,
+    "page_valid_for_release": 32,
+    "index_names": [
+      "Snake, Uktena"
+    ],
+    "duplicated_in": []
+  }
+}
