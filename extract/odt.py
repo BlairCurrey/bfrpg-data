@@ -82,22 +82,26 @@ class Table:
         return self.el.get(f"{{{TABLE}}}name")
 
     def rows(self) -> list[list[str]]:
-        """Cell text per row. Covered (merged) cells yield empty strings so
-        column positions stay aligned; spanned cells repeat their text."""
+        """Cell text per row, column-aligned: a cell spanning k columns has
+        its text repeated into all k positions (so a value like
+        ``-- special --`` spanning three variant columns reaches each one),
+        and the covered-table-cell placeholders it shadows are skipped."""
         out: list[list[str]] = []
         for row in self.el.findall("table:table-row", NS):
             cells: list[str] = []
+            skip = 0
             for cell in row:
                 ln = _local(cell)
                 if ln == "covered-table-cell":
-                    cells.append("")
+                    if skip > 0:
+                        skip -= 1
+                    else:
+                        cells.append("")
                 elif ln == "table-cell":
                     text = " ".join("".join(cell.itertext()).split())
                     span = int(cell.get(f"{{{TABLE}}}number-columns-spanned", "1"))
-                    cells.append(text)
-                    # mark the spanned width so callers can detect it if needed;
-                    # covered cells that follow will pad the remaining columns
-                    _ = span
+                    cells.extend([text] * span)
+                    skip = span - 1
             out.append(cells)
         return out
 

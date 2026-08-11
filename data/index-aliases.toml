@@ -1,0 +1,35 @@
+# Curated resolution for Monster Index entries that cannot be matched to a
+# record mechanically — index typos and renames between the index release and
+# the book releases we parse. This is oracle-matching metadata, not monster
+# data: no stats live here, only "index entry name → record id" with a reason.
+# The build fails if an alias stops applying (the record id disappeared or the
+# index entry vanished) — that is the signal an upstream release fixed it.
+
+# Records that legitimately have no Monster Index entry. The build fails on
+# any record missing from the index that is not listed here, and on any listed
+# record that starts matching (stale entry).
+[known_missing_from_index]
+"horse-war" = "index omits the domestic Beasts of Burden variants (War Horse, Mule, Pony)"
+"mule" = "index omits the domestic Beasts of Burden variants (War Horse, Mule, Pony)"
+"pony" = "index omits the domestic Beasts of Burden variants (War Horse, Mule, Pony)"
+"fish-giant-barracuda" = "index lists only 'Fish, Huge Barracuda'; the Giant column of the same core entry is unindexed"
+
+[aliases]
+"Tianothere" = { record = "titanothere", reason = "index typo: core r107 heading is 'Titanothere'" }
+"Dragophant, Alpha" = { record = "bull-dragophant", reason = "FG2 r49 renamed the Alpha variant to 'Bull Dragophant'" }
+"Bear, Porcupine" = { record = "bear-quill-huge", reason = "FG2 r49 folded 'Bear, Porcupine' (7 HD per the index's by-HD listing) into 'Bear, Quill' as the Huge variant (HD 7)" }
+"Bear, Quill-Bear" = { record = "bear-quill-common", reason = "FG2 r49 folded 'Bear, Quill-Bear' (5 HD per the index's by-HD listing) into 'Bear, Quill' as the Common variant (HD 5)" }
+"Nazgorian, Digester" = { record = "nazgorean-digester", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Digester (Nazgorian)" = { record = "nazgorean-digester", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Nazgorian, Eelbat" = { record = "nazgorean-eelbat", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Eelbat (Nazgorian)" = { record = "nazgorean-eelbat", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Nazgorian, Frogman" = { record = "nazgorean-frogman", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Frogman (Nazgorian)" = { record = "nazgorean-frogman", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Nazgorian, Gray Render" = { record = "nazgorean-gray-render", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Gray Render (Nazgorian)" = { record = "nazgorean-gray-render", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Nazgorian, Hydramander" = { record = "nazgorean-hydramander", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Hydramander (Nazgorian)" = { record = "nazgorean-hydramander", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Nazgorian, Nehnite" = { record = "nazgorean-nehnite", reason = "FG2 r49 respelled 'Nazgorian' as 'Nazgorean'" }
+"Nehnite (Nazgorian)" = { record = "nazgorean-nehnite", reason = "FG2 r49 respelled 'Nazgorian' as 'Nazgorean'" }
+"Nazgorian, Spiderwolf" = { record = "nazgorean-spiderwolf", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
+"Spiderwolf (Nazgorian)" = { record = "nazgorean-spiderwolf", reason = "FG1 r42 respelled 'Nazgorian' as 'Nazgorean'" }
