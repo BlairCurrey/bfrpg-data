@@ -27,33 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite or 6 spikes (180' range)",
+      "raw": "2 claws, 1 biteor 1d8 spikes (180' range)",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/2d4 or 1d6 per spike",
+      "raw": "1d4 claw, 2d4 bite, 1d6 spike",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 4
-          },
-          "label": "or 1d6 per spike"
+          "label": "claw, 2d4 bite, 1d6 spike"
         }
       ],
       "note": null
@@ -118,13 +104,14 @@
     }
   },
   "description": [
-    "Manticores look like an overgrown lion with thick leathery wings and an ugly humanoid face, often like that of a human or bearded dwarf. Their tail ends in an assortment of spikes, which the beast may fire as projectiles; a maximum of 24 are available, and the manticore regrows 1d6 per day. A typical manticore is about 10 feet long and weighs about 1,000 pounds.",
-    "Manticores are vicious predators, having a preference for human flesh. They will use their ranged attacks to “soften up” potential prey before closing to melee."
+    "Manticores look like an overgrown lion with thick leathery wings and an ugly bearded humanoid face, often like that of a human or dwarf. Their tail ends in an assortment of spikes, which the beast may fire as projectiles; a maximum of 24 are available, and the manticore will launch a random number (1d8, as shown above) each time it chooses to use this attack. The creature will regrow just 1d6 spikes per day after expending them, so they will often delay using them against weaker opponents who they think they can easily dispatch.",
+    "An adult manticore is big, with an average weight of 1,000 pounds and a length (not including tail) of around 8 feet.",
+    "Manticores are vicious carnivores with a preference for human flesh. They will use their ranged attacks to \"soften up\" larger or more dangerous-looking prey before closing to melee range."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Manticore",
     "variant_label": null,
     "page": 104,

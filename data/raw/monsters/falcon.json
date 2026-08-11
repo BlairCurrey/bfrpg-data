@@ -1,0 +1,99 @@
+{
+  "id": "falcon",
+  "name": "Falcon",
+  "sort_name": "falcon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "½ (1d4 hit points)",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(1d4 hit points)"
+    },
+    "attacks": {
+      "raw": "2 talons, 1 beak",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 talon, 1d4 beak",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "talon, 1d4 beak"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10’ Fly 160’(10’)",
+      "modes": null,
+      "note": "10’ Fly 160’(10’)"
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "Falcons are birds with wingspans of 16 to 20 inches; they stand about 1.5 to 2 feet tall and weigh about 3 pounds. These are the most popular of the hunting birds used by royalty. Falcons can only carry prey up to 1 pound. They will hunt snakes, small rodents, and even other birds such as wild ducks. Falcons appear in a variety of colors, typically ranging from dark gray on top to white with dark stripes on the bottom; kestrels, a variety of falcon, have reddish brown to dark brown feathers with dark stripes. A falcon typically attacks prey by diving, striking first with the talons before making the kill with its sharp beak."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Falcon",
+    "variant_label": null,
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

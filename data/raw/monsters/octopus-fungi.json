@@ -32,21 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6 or 1d6/1d10",
+      "raw": "1d6 tentacle, 1d10 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "or 1d6"
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 10
-          },
-          "label": null
+          "label": "tentacle, 1d10 bite"
         }
       ],
       "note": null
@@ -97,12 +90,12 @@
     }
   },
   "description": [
-    "An Octopus Fungi appears similar to other giant fungi such as shriekers. If anyone tries to pass an octopus fungi, it will \"unfurl\" into a single long tentacle and try to wrap around the victim and drag him or her back to the biting core. A normal attack roll is made; a hit deals 1d6 points of damage from the clawed grasping sucker and a victim must save vs. Dragon Breath, or be drug back to the core the next round. If pulled into the body, two attacks will be made (the tentacle and the mouth) with a +4 bonus each."
+    "An Octopus Fungi appears similar to other giant fungi such as shriekers. If anyone tries to pass an octopus fungi, it will \"unfurl\" into a single long tentacle and try to wrap around the victim and drag them back to the biting core. A normal attack roll is made; a hit deals 1d6 points of damage from the clawed grasping sucker and a victim must save vs. Dragon Breath, or be drug back to the core the next round. If pulled into the body, two attacks will be made (the tentacle and the mouth) with a +4 bonus each."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Octopus Fungi",
     "variant_label": null,
     "page": 53,

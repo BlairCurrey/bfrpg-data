@@ -27,12 +27,12 @@
       "note": null
     },
     "attacks": {
-      "raw": "Special",
+      "raw": "Poison (if successful digest of victim)",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "Special",
+      "raw": "1 HP (save vs. Paralysis) touch, if touch successful 1d6/round digestive acid",
       "parsed": null,
       "note": null
     },
@@ -71,8 +71,10 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "None",
-      "types": [],
+      "raw": "V",
+      "types": [
+        "V"
+      ],
       "note": null
     },
     "xp": {
@@ -82,13 +84,13 @@
     }
   },
   "description": [
-    "A Flying Man-Of-Wars is a horse-sized flying jellyfish with a distinctive crest like a sail. Its body is filled with hot air, allowing it to float about 20 feet off the ground, with its tentacles hanging below. Any creature touched by its tentacles takes only 1 damage, but must save vs. Paralysis or be stunned for 1d4 rounds due to its paralyzing venom. The flying man-of-war will then pull itself down to its prey (if it weighs more than 100lbs) or lift its prey up to its body and begin digesting it, dealing 1d6 points of damage per round.",
+    "A Flying Man-Of-War is a horse-sized flying jellyfish with a distinctive crest like a sail. Its body is filled with hot air, allowing it to float about 20 feet off the ground, with its tentacles hanging below. Any creature touched by its tentacles takes only 1 damage, but must save vs. Paralysis or be stunned for 1d4 rounds due to its paralyzing venom. The flying man-of-war will then pull itself down to its prey (if it weighs more than 100lbs) or lift its prey up to its body and begin digesting it, dealing 1d6 points of damage per round.",
     "If a flying man-of-war takes at least 6 points of damage from a single attack, its envelope is punctured and it swiftly falls to the ground, immobile; its tentacles will collapse in a 10 feet radius around it and remain poisonous."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Flying Man-of-War",
     "variant_label": null,
     "page": 32,

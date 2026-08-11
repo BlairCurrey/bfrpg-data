@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "13 ‡",
+      "raw": "13 (m)",
       "value": 13,
       "range": null,
       "unarmored": null,
@@ -104,15 +104,15 @@
     }
   },
   "description": [
-    "A shadow can be difficult to see in dark or gloomy areas but stands out starkly in brightly illuminated places. They lurk in dark places, waiting for living prey to happen by. A shadow is 5 to 6 feet tall and is weightless. Shadows cannot speak intelligibly. Despite their strange nature and appearance, shadows are not undead monsters, and thus cannot be Turned by a Cleric.",
-    "A shadow's attack does 1d4 damage (from cold) and drains 1 point of Strength from the victim. Victims reduced to 2 or fewer points of Strength collapse and become unable to move; those reduced to 0 Strength die and rise as shadows a day later (at nightfall). Otherwise, Strength points lost to shadows are recovered at a rate of 1 point per turn.",
-    "Due to their incorporeal nature, shadows cannot be harmed by non-magical weapons."
+    "A shadow is an incorporeal monster, literally a kind of living shadow. Only magical weapons will harm one. They have a generally humanoid shape and are around 5 to 6 feet in height, so that at a glance one might appear to be an actual shadow. Indeed, it's hard to see one after nightfall, or in poorly-lit or unlit spaces indoors or underground; on the other hand, they are plainly visible in daylight or in well-lit places.",
+    "Despite their appearance they are not undead monsters and thus do not share those creatures' weaknesses or powers; however, they are immune to charm and sleep magics.",
+    "A shadow's attack does 1d4 points of cold damage and drains 1 point of Strength from the victim. Victims reduced to 2 or fewer points of Strength collapse and become unable to move; those reduced to 0 Strength die and rise as shadows a day later (at nightfall). Otherwise, Strength points lost to shadows are recovered at a rate of 1 point per turn."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Shadow*",
+    "book_release": 142,
+    "heading": "Shadow",
     "variant_label": null,
     "page": 114,
     "page_valid_for_release": 107,

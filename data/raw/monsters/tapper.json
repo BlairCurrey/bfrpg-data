@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "15 †",
+      "raw": "15(s)",
       "value": 15,
       "range": null,
       "unarmored": null,
@@ -37,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4 or 1d6",
+      "raw": "1d4 punch, 1d6 mining pick",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": "or 1d6"
+          "label": "punch, 1d6 mining pick"
         }
       ],
       "note": null
@@ -97,12 +97,12 @@
   "description": [
     "According to legend, sometimes dwarven miners who have been suffering a \"dry spell\" will finally find a rich mineral vein. A lusty greed will overcome them, and forsaking their health, they work themselves to death. Such dwarves, it is said, will rise from the dead as tappers.",
     "Tappers are undead monsters which resemble desiccated zombies. They continue to wander their mine and the surrounding area, striking at the rock here and there. This tapping noise is unsettling as it echoes throughout the tunnels.",
-    "Tappers jealously guard their claim, attacking with mining picks or similar implements. As with all undead, they can be Turned by a Cleric (as a mummy), and are immune to sleep, charm or hold spells. Silver or magical weapons are needed to strike a tapper. A dwarf killed by a tapper will rise as one unless bless is cast upon its body."
+    "Tappers jealously guard their claim, attacking with mining picks or similar implements. As with all undead, they can be Turned by a Cleric (as a zombie), and are immune to sleep, charm or hold spells. Silver or magical weapons are needed to strike a tapper. A dwarf killed by a tapper will rise as a zombie in 1d6 rounds unless bless is cast upon its body."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Tapper*",
     "variant_label": null,
     "page": 73,

@@ -1,0 +1,142 @@
+{
+  "id": "lizard-man-common",
+  "name": "Lizard Man, Common",
+  "sort_name": "lizard man common",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "lizard-man",
+    "name": "Lizard Man"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "15 (12)",
+      "value": 15,
+      "range": null,
+      "unarmored": 12,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 weapon",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "weapon"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6+1 orby weapon +1",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6,
+            "mod": 1
+          },
+          "label": "orby weapon +1"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'Unarmored 30'Swim 40' (no armor)",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "swim",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "(no armor)"
+    },
+    "no_appearing": {
+      "raw": "2d4, Wild 2d4,Lair 6d6",
+      "dungeon": {
+        "n": 2,
+        "sides": 4
+      },
+      "wild": {
+        "n": 2,
+        "sides": 4
+      },
+      "lair": {
+        "n": 6,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "11",
+      "value": 11,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "D",
+      "types": [
+        "D"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "75",
+      "value": 75,
+      "note": null
+    }
+  },
+  "description": [
+    "Common lizard men are tall, generally 6 to 7 feet tall at adulthood and weighing up to 250 pounds. Males and females are basically the same size, and it is quite difficult for other races to tell them apart. Due to their great Strength they always receive a +1 to damage done with melee weapons. They wear leather armor and carry shields in battle.",
+    "Lizard men are excellent swimmers and can hold their breath for an extended period of time (up to a full turn). They cannot swim while wearing armor; however, they often hide in the water even while armored, standing on the bottom with just nose and eyes exposed (similar to a crocodile). When they are able to employ this maneuver, lizard men surprise on 1-4 on 1d6.",
+    "Lizard men are largely indifferent to other races, being primarily interested in their own survival. If aroused, however, they are fearsome warriors, using simple but sound tactics.",
+    "Subterranean lizard men, also called troglodytes, are superficially very similar to the common variety. Their skin is paler, and their eyes are red and seem to glow in low light conditions. Individuals are shorter than the common variety, standing just 5 to 6 feet tall, due in part to their somewhat \"hunched\" stance. They weigh about as much as the common type.",
+    "These monsters can change color at will, allowing them to blend into underground environments so well that they gain surprise on a roll of 1-5 on 1d6. Furthermore, they gain a +2 attack bonus during any surprise round due to their excellent ambush skills.",
+    "Subterranean lizard men secrete a smelly oil that keeps their scaly skin supple. All mammals (including, of course, all the standard character races) find the scent repulsive, and those within 10 feet of one must make a saving throw versus poison. Those failing the save suffer a -2 penalty to attack rolls while they remain within 10 feet of the creature. Getting out of range negates the penalty, but renewed exposure reinstates the penalty without an additional saving throw. The results of the original save last a full 24 hours, after which a new save must be rolled."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Lizard Man",
+    "variant_label": "Common",
+    "page": 102,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Lizard Man"
+    ],
+    "duplicated_in": []
+  }
+}

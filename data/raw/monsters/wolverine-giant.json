@@ -1,0 +1,109 @@
+{
+  "id": "wolverine-giant",
+  "name": "Wolverine, Giant",
+  "sort_name": "wolverine giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "wolverine",
+    "name": "Wolverine"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 claw, 1d6+2 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "claw, 1d6+2 bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40’ Climb 20’ Burrow 2'",
+      "modes": [
+        {
+          "type": "burrow",
+          "feet": 2.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "40’ Climb 20’"
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "9 or 12 (see below)",
+      "value": 9,
+      "note": "9 or 12 (see below)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "240",
+      "value": 240,
+      "note": null
+    }
+  },
+  "description": [
+    "The Wolverine is a furry animal with a squat, powerful body. Its strong forelimbs are armed with long claws for digging. The adult wolverine is about the size of a medium dog, with a length of 2 to 3 feet, a tail from 1 to 2 feet long, and weighs 20 to 35 pounds. The males are as much as 30 percent larger than the females. The giant wolverine is 4 to 5 feet long, its tail is 3 feet long, and it weights up to 80lbs.",
+    "In appearance, the wolverine resembles a small bear with a long tail. It has been known to give off a very strong, extremely unpleasant odor, giving rise to the nicknames \"skunk bear\" and \"nasty cat.\" A wolverine that takes damage in combat flies into a berserk rage on its next turn, clawing and biting madly until either it or its opponent is dead. While in its rage it has +2 to hit but -2 to AC."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "fg1",
+    "book_release": 45,
+    "heading": "Wolverine",
+    "variant_label": "Giant",
+    "page": 78,
+    "page_valid_for_release": 31,
+    "index_names": [
+      "Wolverine"
+    ],
+    "duplicated_in": []
+  }
+}

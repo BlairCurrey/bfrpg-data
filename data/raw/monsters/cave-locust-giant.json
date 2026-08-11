@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d2 or 1d4* or special",
+      "raw": "1d2 bite, 1d4* bump, special spit",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 2
           },
-          "label": "or 1d4* or special"
+          "label": "bite, 1d4* bump, special spit"
         }
       ],
       "note": null
@@ -99,7 +99,7 @@
     }
   },
   "description": [
-    "Giant cave locusts are pale, cricket-like creatures that live underground. An average giant cave locust is 2 to 4 feet long. They are eyeless, depending on their sound-sensitive antennae, vibration-sensitive feet and a variety of touch-sensitive “hairs” on their legs to sense the environment around them.",
+    "Giant cave locusts are pale, cricket-like creatures that live underground. An average giant cave locust is 2 to 4 feet long. They are eyeless, depending on their sound-sensitive antennae, vibration-sensitive feet and a variety of touch-sensitive \"hairs\" on their legs to sense the environment around them.",
     "These creatures eat subterranean fungus (including shriekers) as well as carrion; they are not predators, but if disturbed they will attack, shrieking loudly, biting, jumping wildly around, or spitting nasty goo.",
     "All giant cave locusts in a group will shriek when disturbed, attracting wandering monsters. The GM should roll a wandering monster check each round that one or more cave locusts are attacking; if wandering monsters are indicated, they will arrive in 1d4 rounds.",
     "Any giant cave locust that is engaged (adjacent to an opponent) will attempt to bite, doing 1d2 damage on a successful hit. This does not interrupt the monster's shrieking.",
@@ -109,7 +109,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Cave Locust, Giant",
     "variant_label": null,
     "page": 63,

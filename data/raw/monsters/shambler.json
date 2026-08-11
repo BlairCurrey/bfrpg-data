@@ -32,22 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d6/2d6 + 4d6",
+      "raw": "2d6 slam, 4d6 constrict",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 6,
-            "mod": 4
-          },
-          "label": "d6"
+          "label": "slam, 4d6 constrict"
         }
       ],
       "note": null
@@ -71,10 +63,10 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1",
+      "raw": "1, Lair 1",
       "dungeon": 1,
       "wild": null,
-      "lair": null,
+      "lair": 1,
       "note": null
     },
     "save_as": {
@@ -90,10 +82,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "B, O",
+      "raw": "B",
       "types": [
-        "B",
-        "O"
+        "B"
       ],
       "note": null
     },
@@ -106,12 +97,12 @@
   "description": [
     "A Shambler appears to be a heap of rotting vegetation. It is actually an intelligent, carnivorous plant with sensory organs located in its upper body. A shambler’s body has an 8 foot girth and is about 6 feet tall when the creature stands erect. It weighs about 3,800 pounds. It is typically encountered in temperate marshes or other warm wetlands, but it may also be found in other areas where rotting vegetation can accumulate in large quantities.",
     "A shambler batters its opponents with two huge arm-like appendages. If a shambler hits with both slam attacks, it will automatically constrict for 4d6 points of damage on the next and subsequent rounds. Because it has only a plant's intelligence, it will fight to the death. It will constrict an opponent until it is dead before moving on to another foe.",
-    "A shambler takes no damage from electricity; any electrical attack against a shambler will heal 1d6 hp instead."
+    "A shambler takes half damage from cold and minimal damage from fire (treat all die roll as 1), and no damage from electricity; any electrical attack against a shambler will heal 1d6 hp instead."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Shambler",
     "variant_label": null,
     "page": 65,

@@ -27,35 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 spines/1 bite",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "spines"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "1 spines, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d12/1d4",
+      "raw": "1d12 spine, 1d4 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 12
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
+          "label": "spine, 1d4 bite"
         }
       ],
       "note": null
@@ -106,14 +90,14 @@
     }
   },
   "description": [
-    "In appearance a Chasenet looks like a brightly-colored ball of fluff in a wide range of extravagant colors. A pile of Chasenets sleeping under a tree, as is their wont, can look like a bed of flowers in the distance.",
-    "Much like the fox, the chasenet is the darling of the hunting courtier set. A chasenets is extremely fast and agile, which accounts for its rather high AC. A chasenet is generally an inoffensive creature, preferring to run rather than fight, only attacking if cornered.",
+    "In appearance a Chasenet looks like a brightly-colored ball of fluff in a wide range of extravagant colors. A pile of chasenets sleeping under a tree, as is their wont, can look like a bed of flowers in the distance.",
+    "Much like the fox, the chasenet is the darling of the hunting courtier set. A chasenet is extremely fast and agile, which accounts for its rather high AC. A chasenet is generally an inoffensive creature, preferring to run rather than fight, only attacking if cornered.",
     "If cornered, the chasenet will turn and launch itself at its attacker with long porcupine-like spines erupting from its fur. If the chasenet hits, it will continue to attack ferociously by biting its adversary until removed by force or its attacker perishes."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Chasenet",
     "variant_label": null,
     "page": 17,

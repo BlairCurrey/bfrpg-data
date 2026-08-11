@@ -37,16 +37,8 @@
       "note": null
     },
     "damage": {
-      "raw": "2d4+5/2d4+5",
+      "raw": "2d4+5",
       "parsed": [
-        {
-          "dice": {
-            "n": 2,
-            "sides": 4,
-            "mod": 5
-          },
-          "label": null
-        },
         {
           "dice": {
             "n": 2,
@@ -115,7 +107,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Sphinx",
     "variant_label": null,
     "page": 70,

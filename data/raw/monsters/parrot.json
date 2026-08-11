@@ -1,0 +1,99 @@
+{
+  "id": "parrot",
+  "name": "Parrot",
+  "sort_name": "parrot",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "11",
+      "value": 11,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "½ (1d4 hit points)",
+      "value": 0.5,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": "(1d4 hit points)"
+    },
+    "attacks": {
+      "raw": "1 talon or 1 beak",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 talon or 1d4 beak",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "talon or 1d4 beak"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10’ Fly 100’ (10’)",
+      "modes": null,
+      "note": "10’ Fly 100’ (10’)"
+    },
+    "no_appearing": {
+      "raw": "Wild 1d4",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Normal Man",
+      "class_name": "Normal Man",
+      "level": null,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    }
+  },
+  "description": [
+    "These are decorative birds about the size of a falcon, known for their ability to learn to mimic speech and other sounds. Parrots usually have green or blue feathers with multi-colored tail feathers. Cockatoos are white with crested heads. While these birds can learn to imitate human speech when raised in captivity, most cannot actually carry on a conversation."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Parrot (or Cockatoo)",
+    "variant_label": null,
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

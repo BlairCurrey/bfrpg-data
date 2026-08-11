@@ -37,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d10 or 4d10",
+      "raw": "1d10 tusk, 4d10 trample",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 10
           },
-          "label": "or 4d10"
+          "label": "tusk, 4d10 trample"
         }
       ],
       "note": null
@@ -100,7 +100,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Elephant, Shovel Tusk",
     "variant_label": null,
     "page": 30,

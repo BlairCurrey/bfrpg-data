@@ -8,8 +8,8 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "18",
-      "value": 18,
+      "raw": "19",
+      "value": 19,
       "range": null,
       "unarmored": null,
       "hit_only_by": null,
@@ -37,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d8 or 1d8",
+      "raw": "1d8 tail or trample",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": "or 1d8"
+          "label": "tail or trample"
         }
       ],
       "note": null
@@ -100,7 +100,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Glyptodon",
     "variant_label": null,
     "page": 34,

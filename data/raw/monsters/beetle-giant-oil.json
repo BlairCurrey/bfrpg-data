@@ -1,0 +1,113 @@
+{
+  "id": "beetle-giant-oil",
+  "name": "Beetle, Giant Oil",
+  "sort_name": "beetle giant oil",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite + spray (see below)",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d4 bite, special spray (see below)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 4
+          },
+          "label": "bite, special spray (see below)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d8, Wild 2d6, Lair 2d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 8
+      },
+      "wild": {
+        "n": 2,
+        "sides": 6
+      },
+      "lair": {
+        "n": 2,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant oil beetles are about 3 feet long, and are often found burrowing in soil or roaming dungeon corridors. Their eyes are arranged on the sides of their heads such that they can see perfectly well behind them as well as in front, negating any normal bonus for attacking from behind.",
+    "In addition to its bite, a giant oil beetle can attack with a spray of oil from its abdomen; this can only be applied to opponents within 5 feet of the back of the beetle, and an attack roll is needed to hit. Living creatures hit by this spray suffer a penalty of -2 on all attack rolls for 24 hours due to painful blisters inflicted by the irritating oil. A cure light wounds spell may be used to remove this effect, but if so used the spell does not also restore hit points to the victim."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Beetle, Giant Oil",
+    "variant_label": null,
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

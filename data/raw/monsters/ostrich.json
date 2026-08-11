@@ -1,0 +1,115 @@
+{
+  "id": "ostrich",
+  "name": "Ostrich",
+  "sort_name": "ostrich",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "ostrich",
+    "name": "Ostrich (and Emu)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 kick",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "kick"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "60'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 60.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d6",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "These birds are sometimes raised (or hunted) as food. In addition, the large, decorative quills of ostriches are in demand in some social circles.",
+    "Emus will not be found in most campaigns. Unlike ostriches, they have no particular value to humans except as meat."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Ostrich (and Emu)",
+    "variant_label": "Ostrich",
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

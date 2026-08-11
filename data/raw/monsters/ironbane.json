@@ -1,0 +1,106 @@
+{
+  "id": "ironbane",
+  "name": "Ironbane",
+  "sort_name": "ironbane",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "Rust, see below",
+      "parsed": null,
+      "note": null
+    },
+    "movement": {
+      "raw": "50'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "An ironbane resembles a large armadillo in its overall body plan, but has an anteater-like snout with a long flicking tongue, and long, strangely hare-like back legs which allow it to hop from place to place. When attacking or pursuing, the ironbane stands up on its hind legs, but when resting or moving slowly it folds them and walks on all four feet.",
+    "Like the more common rust monster (as found on page 139), the touch of any part of an ironbane's body transforms metal objects into rust (or verdigris, or other oxides as appropriate). Non-magical metal attacked by an ironbane, or that touches the monster (such as a sword used to attack it), is instantly ruined. A non-magical metal weapon used to attack the monster does half damage before being destroyed. Magic weapons or armor lose one \"plus\" each time they make contact with the ironbane; this loss is permanent.",
+    "The metal oxides created by this monster are its food; thus, a substantial amount of metal dropped in its path may cause it to cease pursuit of metal-armored characters. Use a morale check to determine this.",
+    "Metals that do not normally oxidize, such as gold, are of no interest to an ironbane and will be ignored. Silver and copper on the other hand are candy for this creature and one will pursue the tastiest-smelling adventurer in any party."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Ironbane",
+    "variant_label": null,
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

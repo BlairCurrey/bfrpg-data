@@ -45,22 +45,22 @@
       "note": null
     },
     "movement": {
-      "raw": "40' unencumbered, usually 30'",
+      "raw": "30', 40' unarmored",
       "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
         {
           "type": "walk",
           "feet": 40.0,
           "encounter_feet": null,
           "note": null
-        },
-        {
-          "type": "usually",
-          "feet": 30.0,
-          "encounter_feet": null,
-          "note": null
         }
       ],
-      "note": "unencumbered,"
+      "note": ", unarmored"
     },
     "no_appearing": {
       "raw": "1d6, Wild 2d4, Lair 4d8",
@@ -108,7 +108,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Anubian",
     "variant_label": null,
     "page": 4,

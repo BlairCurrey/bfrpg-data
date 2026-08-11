@@ -38,14 +38,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6 or 1d6 per Hit Die",
+      "raw": "1d6 bite, 1d6 per Hit Die breath",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "or 1d6 per Hit Die"
+          "label": "bite, 1d6 per Hit Die breath"
         }
       ],
       "note": null
@@ -98,20 +98,20 @@
       "note": null
     },
     "xp": {
-      "raw": "205 - 800",
-      "value": 205,
-      "note": "- 800"
+      "raw": "3 HD 205, 4 HD 320, 5 HD 450, 6 HD 610, 7 HD 800",
+      "value": 3,
+      "note": "HD 205, 4 HD 320, 5 HD 450, 6 HD 610, 7 HD 800"
     }
   },
   "description": [
-    "Hellhounds are canine creatures sheathed in hellish flame. A typical hell hound stands 4½ feet high at the shoulder and weighs 120 pounds. They are native to another plane where they hunt in packs; sometimes powerful wizards or evil priests summon them for use as watchdogs. In addition to biting, each hellhound may breathe fire a number of times per day equal to its hit dice. In combat, one-third of the time (1-2 on 1d6) a hellhound will choose to breathe fire; otherwise it will attempt to bite. Roll each round to determine which attack form will be used.",
+    "Hellhounds are large canine creatures sheathed in hellish flame; they range in size from 3 to 5 feet at the shoulder (3 feet for a 3 hit die monster, plus ½ foot for each additional hit die) with a weight ranging from 100 to 200 pounds (100 pounds at 3 hit dice plus 25 pounds per additional hit die). These monsters are native to another plane where they hunt in packs; sometimes powerful wizards or evil priests summon them for use as watchdogs. In addition to biting, each hellhound may breathe fire a number of times per day equal to its hit dice. In combat, one-third of the time (1-2 on 1d6) a hellhound will choose to breathe fire; otherwise it will attempt to bite. Roll each round to determine which attack form will be used.",
     "A hellhound's breath weapon is a cone of flame 10' wide at the far end which is 10' long for those with 3 or 4 hit dice, 20' long for those with 5 or 6 hit dice, and 30' long for the largest hellhounds. This breath weapon does 1d6 points of damage per each hit die of the hellhound to all within the area of effect; a successful saving throw vs. Dragon Breath reduces damage to half normal.",
     "Note that hellhounds vary with regard to the number of hit dice each has. If generating a group randomly, roll 1d6+1 for the hit dice of each, reading a total of 2 as 3. A hellhound has an Armor Class equal to 11 plus its hit dice."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Hellhound",
     "variant_label": null,
     "page": 96,

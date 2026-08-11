@@ -27,40 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 trident/1 bite, 2 talons/1 bite, or heavy crossbow or net",
+      "raw": "1 trident, 1 bite or 2 talons, 1 bite, or heavy crossbow or net",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d8/1d4 bite, 1d4/1d4/1d4,or by weapon",
+      "raw": "1d8 trident, 1d4 bite, 1d4 talon, or by weapon",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": "bite, 1d4"
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": ",or by weapon"
+          "label": "trident, 1d4 bite, 1d4 talon, or by weapon"
         }
       ],
       "note": null
@@ -121,13 +100,14 @@
     }
   },
   "description": [
-    "The Sahuagin are a predatory fish-man race that feature green coloration, darker along the back and lighter on the belly. An adult male sahuagin stands roughly 6 feet tall and weighs about 200 pounds. A sahuagin can sense movement underwater within a 30-foot radius. It speaks its own language, as well as Common and usually one other language. A sahuagin can survive out of the water for 1d8 hours before dying from exposure. A sahuagin tears with its feet as it strikes with its talons, or with a weapon. About half of any group of sahuagin are also armed with nets.",
+    "The Sahuagin are a predatory fish-man race that feature green coloration, darker along the back and lighter on the belly. An adult male sahuagin stands roughly 6 feet tall and weighs about 200 pounds. One out of every ten Sahuagins is a sergeant of 3+3 HD and every band is led by a chieftain of 4+4 HD. A lair is ruled by a king of 6+6 HD with one 3+3 HD bodyguard for each sergeant.",
+    "A sahuagin can sense movement underwater within a 30-foot radius. It speaks its own language, as well as Common and usually one other language. A sahuagin can survive out of the water for 1d8 hours before dying from exposure. A sahuagin tears with its feet as it strikes with its talons, or with a weapon. About half of any group of sahuagin are also armed with nets.",
     "A sahuagin fully immersed in fresh water must succeed on a save vs. Poison or become fatigued. Even on a success, it must repeat the save attempt every 10 minutes it remains immersed. Abrupt exposure to bright light blinds a sahuagin for 1d4 rounds. On subsequent rounds, it is dazzled while operating in bright light."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Sahuagin",
     "variant_label": null,
     "page": 63,

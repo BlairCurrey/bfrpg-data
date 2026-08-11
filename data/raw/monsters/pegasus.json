@@ -37,21 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6",
+      "raw": "1d6 hoof",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
+          "label": "hoof"
         }
       ],
       "note": null
@@ -108,12 +101,13 @@
     }
   },
   "description": [
-    "The pegasus is a magnificent winged horse. Though highly prized as aerial steeds, pegasi are wild and shy creatures not easily tamed. A typical pegasus stands 6 feet high at the shoulder, weighs 1,500 pounds, and has a wingspan of 20 feet. A light load for a pegasus is up to 400 pounds; a heavy load, up to 900 pounds."
+    "The pegasus is the winged horse of legend. They are prized as aerial steeds as they are the swiftest of fliers, but they are shy creatures who live in the highest mountains, making them rare indeed in captivity.",
+    "An average female pegasus stands 5 feet high at the shoulder, weighs 1,200 pounds, and has a wingspan of 20 feet; males are somewhat larger, averaging 6 feet in height and weighing 1,400 pounds, with a wingspan of 22 feet. A light load for a pegasus is up to 400 pounds; a heavy load, up to 900 pounds."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Pegasus",
     "variant_label": null,
     "page": 110,

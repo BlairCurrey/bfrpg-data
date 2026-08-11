@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "8d6 or 15d6",
+      "raw": "8d6 giant weapon or 15d6 lightning",
       "parsed": [
         {
           "dice": {
             "n": 8,
             "sides": 6
           },
-          "label": "or 15d6"
+          "label": "giant weapon or 15d6 lightning"
         }
       ],
       "note": null
@@ -88,9 +88,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "E plus 1d20x1000 gp",
+      "raw": "E + 1d20x1,000 gp",
       "types": null,
-      "note": "E plus 1d20x1000 gp"
+      "note": "E + 1d20x1,000 gp"
     },
     "xp": {
       "raw": "3,100",
@@ -99,15 +99,16 @@
     }
   },
   "description": [
-    "Adult storm giants are about 21 feet tall and weigh about 12,000 pounds. They can live to be 600 years old. Most storm giants have pale skin and dark hair. Very rarely, storm giants have violet skin. Violet-skinned storm giants have deep violet or blue-black hair with silvery gray or purple eyes.",
-    "Storm giants generally dress in short, loose tunic belted at the waist, sandals or bare feet, and a headband. They wear a few pieces of simple but finely crafted jewelry, anklets (favored by barefoot giants), rings, or circlets being most common. They live quiet, reflective lives and spend their time musing about the world, composing and playing music, and tilling their land or gathering food.",
-    "Storm giants prefer to attack first with their lightning bolts (which work just as the spell does, and can be used once per five rounds; a save vs. Spells reduces damage to half). Also, 10% of storm giants have the abilities of a Magic-User of level 2 to 12 (2d6). In battle, they wear well-crafted and well-cared-for plate mail.",
-    "Unlike most other giants, storm giants have been known to befriend humans, elves, or dwarves."
+    "Storm giants are nearly the largest of the giants, with adult males standing 21 feet tall and weighing around 12,000 pounds; adult females average 20 feet and typically weigh around 11,000 pounds. Most storm giants have pale skin and dark hair, but some individuals have skin of a lavender color, and some have pale white or silver hair. Their eyes range from bright blue to deep gray in color.",
+    "They prefer to dress in light clothing, such as tunics, sandals, and so on, but in battle they wear finely-crafted plate mail armor of bright metal and wield weapons of the same sort. Their equipment usually appears to be silver but those of the highest class or rank wear armor and bear arms of a bright and shining golden color.",
+    "Unlike most other giants, storm giants have been known to befriend humans, elves, or dwarves.",
+    "Storm giants have the ability to throw lightning bolts as if they were spears (which work just as the spell does, and can be used once per five rounds; a save vs. Spells reduces damage to half). They prefer to attack first with lightning before moving on to other attack forms. Not surprisingly, storm giants are resistant to all forms of lightning or electrical attack, suffering only half damage normal when so attacked.",
+    "Also note that 10% of storm giants have the abilities of a Magic-User of level 2 to 12 (2d6)."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Giant, Storm",
     "variant_label": null,
     "page": 87,

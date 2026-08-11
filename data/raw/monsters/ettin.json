@@ -54,13 +54,16 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1d4",
-      "dungeon": {
+      "raw": "1, Wild 1d2, Lair 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
         "n": 1,
         "sides": 4
       },
-      "wild": null,
-      "lair": null,
       "note": null
     },
     "save_as": {
@@ -76,9 +79,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "J (Y in lair)",
+      "raw": "J (E+1d10x1,000 gp in lair)",
       "types": null,
-      "note": "J (Y in lair)"
+      "note": "J (E+1d10x1,000 gp in lair)"
     },
     "xp": {
       "raw": "2,175",
@@ -87,14 +90,14 @@
     }
   },
   "description": [
-    "An Ettin is a vicious and unpredictable hunter. An ettin rarely bathes, resulting in grimy and dirty skin resembling a thick, gray hide. An adult ettin is about 13 feet tall. It has no language of its own, but speaks a pidgin of orc and giant. Creatures that can speak any of these languages can understand only bits and pieces of an ettin’s speech.",
+    "An Ettin is a vicious and unpredictable 2-headed giant. An ettin rarely bathes, resulting in grimy and dirty skin resembling a thick, gray hide. An adult ettin is about 13 feet tall. It has no language of its own, but speaks a pidgin of Orc and Giant. Creatures that can speak any of these languages can understand only bits and pieces of an ettin’s speech.",
     "Although an ettin is not very intelligent, it is a cunning fighter, preferring to ambush victims rather than charge into a fair fight. An ettin typically wields a spear in each hand, adding +4 to damage rolls due to its great strength. Because each arm is controlled by one head, the ettin does not suffer penalties for attacking with two weapons.",
     "An ettin is almost never surprised. The GM rolls once for each head, and only if both heads fail will the monster suffer surprise."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Ettin",
     "variant_label": null,
     "page": 31,

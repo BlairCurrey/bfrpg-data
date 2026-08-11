@@ -16,7 +16,7 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "1/2*",
+      "raw": "½* (1d4 HP)",
       "value": 0.5,
       "modifier": null,
       "hit_points": null,
@@ -24,7 +24,7 @@
       "range": null,
       "special_ability_stars": 1,
       "attack_bonus": null,
-      "note": null
+      "note": "(1d4 HP)"
     },
     "attacks": {
       "raw": "Special",
@@ -81,12 +81,12 @@
   "description": [
     "The Drat, so-called because of the frequent expletives emitted in its vicinity, is so rare as to elicit skepticism with regards to its very existence. It appears to be a common rat, and can be encountered anywhere that a rat might be found. The drat would be little more than an annoyance if not for its special ability.",
     "A drat has an aura of bad luck which covers a radius of 30 feet around it. Anyone besides the drat within the radius suffers a cumulative penalty of -1 per round on attack and saving throw rolls, while giving opponents (who are outside the radius or are immune, i.e. drats) a cumulative +1 bonus on attack rolls against affected creatures. The maximum penalty (or bonus) which may accrue is -6 (or +6).",
-    "There is no way to detect this effect, other than to attempt and fail at attacks or saving throws, and the drat does not even need to be visible. For instance, a drat could be peacefully sleeping on the other side of a wall from the adventurers and its sphere of influence will still affect them. The only surefire way to detect the presence of a drat is by noticing the ever increasing string of unlikely events beginning to happen. For instance, a very dexterous Thief will, after only a few minutes exposure, begin to bumble about so clumsily that he or she will soon trip over their own feet. It is essential that the GM be completely and scrupulously fair in the use of this monster."
+    "There is no way to detect this effect, other than to attempt and fail at attacks or saving throws, and the drat does not even need to be visible. For instance, a drat could be peacefully sleeping on the other side of a wall from the adventurers and its sphere of influence will still affect them. The only surefire way to detect the presence of a drat is by noticing the ever increasing string of unlikely events beginning to happen. For instance, a very dexterous Thief will, after only a few minutes exposure, begin to bumble about so clumsily that they will soon trip over their own feet. It is essential that the GM be completely and scrupulously fair in the use of this monster."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Drat",
     "variant_label": null,
     "page": 27,

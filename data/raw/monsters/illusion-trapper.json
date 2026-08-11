@@ -92,13 +92,13 @@
     }
   },
   "description": [
-    "The Illusion Trapper is a very proficient hunter. It digs a 40 foot diameter funnel-shaped pit and casts hallucinatory terrain to match the surrounding terrain. Creatures that come near the pit must save vs. Paralysis each round they remain in the area or slip on the loose soil and fall to the bottom. The illusion trapper attacks from its covering with its large mandibles, and on a successful hit attaches to the target. It will not open its mandibles until it or its prey is dead. Any creature bitten by the illusion trapper must save vs. Poison or be paralyzed for 3d6 rounds. Paralyzed creatures automatically take 5d4 points of damage each round that it remains in the trapper's grip.",
+    "The Illusion Trapper is a very proficient hunter. It digs a 40-foot diameter funnel-shaped pit and casts hallucinatory terrain to match the surrounding terrain. Creatures that come near the pit must save vs. Paralysis each round they remain in the area or slip on the loose soil and fall to the bottom. The illusion trapper attacks from its covering with its large mandibles, and on a successful hit attaches to the target. It will not open its mandibles until it or its prey is dead. Any creature bitten by the illusion trapper must save vs. Poison or be paralyzed for 3d6 rounds. Paralyzed creatures automatically take 5d4 points of damage each round that it remains in the trapper's grip.",
     "While it does not keep any treasure itself, there is a chance of items left behind from previous victims."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Illusion Trapper",
     "variant_label": null,
     "page": 39,

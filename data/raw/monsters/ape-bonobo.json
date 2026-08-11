@@ -37,15 +37,8 @@
       "note": null
     },
     "damage": {
-      "raw": "1d3/1d3",
+      "raw": "1d3",
       "parsed": [
-        {
-          "dice": {
-            "n": 1,
-            "sides": 3
-          },
-          "label": null
-        },
         {
           "dice": {
             "n": 1,
@@ -99,8 +92,8 @@
       "note": null
     },
     "xp": {
-      "raw": "25",
-      "value": 25,
+      "raw": "10",
+      "value": 10,
       "note": null
     }
   },
@@ -110,7 +103,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Ape, Bonobo",
     "variant_label": null,
     "page": 5,

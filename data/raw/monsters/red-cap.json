@@ -8,10 +8,10 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "14 (14)",
+      "raw": "14",
       "value": 14,
       "range": null,
-      "unarmored": 14,
+      "unarmored": null,
       "hit_only_by": null,
       "note": null
     },
@@ -97,7 +97,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Red Cap",
     "variant_label": null,
     "page": 61,

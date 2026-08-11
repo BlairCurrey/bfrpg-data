@@ -27,29 +27,22 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws",
+      "raw": "2 pincers",
       "parsed": [
         {
           "count": 2,
-          "label": "claws"
+          "label": "pincers"
         }
       ],
       "note": null
     },
     "damage": {
-      "raw": "1d8/1d8",
+      "raw": "2d6",
       "parsed": [
         {
           "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
+            "n": 2,
+            "sides": 6
           },
           "label": null
         }
@@ -91,9 +84,9 @@
       "note": null
     },
     "save_as": {
-      "raw": "Fighter: 3",
+      "raw": "Fighter: 5",
       "class_name": "Fighter",
-      "level": 3,
+      "level": 5,
       "as_hit_dice": false,
       "note": null
     },
@@ -114,12 +107,13 @@
     }
   },
   "description": [
-    "The Scrab looks like a huge crab with a 6 foot diameter body. The scrab is protected by a natural form of anti-magic shell. In order to affect the scrab with a spell, the caster must make a normal attack roll; on a hit, the scrab is affected by the spell (but still receives a normal saving throw if the spell allows one). If the attack roll fails, the spell is reflected back onto the caster."
+    "The Scrab looks like a huge crab with a 6 foot diameter body. The scrab is protected by a natural form of anti-magic shell. In order to affect the scrab with a spell, the caster must make a normal attack roll; on a hit, the scrab is affected by the spell (but still receives a normal saving throw if the spell allows one). If the attack roll fails, the spell is reflected back onto the caster.",
+    "Scrabs carry their eyes on armored stalks, which means that no bonus is awarded for attacking them from behind."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Scrab",
     "variant_label": null,
     "page": 64,

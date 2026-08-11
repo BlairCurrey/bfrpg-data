@@ -16,8 +16,8 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "1",
-      "value": 1,
+      "raw": "2",
+      "value": 2,
       "modifier": null,
       "hit_points": null,
       "hit_points_dice": null,
@@ -62,10 +62,10 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "Wild 10d10",
+      "raw": "Wild 2d10",
       "dungeon": null,
       "wild": {
-        "n": 10,
+        "n": 2,
         "sides": 10
       },
       "lair": null,
@@ -95,12 +95,12 @@
     }
   },
   "description": [
-    "A Giant Seahorse is not closely related to a hippocampus, but is in fact an actual seahorse, and grows almost to the size of a pony. Though it is not very strong or graceful, it is sometimes used by undersea races to carry or pull things."
+    "A Giant Seahorse is not closely related to a hippocampus, but is in fact an actual seahorse which grows almost to the size of a pony. Though it is not very strong or graceful, it is sometimes used by undersea races to carry or pull things. It has infravision with a range of 120'. Some locathah train a small number of giant seahorses for messengers and scouts (these have a morale of 8)."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Seahorse, Giant",
     "variant_label": null,
     "page": 65,

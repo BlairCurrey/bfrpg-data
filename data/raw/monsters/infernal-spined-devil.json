@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "19 ‡",
+      "raw": "19 (m)",
       "value": 19,
       "range": null,
       "unarmored": null,
@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6 + poison or 1d8+2 or 4d6 or by weapon + 2",
+      "raw": "1d6 bite + poison,1d8+2 blade, 4d6 spines or by weapon + 2",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "+ poison or 1d8+2 or 4d6 or by weapon + 2"
+          "label": "bite + poison,1d8+2 blade, 4d6 spines or by weapon + 2"
         }
       ],
       "note": null
@@ -57,17 +57,14 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "Wild 1d4+1, Lair 3d6",
-      "dungeon": null,
-      "wild": {
+      "raw": "1d4+1",
+      "dungeon": {
         "n": 1,
         "sides": 4,
         "mod": 1
       },
-      "lair": {
-        "n": 3,
-        "sides": 6
-      },
+      "wild": null,
+      "lair": null,
       "note": null
     },
     "save_as": {
@@ -94,13 +91,13 @@
     }
   },
   "description": [
-    "A Spined Devil is a fearsome beastman who stands taller than the tallest man. A spined devil appears to be a powerfully-built humanoid with thick gray hides of leather-like scales and small thorny spines protruding from the crevices. A pair of thick bony blades protrude from its elbows; these blades can be retracted into the monster's body at will. A male will also have an impressive rack of curved horns protruding from its head. Spined devils tend to favor spears and swords as weapons.",
+    "A Spined Devil is a fearsome beastman who stands taller than the tallest man. A spined devil appears to be a powerfully-built humanoid with a thick gray hide of leather-like scales and small thorny spines protruding from the crevices. A pair of thick bony blades protrude from its elbows; these blades can be retracted into the monster's body at will. A male will also have an impressive rack of curved horns protruding from its head. Spined devils tend to favor spears and swords as weapons.",
     "Magic or magical weapons are needed to harm a spined devil, which are immune to non-magical fire and poison; further, they take only half damage from magical fire. The bite of a spined devil is poisonous, but not fatal; anyone bitten must make a saving throw vs. Poison or fall unconscious for 1d6 minutes. Once every 1d6 rounds, a spined devil can fire a burst of small barbed spines from its arms and legs, covering a 5 foot radius around the monster; any creature within the area takes 4d6 points of damage from the spines. A successful saving throw vs. Dragon Breath reduces damage from this attack by half."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Infernal, Spined Devil*",
     "variant_label": null,
     "page": 42,

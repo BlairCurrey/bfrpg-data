@@ -30,42 +30,19 @@
       "note": "(AB +9)"
     },
     "attacks": {
-      "raw": "2 claws / 1 bite",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6/2d6",
+      "raw": "1d6 claw, 2d6 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 6
-          },
-          "label": null
+          "label": "claw, 2d6 bite"
         }
       ],
       "note": null
@@ -122,7 +99,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Nazgorean, Gray Render",
     "variant_label": null,
     "page": 51,

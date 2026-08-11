@@ -1,0 +1,114 @@
+{
+  "id": "ant-large",
+  "name": "Ant, Large",
+  "sort_name": "ant large",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "ant-giant",
+    "name": "Ant, Giant (and Huge, Large)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "– 1 bite –",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "4d6,Lair 4d10",
+      "dungeon": {
+        "n": 4,
+        "sides": 6
+      },
+      "wild": null,
+      "lair": {
+        "n": 4,
+        "sides": 10
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "– 7 on first sighting, 12 after engaged –",
+      "value": null,
+      "note": "– 7 on first sighting, 12 after engaged –"
+    },
+    "treasure_type": {
+      "raw": "– U or special –",
+      "types": null,
+      "note": "– U or special –"
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Giant ants are fantastically enlarged versions of the more common variety of ants. Normal workers are 5 to 6 feet long; queens are larger, growing up to 9 feet in length. Giant ants may be red or black; there is no statistical difference between them. Though relatively shy when first encountered, once combat begins they will fight to the death. They are known to collect shiny things, and so will sometimes have a small amount of treasure in their lair.",
+    "Giant ants may occasionally mine shiny metals such as gold or silver; one in three (1-2 on 1d6) giant ant lairs will contain 1d100 x 1d100 gp value in relatively pure nuggets.",
+    "Large and huge ants are similar to giant ants in all ways except for size; large ants are 1 to 2 feet long, while huge ants are 3 to 4 feet in length. Though smaller, their colonies have more members, and so their lair treasures are of similar size to those found in the lairs of giant ants."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Ant, Giant (and Huge, Large)",
+    "variant_label": "Large",
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

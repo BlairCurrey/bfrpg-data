@@ -27,33 +27,19 @@
       "note": "(AB +8)"
     },
     "attacks": {
-      "raw": "1 bite/2 claws or 4 claws",
+      "raw": "1 bite, 2 claws or 4 claws",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "3d8/2d6/2d6 or 2d6(x4)",
+      "raw": "3d8 bite, 2d6 claw",
       "parsed": [
         {
           "dice": {
             "n": 3,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 6
-          },
-          "label": "or 2d6(x4)"
+          "label": "bite, 2d6 claw"
         }
       ],
       "note": null
@@ -117,7 +103,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Bulette",
     "variant_label": null,
     "page": 15,

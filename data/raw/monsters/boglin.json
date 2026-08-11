@@ -84,11 +84,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "R",
-      "types": [
-        "R"
-      ],
-      "note": null
+      "raw": "N/O",
+      "types": null,
+      "note": "N/O"
     },
     "xp": {
       "raw": "1 HD 37; 2 HD 100; 3 HD 175;4 HD 280; 5 HD 405",
@@ -103,7 +101,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Boglin",
     "variant_label": null,
     "page": 13,

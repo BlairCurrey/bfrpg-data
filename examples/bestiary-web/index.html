@@ -303,7 +303,7 @@ async function init() {
   state.meta = payload.meta;
   state.monsters = payload.data;
   $("#version").textContent =
-    `dataset ${payload.meta.dataset_version} · schema ${payload.meta.schema_version} · ${payload.meta.count} monsters · OGL 1.0a`;
+    `dataset ${payload.meta.dataset_version} · schema ${payload.meta.schema_version} · ${payload.meta.count} monsters`;
 
   const hds = [...new Set(state.monsters.map((m) => m.stats.hit_dice.value).filter((v) => v !== null))]
     .sort((a, b) => a - b);

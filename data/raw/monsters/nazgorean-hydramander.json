@@ -41,14 +41,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d6(x5 to x8)",
+      "raw": "2d6",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": "(x5 to x8)"
+          "label": null
         }
       ],
       "note": null
@@ -105,7 +105,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Nazgorean, Hydramander",
     "variant_label": null,
     "page": 52,

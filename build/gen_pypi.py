@@ -94,9 +94,10 @@ monsters = load_monsters()
 dragons = [m for m in monsters if m.family and m.family.id == "dragon"]
 ```
 
-See the [project README](https://github.com/bfrpg-data/bfrpg-data) for formats,
-schema, and attribution requirements. Distributed under the Open Game License
-v1.0a — see LICENSE and ATTRIBUTION.md.
+See the [project README](https://github.com/bfrpg-data/bfrpg-data) for
+formats, schema, and attribution requirements. Licensing is per source book
+(core records CC BY-SA 4.0, Field Guide records OGL 1.0a) — see LICENSE and
+ATTRIBUTION.md.
 """
     (PKG / "README.md").write_text(readme)
     print(f"assembled dist/pypi ({version})")

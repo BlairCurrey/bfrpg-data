@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/2d4",
+      "raw": "1d4 claw, 2d4 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 4
-          },
-          "label": null
+          "label": "claw, 2d4 bite"
         }
       ],
       "note": null
@@ -127,7 +104,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Jaguar",
     "variant_label": null,
     "page": 99,

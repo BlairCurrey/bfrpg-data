@@ -12,8 +12,8 @@
       "value": 16,
       "range": null,
       "unarmored": 12,
-      "hit_only_by": null,
-      "note": "(m)"
+      "hit_only_by": "magic",
+      "note": null
     },
     "hit_dice": {
       "raw": "2+2*",

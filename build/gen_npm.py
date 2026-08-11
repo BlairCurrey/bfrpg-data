@@ -74,7 +74,8 @@ import goblin from "@bfrpg/data/monsters/goblin.json";
 
 CDN (jsDelivr): `https://cdn.jsdelivr.net/npm/@bfrpg/data@{version}/bestiary.json`
 
-Distributed under the Open Game License v1.0a — see LICENSE and ATTRIBUTION.md.
+Licensing is per source book (core records CC BY-SA 4.0, Field Guide records
+OGL 1.0a) — see LICENSE and ATTRIBUTION.md.
 """
     (PKG / "README.md").write_text(readme)
     print(f"assembled dist/npm ({version})")

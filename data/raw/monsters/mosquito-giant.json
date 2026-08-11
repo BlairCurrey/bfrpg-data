@@ -16,7 +16,7 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "1/2*",
+      "raw": "½* (1d4 HP)",
       "value": 0.5,
       "modifier": null,
       "hit_points": null,
@@ -24,7 +24,7 @@
       "range": null,
       "special_ability_stars": 1,
       "attack_bonus": null,
-      "note": null
+      "note": "(1d4 HP)"
     },
     "attacks": {
       "raw": "1 bite",
@@ -102,7 +102,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Mosquito, Giant",
     "variant_label": null,
     "page": 49,

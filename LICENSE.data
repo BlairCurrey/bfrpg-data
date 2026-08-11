@@ -1,13 +1,30 @@
-This dataset is Open Game Content, derived from the Basic Fantasy
-Role-Playing Game Core Rules, the Basic Fantasy Field Guide volumes 1 and 2,
-and the BFRPG Monster Index, and is distributed under the terms of the Open
-Game License version 1.0a, reproduced below.
+LICENSING OF THIS DATASET
 
-Designation of Open Game Content: the entire contents of this dataset (the
-monster records, index data, and all derived artifacts) are Open Game Content.
+This dataset compiles monster records from Basic Fantasy Project documents
+that carry two different licenses. Which license applies to a record is
+determined by its source book, recorded in each record's provenance:
 
-The Section 15 copyright chain below is the union of the Section 15 notices
-of the source documents, as extracted from those documents.
+1. Records from the Basic Fantasy RPG Core Rules, 4th Edition
+   (provenance.book = "core") are derived from textual material distributed
+   under the Creative Commons Attribution-ShareAlike 4.0 International
+   License (CC BY-SA 4.0). The Core Rules state: "All textual materials in
+   this document, as well as all maps, floorplans, diagrams, charts, and
+   forms included herein, are distributed under the terms of the Creative
+   Commons Attribution-ShareAlike 4.0 International License." This dataset
+   contains no artwork. Full license text:
+   https://creativecommons.org/licenses/by-sa/4.0/
+   Attribution: Basic Fantasy Role-Playing Game, Copyright © 2006-2025
+   Chris Gonnerman, https://www.basicfantasy.org
+
+2. Records from the Basic Fantasy Field Guide volumes 1 and 2
+   (provenance.book = "fg1" or "fg2"), and the page/name data taken from the
+   BFRPG Monster Index, are Open Game Content distributed under the Open
+   Game License v1.0a, reproduced below with the union of the source
+   documents' Section 15 copyright notices.
+
+If you redistribute the complete dataset, comply with both licenses: keep
+this file with your distribution, and attribute as described in
+ATTRIBUTION.md.
 
 ----------------------------------------------------------------------
 
@@ -48,9 +65,6 @@ Copyright 2000 Wizards of the Coast, Inc ("Wizards"). All Rights Reserved.
 
 Open Game License v 1.0 Copyright 2000, Wizards of the Coast, Inc.
 System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Rich Baker, Andy Collins, David Noonan, Rich Redman, Bruce R. Cordell, John D. Rateliff, Thomas Reid, James Wyatt, based on original material by E. Gary Gygax and Dave Arneson.
-Castles & Crusades: Players Handbook, Copyright 2004, Troll Lord Games; Authors Davis Chenault and Mac Golden.
-Castles & Crusades: Monsters Product Support, Copyright 2005, Troll Lord Games.
-The Basic Fantasy Field Guide Copyright © 2010 Chris Gonnerman and Contributors.
 Basic Fantasy Role-Playing Game Copyright © 2006-2016 Chris Gonnerman.
 New Monsters: A Basic Fantasy Supplement Copyright © 2008 Ray “maddog” Allen, Chris Gonnerman, Ola Berg, and James D. Jarvis.
 Anubian, Bisren, Boglin, Canein, Chelonian, Cu-Sidhe, Faun (Ibix), Flederkatze, Flying Fox (giant bat), Gerbalaine, Headless Horseman, Jack O'Lantern, Nazgorean, Digester, Nazgorean, Grey Render, Phaerim, Plague Hound, Ram, wild, Ram, War, Rat Dog, Red Cap, Skeleton (Pitch), and Tapper Copyright © 2009 R. Kevin Smoot
@@ -68,7 +82,9 @@ Desert Worm Copyright © 2009 David Grant Sinclair.
 Bog Crone, Heucova, Odeum, Skeleton (Crimson Bones), Tentacled Horror, Wogg, Worghest Copyright © 2014 Ross Williams
 Banshee, Barghest, Boggart, Celestial, Solar, Death Dragon, Dinosaur, Compsognathus, Dolphin, Dragon, Brown, Elemental, Cold, Elemental, Lightning, Elemental, Metal, Elemental, Wood, Flying Man-of-War, Hippocampus/Kelpie, Inferal, Lemure, Infernal, Vega, Infernal, Vrock, Iron Snapper, Linnorm, Seahorse, Giant, Thulid, Great Brain, Vermin Queen Copyright © 2014 Rachel Ghoul
 Armorollo, Chasenet, Derej Pit creatures, Drat Copyright © 2014 Jered Taikith
-The Basic Fantasy Field Guide Volume 1 Copyright © 2010-2021 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors.
+The Basic Fantasy Field Guide Volume 1 Copyright © 2010-2023 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors.
+Castles & Crusades: Players Handbook, Copyright 2004, Troll Lord Games; Authors Davis Chenault and Mac Golden.
+Castles & Crusades: Monsters Product Support, Copyright 2005, Troll Lord Games.
 The Basic Fantasy Field Guide Copyright © 2010-2017 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors.
 Dragophant (and Alpha) Copyright © 2015 arcbolt21.
 Ghostcap Bloom © 2016 aRealDead1

@@ -27,40 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 bite/1 stinger or 2 talons/1 stinger",
+      "raw": "1 bite, 1 stinger or 2 talons, 1 stinger",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d8/1d6 + poisonor 1d10/1d10/1d6 + poison",
+      "raw": "2d8 bite, 1d6 + poison sting, 1d10 talon",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "+ poisonor 1d10"
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 10
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "+ poison"
+          "label": "bite, 1d6 + poison sting, 1d10 talon"
         }
       ],
       "note": null
@@ -122,15 +101,14 @@
     }
   },
   "description": [
-    "A distant cousin to the true dragons, the wyvern is a huge flying lizard with a poisonous stinger in its tail. A wyvern’s body is 15 feet long, and dark brown to gray; half that length is tail. Its wingspan is about 20 feet. A wyvern weighs about one ton. They are built more like bats than lizards, having two legs and two wings; contrast this with true dragons, which have four legs and two wings.",
-    "Wyverns are of animal intelligence, but are excellent predators with good hunting abilities. When attacking they will make a loud hiss, or sometimes a deep-throated growl much like that of a bull alligator.",
-    "Wyverns attack nearly anything that isn’t obviously more powerful than themselves. A wyvern dives from the air, clawing at its opponent with its talons and stinging it to death. Any living creature hit by the wyvern's stinger must save vs. Poison or die. A wyvern can slash with its talons only when making a flyby attack or when landing.",
-    "If a wyvern hits with both its talons, it may attempt to carry off its victim; only victims weighing 300 pounds or less can be carried off, and the wyvern can only carry a victim for at most 6 rounds. While flying with a victim, the wyvern cannot make any further attacks against it, but of course if the victim makes a nuisance of itself (such as by injuring the wyvern), it may be dropped."
+    "Wyverns are large dragon-like monsters, though they are built more like bats than lizards, having two legs and two wings; contrast this with true dragons, which have four legs and two wings. They are of animal intelligence, but are excellent predators with good hunting abilities.",
+    "Wyverns are aggressive and always hungry, and will attack almost anything smaller than themselves. Any living creature hit by the wyvern's stinger must save vs. Poison or die. Wyverns can only use their talons to attack when landing or flying past an enemy; while on the ground they may only bite and sting. Further, a wyvern may not bite when flying past an opponent. The only situation in which all attacks can be made is when the monster is landing.",
+    "If a wyvern hits with both its talons, it may attempt to carry off its victim; victims weighing 300 pounds or less can be carried off, and the wyvern can only carry a victim for at most 6 rounds. While flying with a victim, the wyvern cannot make any further attacks against it, but of course if the victim makes a nuisance of itself (such as by injuring the wyvern), it may be dropped."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Wyvern",
     "variant_label": null,
     "page": 127,

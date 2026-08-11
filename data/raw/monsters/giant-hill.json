@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d8",
+      "raw": "2d8 giant weapon",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
+          "label": "giant weapon"
         }
       ],
       "note": null
@@ -91,9 +91,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "E plus 1d8x1000 gp",
+      "raw": "E + 1d8x1,000 gp",
       "types": null,
-      "note": "E plus 1d8x1000 gp"
+      "note": "E + 1d8x1,000 gp"
     },
     "xp": {
       "raw": "875",
@@ -102,13 +102,13 @@
     }
   },
   "description": [
-    "The smallest of giants, adult hill giants stand between ten and twelve feet in height and weigh about 1,100 pounds. Hill giants can live to be 200 years old. Skin color among hill giants ranges from light tan to deep ruddy brown. They have brown or black hair and eyes the same color. They wear layers of crudely prepared hides, which they seldom wash or repair, preferring to simply add more hides as the old ones wear out.",
-    "Whether attacking with a weapon or st, hill giants deal 2d8 damage. Hill giants are brutish and aggressive. They are sometimes found leading groups of ogres or bugbears. Hill giants often keep dire wolves as pets."
+    "The smallest of giants, adult hill giants stand between 10 and 12 feet in height and weigh about 1,100 pounds. They have medium brown skin, though they are often so dirty as to hide their true skin color; their hair is dark, lank, and greasy, and their eyes are dark as well. They wear crude clothing made of leather; the lack of livestock or game of great enough size often results in whole pelts being stitched together.",
+    "Whether attacking with a weapon or fist, hill giants deal 2d8 damage. Hill giants are brutish and aggressive. They are sometimes found leading groups of ogres or bugbears. Hill giants often keep dire wolves as pets."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Giant, Hill",
     "variant_label": null,
     "page": 86,

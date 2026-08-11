@@ -32,15 +32,21 @@
       "note": null
     },
     "damage": {
-      "raw": "1d3 + 1d4 cold",
+      "raw": "1d3 / 1d4 cold",
       "parsed": [
         {
           "dice": {
             "n": 1,
-            "sides": 3,
-            "mod": 1
+            "sides": 3
           },
-          "label": "d4 cold"
+          "label": null
+        },
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "cold"
         }
       ],
       "note": null
@@ -85,13 +91,13 @@
   },
   "description": [
     "An Ice Devil is a winged and clawed humanoid monster around 3 feet tall. Its hairless bodies are genderless, with blue skin so light as to be almost white.",
-    "Whenever an ice devil attacks, an additional 1d4 cold damage is dealt. An ice devil can breathe a cone of icy shards every 1d4 rounds, causing 1d4 cold damage to one creature within 10 feet of the ice devil. Additionally, the individual struck must save vs. Paralysis or suffer a -1 penalty to hit and damage for 1d6 rounds. Any large heat source nearby gives a +2 to the save. In addition, an ice devil can cast magic missile once per hour at a level equivalent to its HD (typically 3rd-level caster).",
+    "Whenever an ice devil attacks, an additional 1d4 cold damage is dealt. An ice devil can breathe a cone of icy shards every 1d4 rounds, causing 1d4 cold damage to one creature within 10 feet of the ice devil. Additionally, the individual struck must save vs. Paralysis or suffer a -1 penalty to hit and damage for 1d6 rounds. Any large heat source nearby gives a +2 to the save. In addition, an ice devil can cast magic missile once per hour.",
     "An ice devil is completely immune to cold-based damage, and it regenerates 2 hp per round when in icy or wintry conditions. Fire or heat-based attacks cause an additional 50% damage to an ice devil. Magical attacks, such as damaging spells, inflict only half damage upon an ice devil. This magical resistance causes magical weapons to lose the benefit of any damage bonus (although any to-hit bonuses still apply)."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Infernal, Ice Devil",
     "variant_label": null,
     "page": 40,

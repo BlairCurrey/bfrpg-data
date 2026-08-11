@@ -16,84 +16,68 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "11* (+9) to 20* (+13)",
+      "raw": "11* (+9) to15* (+11)",
       "value": null,
       "modifier": null,
       "hit_points": null,
       "hit_points_dice": null,
       "range": {
         "min": 11,
-        "max": 20
+        "max": 15
       },
       "special_ability_stars": 2,
       "attack_bonus": 9,
-      "note": "(+13)"
+      "note": "(+11)"
     },
     "attacks": {
-      "raw": "1 bite/1 sting",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        },
-        {
-          "count": 1,
-          "label": "sting"
-        }
-      ],
+      "raw": "– 1 bite, 1 sting –",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d8/1d8+poison",
+      "raw": "2d8 bite, 1d8+poison sting",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": "+poison"
+          "label": "bite, 1d8+poison sting"
         }
       ],
       "note": null
     },
     "movement": {
-      "raw": "20' (15')",
+      "raw": "– 20' (15') Burrow 20' (15') –",
       "modes": [
         {
           "type": "walk",
           "feet": 20.0,
           "encounter_feet": 15.0,
           "note": null
+        },
+        {
+          "type": "burrow",
+          "feet": 20.0,
+          "encounter_feet": 15.0,
+          "note": null
         }
       ],
-      "note": null
+      "note": "–   –"
     },
     "no_appearing": {
-      "raw": "1d2, Wild 1d4",
-      "dungeon": {
-        "n": 1,
-        "sides": 2
-      },
-      "wild": {
-        "n": 1,
-        "sides": 4
-      },
+      "raw": "– 1d2, Wild 1d4 –",
+      "dungeon": null,
+      "wild": null,
       "lair": null,
-      "note": null
+      "note": "– 1d2; Wild 1d4 –"
     },
     "save_as": {
-      "raw": "Fighter: 6 to 10 (½ of Hit Dice)",
-      "class_name": "Fighter",
-      "level": 6,
+      "raw": "– Fighter: 6 to 10 (½ of Hit Dice) –",
+      "class_name": null,
+      "level": null,
       "as_hit_dice": false,
-      "note": "to 10 (½ of Hit Dice)"
+      "note": "– Fighter: 6 to 10 (½ of Hit Dice) –"
     },
     "morale": {
       "raw": "10",
@@ -106,20 +90,20 @@
       "note": null
     },
     "xp": {
-      "raw": "1,670 – 5,450",
-      "value": 1670,
-      "note": "– 5,450"
+      "raw": "11 HD 1,670,12 HD 1,975,13 HD 2,285,14 HD 2,615,15 HD 2,975",
+      "value": 11,
+      "note": "HD 1,670,12 HD 1,975,13 HD 2,285,14 HD 2,615,15 HD 2,975"
     }
   },
   "description": [
-    "Purple worms are gigantic subterranean monsters; they are rarely found above ground. The body of a mature purple worm is 5-8 feet in diameter and 60-100 feet long, weighing about 40,000 pounds.",
-    "The creature has a poisonous stinger in its tail; those injured by it must save vs. Poison or die. Note that the purple worm's movement is less than the monster's length, so that, if attacking from out of a tunnel, it might not be able to use the stinger for several rounds.",
-    "Any time a purple worm successfully bites a man-sized or smaller opponent with a natural roll of 19 or 20, the opponent has been swallowed, and will suffer 3d6 damage per round afterward due to being digested. A character who has been swallowed can only effectively attack with small cutting or stabbing weapons such as dagger or shortsword."
+    "Purple worms are gigantic subterranean monsters; they are rarely found above ground. Adult purple worms range from 5-9 feet in diameter and 50-100 feet long, with an average weight of about 40,000 pounds.",
+    "The creature's tail ends in a narrow point tipped with a poisonous stinger; those injured by it must save vs. Poison or die. Note that the purple worm's movement is less than the monster's length, so that, if attacking from out of a tunnel, it might not be able to use the stinger for several rounds.",
+    "Any time a purple worm successfully bites a man-sized or smaller opponent with a natural roll of 19 or 20, the opponent has been swallowed and will suffer 3d6 damage per round afterward due to being digested. A character who has been swallowed can only effectively attack with small cutting or stabbing weapons such as dagger or shortsword."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Purple Worm",
     "variant_label": null,
     "page": 110,

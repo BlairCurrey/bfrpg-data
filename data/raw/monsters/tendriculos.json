@@ -27,42 +27,19 @@
       "note": "(AB +8)"
     },
     "attacks": {
-      "raw": "1 bite/2 tendrils",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        },
-        {
-          "count": 2,
-          "label": "tendrils"
-        }
-      ],
+      "raw": "1 bite, 2 tendrils",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d8/1d6/1d6",
+      "raw": "2d8 bite, 1d6 tendril",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
+          "label": "bite, 1d6 tendril"
         }
       ],
       "note": null
@@ -111,13 +88,13 @@
   },
   "description": [
     "A Tendriculos is a voracious plant-like creature that can rear up to a height of 15 feet and weighs about 3,500 pounds. Prowling deep in forests or waiting in vegetated areas, a tendriculos attacks savagely, showing no fear.",
-    "A tendriculos can swallow whole any creature smaller than itself if it hits with a natural 20 on its bite attack. Once inside the plant’s mass, the opponent must succeed on a save vs. Paralysis each round or be paralyzed for 3d6 rounds by the tendriculos’s digestive juices, suffering 2d6 points of acid damage each round. A swallowed creature can cut its way out by using a light slashing or piercing weapon to inflict damage of at least half the monster's hit points to its interior (AC 14). If a victim escapes in this way, the hole he or she made closes instantly; any other swallowed opponents must cut their own way out.",
+    "A tendriculos can swallow whole any creature smaller than itself if it hits with a natural 20 on its bite attack. Once inside the plant’s mass, the opponent must succeed on a save vs. Paralysis each round or be paralyzed for 3d6 rounds by the tendriculos’s digestive juices, suffering 2d6 points of acid damage each round. A swallowed creature can cut its way out by using a light slashing or piercing weapon to inflict damage of at least half the monster's hit points to its interior (AC 14). If a victim escapes in this way, the hole they made closes instantly; any other swallowed opponents must cut their own way out.",
     "If a tendriculos loses part of its body mass it can be regrown in 1d6 minutes. Holding the severed portion against the wound enables it to reattach in just one round."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Tendriculos",
     "variant_label": null,
     "page": 73,

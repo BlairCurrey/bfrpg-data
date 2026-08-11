@@ -27,19 +27,24 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 beak + special",
-      "parsed": null,
+      "raw": "1 beak",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "beak"
+        }
+      ],
       "note": null
     },
     "damage": {
-      "raw": "1d6 + petrification",
+      "raw": "1d6 + petrification beak",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "+ petrification"
+          "label": "+ petrification beak"
         }
       ],
       "note": null
@@ -104,14 +109,13 @@
     }
   },
   "description": [
-    "A cockatrice is a strange creature, appearing to be a chicken (hen or rooster) with a long serpentine neck and tail; the neck is topped by a more or less normal looking chicken head.",
-    "A male cockatrice has wattles and a comb, just like a rooster. Females, much rarer than males, differ only in that they have no wattles or comb. A cockatrice weighs about 25 pounds. A cockatrice is no more intelligent than any animal, but they are bad-tempered and prone to attack if disturbed.",
-    "Anyone touched by a cockatrice, or who touches one (even if gloved), must save vs. Petrification or be turned to stone."
+    "A cockatrice is a strange creature, appearing to be a chicken (hen or rooster) with a long serpentine neck and tail; the neck is topped by a more or less normal looking chicken head. Like a common rooster, a male cockatrice has wattles and a full comb, while the much rarer females have neither. An individual cockatrice weighs more than a chicken, averaging about 20 pounds. A cockatrice is no more intelligent than any animal, but they are bad-tempered and prone to attack if disturbed.",
+    "Anyone touched by a cockatrice, or who touches one (even if gloved), must save vs. Petrify or be turned to stone."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Cockatrice",
     "variant_label": null,
     "page": 65,

@@ -27,56 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "4 claws / 1 bite",
-      "parsed": [
-        {
-          "count": 4,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "4 claws, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6/1d6/1d6/1d8",
+      "raw": "1d6 claw, 1d8 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
+          "label": "claw, 1d8 bite"
         }
       ],
       "note": null
@@ -136,7 +99,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Ape, Girallon",
     "variant_label": null,
     "page": 6,

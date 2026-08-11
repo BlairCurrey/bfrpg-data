@@ -1,0 +1,117 @@
+{
+  "id": "jelly-black-black-pudding",
+  "name": "Jelly, Black (Black Pudding)",
+  "sort_name": "jelly black black pudding",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "jelly",
+    "name": "Jelly"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "14",
+      "value": 14,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10* (+9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 pseudopod",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "pseudopod"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "3d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "20'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 20.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,390",
+      "value": 1390,
+      "note": null
+    }
+  },
+  "description": [
+    "Jellies are strange creatures made of amorphous protoplasm. They are similar to tiny single-celled creatures such as a few wizards may have studied using magic, but far larger. Jellies are always completely non-intelligent, and are thus immune to sleep or charm magic as well as any form or mind reading or telepathy. Generally they also do not check morale, but simply move toward any potential meal and attack automatically.",
+    "Black jellies are non-intelligent creatures made of ooze, which will attack any creatures they encounter, sensing them by their warmth and possibly scent. The entire body of one exudes acid, which is the source of the damage their attacks cause, and they fight by extending pseudopods to strike at their prey.",
+    "If attacked with normal or magical weapons, or with lightning or electricity, a black jelly suffers no injury, but will be split into two jellies; the GM should divide the original creature's hit dice between the two however they see fit, with the limitation that neither jelly may have less than two hit dice. A two hit die black jelly is simply unharmed by such attacks, but cannot be split further.",
+    "Cold or ice based attacks do not harm a black jelly, but such an attack will paralyze the jelly for one round per die of damage the attack would normally cause. Other attack forms will affect a black jelly normally; the preferred method of killing one usually involves fire.",
+    "The typical black jelly measures 10 feet across and 2 feet thick, and weighs about 10,000 pounds. Black jellies of smaller sizes may be encountered, possibly as a result of the splitting described above."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Jelly, Black (Black Pudding)",
+    "variant_label": null,
+    "page": 60,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Black Pudding"
+    ],
+    "duplicated_in": []
+  }
+}

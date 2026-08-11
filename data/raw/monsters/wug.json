@@ -37,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d8 or by weapon",
+      "raw": "1d8 punch, by weapon",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": "or by weapon"
+          "label": "punch, by weapon"
         }
       ],
       "note": null
@@ -101,14 +101,14 @@
     }
   },
   "description": [
-    "The Wug are a race of nasty, brutish humanoid frogs. They infest swamps and other waterways, regularly attacking other humanoids in search of loot and sacrifices. A wug resembles a bipedal frog with a wide mouth, bulging eyes, and splotchy green skin. An adult stands around 5 feet tall and weighs around 180 pounds; males and females are roughly the same size, and non-wugs cannot generally tell them apart. A wug generally goes about naked except for a belt to carry its knives and pouches. All wug tribes are led by a shaman. Wugs speak Common and their own croaking tongue.",
+    "The Wug are a race of nasty, brutish humanoid frogs. They infest swamps and other waterways, regularly attacking other humanoids in search of loot and sacrifices. A wug resembles a bipedal frog with a wide mouth, bulging eyes, and splotchy green skin. An adult stands around 5 feet tall and weighs around 180 pounds; males and females are roughly the same size, and non-wugs cannot generally tell them apart. A wug generally goes about naked except for a belt to carry its knives and pouches. All wug tribes are led by a shaman (HD 4, 4th-level Cleric), and any group of 5 or more is lead by a sub-leader (HD 3). Wugs speak Common and their own croaking tongue.",
     "A wug is a crafty and merciless warrior, throwing itself into battle with a zealous fanaticism. It will attempt to take prisoners when possible for later sacrifice. It prefers to attack from ambush and is cunning enough to use the terrain to its advantage.",
     "Wugs are known to tame other amphibious monsters, in particular giant frogs and toads as well as prince frogs; such creatures might be encountered in a wug lair."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Wug",
     "variant_label": null,
     "page": 78,

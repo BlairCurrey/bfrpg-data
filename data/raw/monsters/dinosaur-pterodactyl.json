@@ -40,14 +40,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4",
+      "raw": "1d4 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -104,7 +104,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Dinosaur, Pterodactyl (and Pteranodon)",
     "variant_label": "Pterodactyl",
     "page": 66,

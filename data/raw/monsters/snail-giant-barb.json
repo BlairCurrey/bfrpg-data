@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d8 or 1d4",
+      "raw": "1d8 bite, 1d4 barb",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": "or 1d4"
+          "label": "bite, 1d4 barb"
         }
       ],
       "note": null
@@ -90,12 +90,12 @@
     }
   },
   "description": [
-    "A Giant Barb Snail is a slow, tedious creature that grows strong, dagger-sized teeth, which it can spit in times of duress. They are launched with extremely high pressure from its mouth, with a range of 30 feet and dealing 1d4 points of damage. Some 1 in 6 of these creatures are poisonous; half the time the poison is paralytic (paralyzes for 4d6 hours) or deadly (kills). Victims hit by a tooth (or bitten) must save vs. Poison or suffer the effect."
+    "A Giant Barb Snail is a slow, tedious creature that grows strong, dagger-sized teeth, which it can spit in times of duress. Its shell has a diameter between 6 and 8 feet. They are launched with extremely high pressure from its mouth, with a range of 30 feet and dealing 1d4 points of damage. Some 1 in 6 of these creatures are poisonous; half the time the poison is paralytic (paralyzes for 4d6 hours) or deadly (kills). Victims hit by a tooth (or bitten) must save vs. Poison or suffer the effect."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Snail, Giant Barb",
     "variant_label": null,
     "page": 69,

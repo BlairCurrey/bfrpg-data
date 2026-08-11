@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 stinger",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "stinger"
-        }
-      ],
+      "raw": "2 claws, 1 stinger",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d10/1d10/1d6 + poison",
+      "raw": "1d10 claw, 1d6 + poison sting",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 10
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 10
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "+ poison"
+          "label": "claw, 1d6 + poison sting"
         }
       ],
       "note": null
@@ -121,7 +98,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Scorpion, Giant",
     "variant_label": null,
     "page": 114,

@@ -27,24 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 bite",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "2 forelegs, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d12",
+      "raw": "1d8 foreleg, 1d12 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
-            "sides": 12
+            "sides": 8
           },
-          "label": null
+          "label": "foreleg, 1d12 bite"
         }
       ],
       "note": null
@@ -68,17 +63,11 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "Wild 1d4, Lair 1d6",
+      "raw": "Wild 1-2, Lair 1",
       "dungeon": null,
-      "wild": {
-        "n": 1,
-        "sides": 4
-      },
-      "lair": {
-        "n": 1,
-        "sides": 6
-      },
-      "note": null
+      "wild": null,
+      "lair": 1,
+      "note": "Wild 1-2"
     },
     "save_as": {
       "raw": "Fighter: 5",
@@ -104,12 +93,12 @@
     }
   },
   "description": [
-    "A Giant Praying Mantis is greatly camouflaged creature, moving slowly, and waiting motionless for hours. A giant praying mantis ambushes and feeds on anything smaller than itself. Giant praying mantis possess a chameleon-like ability to change its exoskeleton color to blend in with the surroundings. Typically, a hunting praying mantis will surprise on 1-5 of 1d6; locating one that is hiding (from a distance) is equivalent to finding a secret door. It can fly for brief periods, covering 120 feet in a hop, but will only do so to flee or cross rough terrain."
+    "A Giant Praying Mantis is a well-camouflaged creature, moves very slowly, and waits motionless for hours. It feeds on anything smaller than itself. It possesses a chameleon-like ability to change its exoskeleton color to blend in with its surroundings. Typically, a hunting praying mantis will surprise on 1-5 of 1d6; locating one that is hiding (from a distance) requires a roll of 1 on 1d6. It can fly for brief periods, covering 120 feet in a hop, but will only do so to flee or cross rough terrain."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Praying Mantis, Giant",
     "variant_label": null,
     "page": 58,

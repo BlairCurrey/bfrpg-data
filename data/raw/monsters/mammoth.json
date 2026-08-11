@@ -1,0 +1,116 @@
+{
+  "id": "mammoth",
+  "name": "Mammoth",
+  "sort_name": "mammoth",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "mammoth",
+    "name": "Mammoth (and Mastodon)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "17",
+      "value": 17,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "15 (+11)",
+      "value": 15,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 11,
+      "note": null
+    },
+    "attacks": {
+      "raw": "– 2 tusks, 1 trunk grab, 2 tramples –",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "3d6 tusk,2d6 trunk,2d8 trample",
+      "parsed": [
+        {
+          "dice": {
+            "n": 3,
+            "sides": 6
+          },
+          "label": "tusk,2d6 trunk,2d8 trample"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d12",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 12
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 15",
+      "class_name": "Fighter",
+      "level": 15,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "special",
+      "types": null,
+      "note": "special"
+    },
+    "xp": {
+      "raw": "2,850",
+      "value": 2850,
+      "note": null
+    }
+  },
+  "description": [
+    "Mammoths are huge, shaggy prehistoric relatives of the elephant. Though found in a variety of climates, they are most common in colder territories.",
+    "Like elephants, mammoths have five distinct attack modes (two tusks, a trunk grab, and two tramples with the front feet), but a single individual can apply no more than two of these attacks to any single opponent of small or medium size; large opponents may be targeted by three of these attacks in a round. However, one can attack multiple opponents in its immediate area at the same time.",
+    "A light load for a mammoth is 8,500 pounds; a heavy load, up to 17,000 pounds.",
+    "A mammoth has no treasure as such, but its tusks are worth 2d6 x 100 gp.",
+    "Mastodons are a related species found in more temperate climates. These prehistoric relatives of the elephant are intelligent and able to communicate with each other in a rudimentary way. They are more aggressive than the common elephant and will attack any creature they see as a threat.",
+    "They have the same basic attack modes as mammoths, with the same limitations as given above.",
+    "A light load for a mastodon is 8,000 pounds; a heavy load, up to 16,000 pounds.",
+    "A mastodon has no treasure as such, but its tusks are worth 1d10 x 100 gp."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Mammoth (and Mastodon)",
+    "variant_label": "Mammoth",
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

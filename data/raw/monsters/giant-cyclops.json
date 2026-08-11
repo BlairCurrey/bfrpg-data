@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "3d10 or 3d6",
+      "raw": "3d10 giant club or 3d6 rock",
       "parsed": [
         {
           "dice": {
             "n": 3,
             "sides": 10
           },
-          "label": "or 3d6"
+          "label": "giant club or 3d6 rock"
         }
       ],
       "note": null
@@ -88,9 +88,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "E plus 1d8x1000 gp",
+      "raw": "E + 1d8x1,000 gp",
       "types": null,
-      "note": "E plus 1d8x1000 gp"
+      "note": "E + 1d8x1,000 gp"
     },
     "xp": {
       "raw": "2,285",
@@ -99,14 +99,13 @@
     }
   },
   "description": [
-    "A cyclops is a one-eyed giant. Huge and brutish, they most resemble hill giants, and even dress in the same “style,” layers of crudely prepared hides with the fur left on, unwashed and unrepaired.",
-    "They are reclusive and unfriendly to almost all of the smaller races.",
+    "A cyclops is a one-eyed giant. Huge and brutish, they most resemble hill giants, and even dress in the same \"style,\" layers of crudely prepared hides with the fur left on, unwashed and unrepaired. They are reclusive and unfriendly to almost all of the smaller races.",
     "A cyclops can throw a large rock up to 200' for 3d6 points of damage, but they aim poorly and thus suffer an attack penalty of -2. Once per year, a cyclops can cast the spell bestow curse (the reverse of the spell remove curse)."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Giant, Cyclops",
     "variant_label": null,
     "page": 84,

@@ -27,24 +27,28 @@
       "note": null
     },
     "attacks": {
-      "raw": "4 limbs plus strangle",
+      "raw": "4 limbs",
       "parsed": [
         {
           "count": 4,
-          "label": "limbs plus strangle"
+          "label": "limbs"
         }
       ],
       "note": null
     },
     "damage": {
-      "raw": "1d6 per limb or strangle",
+      "raw": "1d6 limb +1d6/round strangle each",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "per limb or strangle"
+          "label": "limb +1d6"
+        },
+        {
+          "dice": null,
+          "label": "round strangle each"
         }
       ],
       "note": null
@@ -86,12 +90,12 @@
   },
   "description": [
     "Hangman trees are horrible, semi-animate creatures that fertilize themselves with dead bodies. A hangman tree has four animated limbs that can wrap around the necks of living creatures that pass beneath, strangling for 1d6 points of damage per round. These limbs are arranged evenly around the tree in most cases, and generally no more than one limb can attack any single creature at a time.",
-    "The roots of this tree are also animated; they do not attack, but they do pull dead bodies below the surface of the ground for “digestion.”"
+    "The roots of this tree are also animated; they do not attack, but they do pull dead bodies below the surface of the ground for \"digestion.\""
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Hangman Tree",
     "variant_label": null,
     "page": 95,

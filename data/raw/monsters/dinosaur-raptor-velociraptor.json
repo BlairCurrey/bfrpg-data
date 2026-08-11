@@ -35,21 +35,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4 or 1d4",
+      "raw": "1d4 claw or bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": "or 1d4"
+          "label": "claw or bite"
         }
       ],
       "note": null
@@ -106,13 +99,13 @@
     }
   },
   "description": [
-    "A Deinonychus is a medium-sized feathered dinosaur, weighting approximately 150 pounds and reaching about 11 feet in length from nose to tail. Deinonychus is an avid predator and a skilled pack-hunter, that attacks by biting or leaping and using its formidable claws. Against large prey a deinonychus will bite and hold on in order to use its claws for automatic damage each round; however while holding its AC drops to 11.",
+    "A Deinonychus is a medium-sized feathered dinosaur, weighing approximately 150 pounds and reaching about 11 feet in length from nose to tail. Deinonychus is an avid predator and a skilled pack-hunter, that attacks by biting or leaping and using its formidable claws. Against large prey a deinonychus will bite and hold on in order to use its claws for automatic damage each round; however while holding its AC drops to 11.",
     "The Velociraptor is a small feathered dinosaur, weighing about 30 pounds and similar in size to a turkey. It acts and attacks in a similar manner to the deinonychus."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Dinosaur, Raptor",
     "variant_label": "Velociraptor",
     "page": 26,

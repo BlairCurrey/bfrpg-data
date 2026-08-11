@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "6d6 or 3d6",
+      "raw": "6d6 giant weapon or 3d6 rock",
       "parsed": [
         {
           "dice": {
             "n": 6,
             "sides": 6
           },
-          "label": "or 3d6"
+          "label": "giant weapon or 3d6 rock"
         }
       ],
       "note": null
@@ -91,9 +91,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "E plus 1d12x1000 gp",
+      "raw": "E + 1d12x1,000 gp",
       "types": null,
-      "note": "E plus 1d12x1000 gp"
+      "note": "E + 1d12x1,000 gp"
     },
     "xp": {
       "raw": "1,975",
@@ -102,14 +102,14 @@
     }
   },
   "description": [
-    "Cloud giants’ skin ranges in color from milky white to light sky blue. They have hair of silvery white or brass, and their eyes are iridescent blue. Adult males are about 18 feet tall and weigh about 5,000 pounds. Females are slightly shorter and lighter. Cloud giants can live to be 400 years old.",
-    "Cloud giants dress in the finest clothing available and wear jewelry. To many, appearance indicates station: The better the clothes and the finer the jewelry, the more important the wearer. They also appreciate music, and most can play one or more instruments (the harp is a favorite). Like most giants, they are suspicious of the smaller races, but cloud giants do not usually prey upon them, preferring instead to demand tribute from humans, demi-humans, or humanoids living nearby.",
-    "Cloud giants fight in well-organized units, using carefully developed battle plans. They prefer to fight from a position above their opponents. Cloud giants can throw large stones up to 200' for 3d6 points of damage each. Also, 5% of cloud giants have the abilities of a Magic-User of level 2 to 8 (2d4). A favorite tactic is to circle the enemies, barraging them with rocks while the giants with magical abilities confound them with spells. In battle, cloud giants wear finely crafted, intricately engraved plate mail."
+    "Cloud giants are huge, with males averaging 18 feet tall and females 17 feet tall; an adult cloud giant will normally weigh more than 4,750 pounds. They have very pale skin, sometimes with a slight bluish tint, and their hair is bright metallic colors such as silver, brass, or even gold. They have long lives, with most surviving to 400 years barring disease or misadventure.",
+    "Cloud giants are often vain, convinced they are the highest form of creation. They wear the finest clothing, make and eat the best food and drink, and live in castles built on high mountains or even in the clouds themselves. Like most giants, they are suspicious of the smaller races, but cloud giants do not usually prey upon them, preferring instead to demand tribute from smaller humanoids living nearby.",
+    "Despite being self-centered, they fight in highly trained units that use sound tactics; their belief in their own superiority allows no less. Attacking from above is preferred, and ranged attacks are always considered better than melee. To that end, cloud giants can throw large stones up to 200' for 3d6 points of damage each. Also, 5% of cloud giants have the abilities of a Magic-User of level 2 to 8 (2d4). A favorite tactic is to encircle enemies, barraging them with rocks while the giants with magical abilities confound them with spells. In battle, cloud giants wear finely crafted, intricately engraved plate mail."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Giant, Cloud",
     "variant_label": null,
     "page": 83,

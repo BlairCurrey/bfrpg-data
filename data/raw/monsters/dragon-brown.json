@@ -27,53 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite or breath/1 tail",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite or breath"
-        },
-        {
-          "count": 1,
-          "label": "tail"
-        }
-      ],
+      "raw": "2 claws, 1 bite or breath, 1 tail",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/2d8 or breath/1d4",
+      "raw": "1d4 claw, 2d8 bite or breath, 1d4 tail",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 8
-          },
-          "label": "or breath"
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
+          "label": "claw, 2d8 bite or breath, 1d4 tail"
         }
       ],
       "note": null
@@ -284,7 +250,7 @@
   ],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Dragon, Brown",
     "variant_label": null,
     "page": 26,

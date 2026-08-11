@@ -37,15 +37,8 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6 + special",
+      "raw": "1d6 + special",
       "parsed": [
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
         {
           "dice": {
             "n": 1,
@@ -112,7 +105,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Delver",
     "variant_label": null,
     "page": 23,

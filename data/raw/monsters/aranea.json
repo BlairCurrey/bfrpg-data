@@ -27,7 +27,7 @@
       "note": null
     },
     "attacks": {
-      "raw": "spider form: 1 bite, web or spellshybrid form: 1 bite, web, spells, or weaponhumanoid form: spells or weapon",
+      "raw": "spider form: 1 bite, web, or spellshybrid form: 1 bite, web, spells, or weaponhumanoid form: spells or weapon",
       "parsed": null,
       "note": null
     },
@@ -69,7 +69,7 @@
       "note": "natural spider form: humanoid or hybrid form:"
     },
     "no_appearing": {
-      "raw": "1d6, Wild 1d6, Lair 1",
+      "raw": "1d6, Wild 1d6, Lair 1d6",
       "dungeon": {
         "n": 1,
         "sides": 6
@@ -78,7 +78,10 @@
         "n": 1,
         "sides": 6
       },
-      "lair": 1,
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
       "note": null
     },
     "save_as": {
@@ -116,7 +119,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Aranea",
     "variant_label": null,
     "page": 8,

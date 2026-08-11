@@ -27,31 +27,19 @@
       "note": "(2 )"
     },
     "attacks": {
-      "raw": "2 hooves",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "hooves"
-        }
-      ],
+      "raw": "2 hooves (plus 1 bite for Kelpie)",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4",
+      "raw": "1d4 hoof (plus 1d4 bite)",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
+          "label": "hoof (plus 1d4 bite)"
         }
       ],
       "note": null
@@ -69,11 +57,11 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "Wild 10d10 (Wild 1)",
+      "raw": "Wild 10d10 (Kelpie: Wild 1)",
       "dungeon": null,
       "wild": null,
       "lair": null,
-      "note": "Wild 10d10 (Wild 1)"
+      "note": "Wild 10d10 (Kelpie: Wild 1)"
     },
     "save_as": {
       "raw": "Fighter: 2",
@@ -100,12 +88,12 @@
   },
   "description": [
     "A Hippocampus is the horse of the sea, with a mane that looks like seaweed and a dolphin’s tail. Although they appear to be mammals, they are able to breathe underwater.",
-    "A Kelpie is the flesh-eating freshwater cousin of the hippocampus, and is able to take the form of a normal horse or human for 2 turns each day. It is cruel and loves nothing more than to drown and devour its victims (in any form), usually by way of casting charm person."
+    "A Kelpie is the flesh-eating freshwater cousin of the hippocampus, and is able to take the form of a normal horse or a human for 2 turns each day. It is cruel and loves nothing more than to drown and devour its victims (in any form), usually by way of casting charm person."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Hippocampus / Kelpie",
     "variant_label": null,
     "page": 38,

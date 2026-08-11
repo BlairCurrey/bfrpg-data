@@ -40,14 +40,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d8",
+      "raw": "2d8 bite",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -104,14 +104,14 @@
     }
   },
   "description": [
-    "Crocodiles are aggressive predators 11 to 12 feet long. They lie mostly submerged in rivers or marshes, with only their eyes and nostrils showing, waiting for prey to come within reach; when in their natural element, they surprise on 1-4 on 1d6.",
+    "Crocodiles are large semiaquatic reptiles that live throughout the tropics. They are ambush predators, waiting for fish or land animals to come close, then rushing out to attack. When in their natural element, they surprise on 1-4 on 1d6.",
     "Large Crocodiles: These huge creatures are from 12-20 feet long. Large crocodiles fight and behave like their smaller cousins.",
-    "Giant Crocodiles: These huge creatures usually live in salt water and are generally more than 20 feet long. Giant crocodiles fight and behave like their smaller cousins."
+    "Giant Crocodiles: These gigantic creatures usually live in salt water and are generally more than 20 feet long. Giant crocodiles fight and behave like their smaller cousins."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Crocodile",
     "variant_label": "Large",
     "page": 66,

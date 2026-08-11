@@ -27,48 +27,25 @@
       "note": "(AB +9)"
     },
     "attacks": {
-      "raw": "2 claws/1 bite",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6/1d8",
+      "raw": "1d6 claw, 1d8 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
+          "label": "claw, 1d8 bite"
         }
       ],
       "note": null
     },
     "movement": {
-      "raw": "10' Swim 40'",
+      "raw": "10' Swim 60'",
       "modes": [
         {
           "type": "walk",
@@ -78,7 +55,7 @@
         },
         {
           "type": "swim",
-          "feet": 40.0,
+          "feet": 60.0,
           "encounter_feet": null,
           "note": null
         }
@@ -120,13 +97,13 @@
   },
   "description": [
     "A Sea Cat is an aquatic hybrid having a feline head and a fish body. A typical sea cat is 12 feet long and weighs 800 pounds, and is sea green in color.",
-    "A sea cat attacks on sight, either for food or to defend its territory, and uses both claws and teeth. It displays amazing courage, fighting to the death even against creatures many times its size. Pairs and prides of sea cats attack in concert, trying to wear the opponent down until one beast can dispatch it.",
-    "A sea cat that hits with both claw attacks deals an extra 2d6 points of rending damage."
+    "A sea cat attacks on sight, either for food or to defend its territory, and uses both claws and teeth. It displays amazing courage, fighting to the death even against creatures many times its size. A sea cat will use all of its attack against a single opponent and that none will stand on the sidelines even if that means taking turns against a single prey and/or taking damage from other opponents.",
+    "Upon scoring hits with both claw attacks, its bite hits automatically, dealing 3d6 points of rending damage."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Sea Cat",
     "variant_label": null,
     "page": 64,

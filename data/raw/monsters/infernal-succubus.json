@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "20 ‡",
+      "raw": "20 (m)",
       "value": 20,
       "range": null,
       "unarmored": null,
@@ -27,26 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws + special or by weapon",
+      "raw": "2 claws or by weapon + special",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4 or by weapon",
+      "raw": "1d4 claw or by weapon",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": "or by weapon"
+          "label": "claw or by weapon"
         }
       ],
       "note": null
@@ -112,7 +105,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Infernal, Succubus*",
     "variant_label": null,
     "page": 41,

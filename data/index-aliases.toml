@@ -13,9 +13,53 @@
 "mule" = "index omits the domestic Beasts of Burden variants (War Horse, Mule, Pony)"
 "pony" = "index omits the domestic Beasts of Burden variants (War Horse, Mule, Pony)"
 "fish-giant-barracuda" = "index lists only 'Fish, Huge Barracuda'; the Giant column of the same core entry is unindexed"
+"weasel-normal" = "index lists only 'Weasel, Giant'; the Normal column of the same core entry is unindexed"
+# Everything below was added in Core Rules 4th Edition r142, after Monster
+# Index r7 (whose core pages target 3rd Edition r107):
+"ant-huge" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"ant-large" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"barkling" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"beetle-giant-oil" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"box-turtle" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"cattle" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"cattle-aurochs" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"cattle-bison" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"deceiver-panther-hydra-greater" = "added in Core Rules 4th Edition r142 (only the former Displacer, now the Common variant, is indexed)"
+"dragon-cloud" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"dragon-plains-yellow-dragon" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"eagle" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"falcon" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"giant-mountain" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"ironbane" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"leopard-panther" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"lizard-monitor-giant" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"lizard-monitor-huge" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"lizard-monitor-large" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"mammoth" = "added in Core Rules 4th Edition r142, after Monster Index r7 (only Mastodon is indexed)"
+"ostrich" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"ostrich-emu" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"owl" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"parrot" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"snapping-turtle" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"trollkin-adolescent" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"trollkin-infant" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"trollkin-juvenile" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+"trollwife" = "added in Core Rules 4th Edition r142, after Monster Index r7"
+
+# Monster Index entries whose monster no longer appears in the source
+# releases we parse. The build accepts these as documented rather than
+# failing the oracle gate; each needs a reason. If the monster reappears,
+# the build fails so the entry gets retired.
+[removed_from_sources]
+"Caveman" = "not present in Core Rules 4th Edition r142"
+"Dragon, Gold" = "not present in Core Rules 4th Edition r142 (dragons reorganized by terrain; no gold dragon equivalent)"
 
 [aliases]
 "Tianothere" = { record = "titanothere", reason = "index typo: core r107 heading is 'Titanothere'" }
+"Assassin Vine" = { record = "strangle-vine", reason = "Core 4th Edition renamed Assassin Vine to Strangle Vine (r142 entry reads 'See Strangle Vine')" }
+"Troglodyte" = { record = "lizard-man-subterranean", reason = "Core 4th Edition folded the Troglodyte into Lizard Man, Subterranean ('also called troglodytes'; r142 entry reads 'See Lizard Man')" }
+"Snake, Giant Rattlesnake" = { record = "snake-pit-viper-giant", reason = "Core 4th Edition folded rattlesnakes into Snake, Pit Viper ('rattlesnakes are a variety of pit viper'); the Giant column covers the former Giant Rattlesnake" }
+"Displacer" = { record = "deceiver-panther-hydra-common", reason = "Core 4th Edition renamed the Displacer to Deceiver (Panther-Hydra); the Common variant matches the former single entry" }
 "Dragophant, Alpha" = { record = "bull-dragophant", reason = "FG2 r49 renamed the Alpha variant to 'Bull Dragophant'" }
 "Bear, Porcupine" = { record = "bear-quill-huge", reason = "FG2 r49 folded 'Bear, Porcupine' (7 HD per the index's by-HD listing) into 'Bear, Quill' as the Huge variant (HD 7)" }
 "Bear, Quill-Bear" = { record = "bear-quill-common", reason = "FG2 r49 folded 'Bear, Quill-Bear' (5 HD per the index's by-HD listing) into 'Bear, Quill' as the Common variant (HD 5)" }

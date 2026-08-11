@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "15 ‡",
+      "raw": "15 (m)",
       "value": 15,
       "range": null,
       "unarmored": null,
@@ -100,14 +100,14 @@
     }
   },
   "description": [
-    "Wraiths are incorporeal creatures born of evil and darkness. In some cases, the grim silhouette of a wraith might appear armored or outfitted with weapons. This appearance does not affect the creature’s AC or combat abilities but only reflects the shape it had in life.",
-    "Like all undead, they may be Turned by Clerics and are immune to sleep, charm and hold magics. Due to their incorporeal nature, they cannot be harmed by non-magical weapons."
+    "Wraiths are fearsome incorporeal monsters who drain the very life energy from their victims. Being incorporeal, they are immune to non-magical weapons and are effectively flying at all times. They are semitransparent and exude the same kind of coldness as wights. Wraiths usually appear as they were in life, including such things as clothing or armor, though such things do not affect the monsters actual armor class or other statistics.",
+    "Like all undead, they may be Turned by Clerics and are immune to sleep, charm, and hold magics. Due to their incorporeal nature, they cannot be harmed by non-magical weapons."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Wraith*",
+    "book_release": 142,
+    "heading": "Wraith",
     "variant_label": null,
     "page": 127,
     "page_valid_for_release": 107,

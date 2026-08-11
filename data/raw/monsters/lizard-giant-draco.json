@@ -110,12 +110,12 @@
     }
   },
   "description": [
-    "Giant draco lizards are able to extend their ribs and connected skin to form a sort of wing, allowing them to fly for short distances (no more than three rounds, and ascending is impossible). An average giant draco lizard is 8' long, including its nearly 3' long tail. They are fierce predators."
+    "Giant draco lizards are able to extend their ribs and connected skin to form a sort of wing, allowing them to glide for short distances (no more than three rounds, and ascending is impossible). An average giant draco lizard is 8' long, including its nearly 3' long tail."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Lizard, Giant Draco",
     "variant_label": null,
     "page": 101,

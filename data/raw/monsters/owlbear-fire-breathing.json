@@ -27,33 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite(1 hug) or 1 breath",
+      "raw": "2 claws, 1 bite (1 hug) or 1 breath",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d8/1d8/1d8(2d8) or 4d6",
+      "raw": "1d8 claw, 1d8 bite, 2d8 hug, 4d6 breath",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": "(2d8) or 4d6"
+          "label": "claw, 1d8 bite, 2d8 hug, 4d6 breath"
         }
       ],
       "note": null
@@ -117,12 +103,12 @@
   },
   "description": [
     "A Fire-breathing Owlbear is the larger, more bestial cousin of the owlbear, sharing most of the same physical features. In addition to the large wings allowing flight, its coat tends to be closer to rust in color and its beak a bright orange. A full-grown fire-breathing owlbear stands nearly 10 feet tall and weighs over 2,000 pounds.",
-    "A fire-breathing owlbear usually relies on its powerful claws and ferocious beak in combat. Like a normal bear, it must hit with both claws to deal hug damage. What makes it most fearsome is its breath attack. Each round, roll to determine which attack form is used (1d6, 1-2 indicates breath of fire). If the beast breathes fire, its victim may save vs. Dragon Breath for half damage. It may use this attack a total of 4 times per combat. After an hour of rest, the breath weapon is usable once again."
+    "A fire-breathing owlbear usually relies on its powerful claws and ferocious beak in combat. Like a normal bear, it must hit with both claws to deal hug damage. What makes it most fearsome is its breath attack, a cone of fire 10-20’ long and 10’ wide at the base. Each round, roll to determine which attack form is used (1d6, 1-2 indicates breath of fire). If it breathes fire, its victim may save vs. Dragon Breath for half damage. It may use this attack a total of 4 times per combat. After an hour of rest, the breath weapon is usable once again."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Owlbear, Fire-breathing",
     "variant_label": null,
     "page": 56,

@@ -101,14 +101,13 @@
     }
   },
   "description": [
-    "Giant tarantulas are huge, hairy spiders, about the size of a pony. They run down their prey much as wolves do. The bite of the giant tarantula is poisonous; those bitten must save vs. Poison or be forced to dance wildly. The dance lasts 2d10 rounds, during which time the victim has a -4 penalty on attack and saving throw rolls. If the victim is a Thief, he or she cannot use any Thief abilities while dancing. Onlookers must save vs. Spells or begin dancing themselves; such “secondary” victims suffer the same penalties as above, but they will only dance for 2d4 rounds.",
-    "Each round the original victim dances, he or she must save vs. Poison again or take 1d4 points of damage. Secondary victims do not suffer this effect.",
-    "Neutralize poison will cure the original victim, and dispel magic will stop the dance for all victims in the area of effect, whether they are original or secondary."
+    "Giant tarantulas are huge, hairy spiders, about the size of a pony. They run down their prey much as wolves do. The bite of the giant tarantula is poisonous; those bitten must save vs. Poison or be forced to dance wildly. The dance lasts 2d10 rounds, during which time the victim has a -4 penalty on attack and saving throw rolls. If the victim is a Thief, they cannot use any Thief abilities while dancing. Onlookers must save vs. Spells or begin dancing themselves; such \"secondary\" victims suffer the same penalties as above, but they will only dance for 2d4 rounds.",
+    "Each round the original victim dances, they must save vs. Poison again or take 1d4 points of damage. Secondary victims do not suffer this effect. Neutralize poison will cure the original victim, and dispel magic will stop the dance for all victims in the area of effect, whether they are original or secondary."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Spider, Giant Tarantula",
     "variant_label": null,
     "page": 119,

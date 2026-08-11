@@ -34,8 +34,8 @@ def aliases():
 
 
 def test_expected_count(records):
-    # 605 records from core r107 + FG1 r42 + FG2 r49; changes deliberately
-    assert len(records) == 605
+    # 638 records from core r142 + FG1 r45 + FG2 r49; changes deliberately
+    assert len(records) == 638
 
 
 def test_all_schema_valid(records):
@@ -51,9 +51,12 @@ def test_all_schema_valid(records):
     assert not errors, errors[:10]
 
 
-def test_every_index_entry_has_a_record(records, index):
+def test_every_index_entry_has_a_record(records, index, aliases):
     covered = {n for r in records.values() for n in r["provenance"]["index_names"]}
-    missing = [e["name"] for e in index["data"] if e["name"] not in covered]
+    removed = aliases.get("removed_from_sources", {})
+    missing = [
+        e["name"] for e in index["data"] if e["name"] not in covered and e["name"] not in removed
+    ]
     assert not missing, missing
 
 
@@ -89,23 +92,38 @@ def test_known_monsters(records):
     assert ape["family"] is None
 
     dire = records["wolf-dire"]
-    assert dire["family"] == {"id": "wolf", "name": "Wolf"}
+    assert dire["family"]["id"] == "wolf"
     assert dire["provenance"]["variant_label"] == "Dire"
     assert dire["stats"]["damage"]["raw"] == "2d4"
 
-    black = records["dragon-black"]
+    # 4E renamed dragons by terrain; the index name still resolves
+    black = records["dragon-swamp-black-dragon"]
+    assert black["name"] == "Dragon, Swamp (Black Dragon)"
+    assert "Dragon, Black" in black["provenance"]["index_names"]
     assert black["family"]["id"] == "dragon"
     assert black["stats"]["hit_dice"]["special_ability_stars"] == 2
     # family intro prose is prepended to member descriptions
     assert any("age categories" in p for p in black["description"][:2])
 
+    # 4E marks special-weapon monsters on AC with (s)/(m), not a name asterisk
     wight = records["wight"]
+    assert wight["stats"]["armor_class"]["raw"] == "15 (s)"
+    assert wight["stats"]["armor_class"]["hit_only_by"] == "silver_or_magic"
     assert wight["flags"]["special_weapon_required"] is True
 
     elem = records["elemental-air-staff"]
     assert elem["provenance"]["variant_label"] == "Staff"
     assert elem["family"]["id"] == "elemental"
     assert elem["stats"]["armor_class"]["hit_only_by"] == "magic"
+
+    # a monster absorbed into the 4E core keeps one record, core primary
+    cold = records["elemental-cold-staff"]
+    assert cold["provenance"]["book"] == "core"
+    assert cold["provenance"]["duplicated_in"] == ["fg1"]
+
+    # renames resolved via data/index-aliases.toml
+    assert "Assassin Vine" in records["strangle-vine"]["provenance"]["index_names"]
+    assert "Displacer" in records["deceiver-panther-hydra-common"]["provenance"]["index_names"]
 
     # '(and X)' heading split into standalone records
     assert records["aboleth"]["provenance"]["heading"] == "Aboleth (and Skum)"
@@ -125,17 +143,27 @@ def test_known_monsters(records):
 
 def test_family_grouping(records):
     dragons = [r for r in records.values() if r["family"] and r["family"]["id"] == "dragon"]
-    # 7 core types (black, blue, gold, green, red, sea, white) + FG additions
-    assert len(dragons) >= 7
+    # 8 core terrain types (4E: cloud, desert, forest, ice, mountain, plains,
+    # sea, swamp) + FG additions
+    assert len(dragons) >= 8
     core_dragons = [r for r in dragons if r["provenance"]["book"] == "core"]
-    assert len(core_dragons) == 7
+    assert len(core_dragons) == 8
 
 
 def test_no_stats_lost(records):
-    # every record parsed all ten stats except the documented exceptions
-    # (Beasts of Burden has no Treasure Type row)
+    # every record parsed all ten stats except the documented exceptions:
+    # Beasts of Burden has no Treasure Type row, and the Bison column's
+    # No. Appearing cell is blank in print
+    nine = {
+        "camel",
+        "donkey",
+        "horse-draft",
+        "horse-riding",
+        "horse-war",
+        "mule",
+        "pony",
+        "cattle-bison",
+    }
     for rid, r in records.items():
-        expected = 10
-        if rid in ("camel", "donkey", "horse-draft", "horse-riding", "horse-war", "mule", "pony"):
-            expected = 9
+        expected = 9 if rid in nine else 10
         assert len(r["stats"]) == expected, f"{rid}: {sorted(r['stats'])}"

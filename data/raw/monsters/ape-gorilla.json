@@ -27,35 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 maul / 1 bite",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "maul"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "1 maul, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6",
+      "raw": "1d6 maul, 1d6 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
+          "label": "maul, 1d6 bite"
         }
       ],
       "note": null
@@ -117,7 +101,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Ape, Gorilla",
     "variant_label": null,
     "page": 7,

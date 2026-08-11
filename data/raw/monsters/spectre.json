@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "17 ‡",
+      "raw": "17 (m)",
       "value": 17,
       "range": null,
       "unarmored": null,
@@ -92,14 +92,15 @@
     }
   },
   "description": [
-    "A spectre looks much as it did in life and can be easily recognized by those who knew the individual or have seen the individual’s face in a painting or a drawing. In many cases, the evidence of a violent death is visible on its body. A spectre is roughly human-sized and is weightless.",
-    "Like all undead, they may be Turned by Clerics and are immune to sleep, charm and hold magics. Due to their incorporeal nature, they cannot be harmed by non-magical weapons."
+    "Spectres are incorporeal undead monsters. On any successful hit against a living creature, a spectre drains two life energy levels in addition to doing normal damage. Any character slain by a spectre will arise at the next sunset (but not sooner than 6 hours after death) as a spectre under the control of its killer.",
+    "A spectre will normally resemble the living creature it used to be. Most spectres are formed from humanoid creatures, but some may have other forms and sizes; statistically, most such creatures will be as given above, but of course the GM may create special types.",
+    "Like all undead, they may be Turned by Clerics and are immune to sleep, charm, and hold magics. Due to their incorporeal nature, they cannot be harmed by non-magical weapons."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Spectre*",
+    "book_release": 142,
+    "heading": "Spectre",
     "variant_label": null,
     "page": 118,
     "page_valid_for_release": 107,

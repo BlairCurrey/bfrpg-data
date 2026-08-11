@@ -1,0 +1,113 @@
+{
+  "id": "elephant-african",
+  "name": "Elephant, African",
+  "sort_name": "elephant african",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "elephant",
+    "name": "Elephant"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "18",
+      "value": 18,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10 (+9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "– 2 tusks, 1 trunk grab, 2 tramples –",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "2d6 tusk,2d6 grab,2d8 trample",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "tusk,2d6 grab,2d8 trample"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "50' (15')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 50.0,
+          "encounter_feet": 15.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 1d12",
+      "dungeon": null,
+      "wild": {
+        "n": 1,
+        "sides": 12
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "special",
+      "types": null,
+      "note": "special"
+    },
+    "xp": {
+      "raw": "1,300",
+      "value": 1300,
+      "note": null
+    }
+  },
+  "description": [
+    "A light load for an African elephant is 7,500 pounds; a heavy load, up to 15,000 pounds. For an Asiatic elephant, a light load is up to 7,000 pounds, and a heavy load up to 14,000 pounds.",
+    "Though elephants have five distinct attack modes (two tusks, a trunk grab, and two tramples with the front feet), a single elephant can apply no more than two of these attacks to any single opponent of small or medium size; large opponents may be targeted by three of these attacks in a round. However, an elephant can attack multiple opponents in its immediate area at the same time.",
+    "An elephant has no treasure as such, but the tusks of an elephant are worth 1d8 x 100 gp each."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Elephant",
+    "variant_label": "African",
+    "page": 79,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Elephant"
+    ],
+    "duplicated_in": []
+  }
+}

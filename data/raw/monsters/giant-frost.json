@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "4d6 or 3d6",
+      "raw": "4d6 giant weapon or 3d6 rock",
       "parsed": [
         {
           "dice": {
             "n": 4,
             "sides": 6
           },
-          "label": "or 3d6"
+          "label": "giant weapon or 3d6 rock"
         }
       ],
       "note": null
@@ -91,9 +91,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "E plus 1d10x1000 gp",
+      "raw": "E + 1d10x1,000 gp",
       "types": null,
-      "note": "E plus 1d10x1000 gp"
+      "note": "E + 1d10x1,000 gp"
     },
     "xp": {
       "raw": "1,390",
@@ -102,15 +102,14 @@
     }
   },
   "description": [
-    "Frost giants have pale, almost white skin. A frost giant’s hair can be light blue or dirty yellow, and its eyes usually match its hair color. Frost giants dress in skins and pelts, along with any jewelry they own. Frost giant warriors add chain shirts and metal helmets decorated with horns or feathers.",
-    "An adult male is about 15 feet tall and weighs about 2,800 pounds. Females are slightly shorter and lighter, but otherwise identical with males. Frost giants can live to be 250 years old.",
+    "Frost giants have pale, almost white skin, blonde or pale blue hair, and bright blue eyes. Average males stand 15 feet tall and weigh around 2,800 pounds, while females average 14 feet tall and 2,500 pounds.",
     "Frost giants are, first and foremost, cunning. They dislike the smaller races as much as any giant, but rather than attacking outright they will try to use their advantages to convince those weaker than them to submit. If faced with a stronger force, frost giants will parley or withdraw if possible, attacking only if victory seems assured.",
-    "A frost giant can throw large stones up to 200' for 3d6 damage. Frost giants are immune to all ice or cold-based attacks."
+    "In combat frost giants prefer brightly-polished steel chainmail worn over their customary clothing of leather and fur (the first AC given above), and weapons of the same material. A frost giant can throw large stones up to 200' for 3d6 points of damage. Frost giants are immune to all ice or cold-based attacks."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Giant, Frost",
     "variant_label": null,
     "page": 85,

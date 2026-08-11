@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "15 ‡",
+      "raw": "15 (m)",
       "value": 15,
       "range": null,
       "unarmored": null,
@@ -32,7 +32,7 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6+3 or 1d3 + special",
+      "raw": "1d6+3 punch, 1d3 bite + special",
       "parsed": [
         {
           "dice": {
@@ -40,7 +40,7 @@
             "sides": 6,
             "mod": 3
           },
-          "label": "or 1d3 + special"
+          "label": "punch, 1d3 bite + special"
         }
       ],
       "note": null
@@ -100,13 +100,13 @@
   },
   "description": [
     "A Vampire Spawn is an undead creature that is created when a vampire slays a mortal. Like their creators, a vampire spawn remains bound to its coffin and to the soil of its grave. It appears much as it did in life, except somehow hardened by its transformation.",
-    "A vampire spawn uses its inhuman strength when engaging mortals, hammering its foes with powerful blows. On any natural 20 attack roll, a vampire spawn will bite and drain the blood of its victim. The bite deals 1d3 points of damage and drains one level from the victim; a successful saving throw vs. Death Ray negates the latter effect (see Energy Drain in the Encounter section of the Basic Fantasy RPG Core Rules for details). A vampire spawn heals 1d8 hp for each level it drains. Once it bites, the vampire spawn will hold fast and drain the victim each round automatically; only a failed morale check or the death of the vampire spawn will break this hold.",
-    "Like vampires, a vampire spawn is unharmed by non-magical weapons and is immune to sleep, charm, and hold spells. A vampire spawn can be Turned by a Cleric (as a vampire). However, unlike its creator it can be slain when its hp is reduced to 0."
+    "A vampire spawn uses its inhuman strength when engaging mortals, hammering its foes with powerful blows. On any natural 20 attack roll, it will bite and drain the blood of its victim. If using the bite attack, it suffers a penalty of -5 to Armor Class due to the vulnerable position it must assume. The bite deals 1d3 points of damage and drains one level from the victim; a successful saving throw vs. Death Ray negates the latter effect (see Energy Drain in the Encounter section in the Basic Fantasy RPG Core Rules for details). A vampire spawn heals 1d4 HP for each level it drains. Once it bites, the vampire spawn will hold fast and drain the victim each round automatically; only the death of the vampire spawn will break this hold.",
+    "Like vampires, a vampire spawn is unharmed by non-magical weapons and is immune to sleep, charm, and hold spells. A vampire spawn can be Turned by a Cleric (as a vampire). However, unlike its creator it can be slain when its HP is reduced to 0."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Vampire Spawn*",
     "variant_label": null,
     "page": 76,

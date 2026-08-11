@@ -1,4 +1,5 @@
-# fetched source documents — never committed, fetched by script
+# source documents — never committed; provided manually, verified against
+# sources/manifest.toml
 sources/odt/
 
 # build output — attached to releases, not committed

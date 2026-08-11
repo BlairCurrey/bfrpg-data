@@ -27,26 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 gore/1 bite or 1 weapon",
+      "raw": "1 gore, 1 bite or 1 weapon",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6 or by weapon + 2",
+      "raw": "1d6 gore, 1d6 bite, 1d6+2 or by weapon +2",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "or by weapon + 2"
+          "label": "gore, 1d6 bite, 1d6+2 or by weapon +2"
         }
       ],
       "note": null
@@ -111,12 +104,12 @@
     }
   },
   "description": [
-    "Minotaurs are huge bull-headed humanoid monsters. A minotaur stands more than 7 feet tall and weighs about 700 pounds. Most minotaurs are very aggressive, and fly into a murderous rage if provoked or hungry. Although minotaurs are not especially intelligent, they possess innate cunning and logical ability. They never become lost, and can track enemies with 85% accuracy. They gain +2 to damage when using melee weapons due to their great Strength. Minotaurs often wear toughened hides for armor."
+    "Minotaurs are huge bull-headed humanoid monsters, standing more than 7 feet tall and weighing nearly 500 pounds. Most minotaurs are very aggressive, and fly into a murderous rage if provoked or hungry. Although minotaurs are not especially intelligent, they possess innate cunning and logical ability. They never become lost (even in mazes), and can track enemies with 85% accuracy. They gain +2 to damage when using melee weapons due to their great Strength. Minotaurs often wear toughened hides for armor."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Minotaur",
     "variant_label": null,
     "page": 106,

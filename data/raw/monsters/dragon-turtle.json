@@ -16,7 +16,7 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "30**",
+      "raw": "30** (AB +15)",
       "value": 30,
       "modifier": null,
       "hit_points": null,
@@ -24,45 +24,22 @@
       "range": null,
       "special_ability_stars": 2,
       "attack_bonus": null,
-      "note": null
+      "note": "(AB +15)"
     },
     "attacks": {
-      "raw": "2 claws/1 bite or breath",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite or breath"
-        }
-      ],
+      "raw": "2 claws, 1 bite or breath",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d8/2d8/10d6 or 30d8",
+      "raw": "2d8 claw, 10d6 bite or 30d8 breath",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 8
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 10,
-            "sides": 6
-          },
-          "label": "or 30d8"
+          "label": "claw, 10d6 bite or 30d8 breath"
         }
       ],
       "note": null
@@ -105,11 +82,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "H",
-      "types": [
-        "H"
-      ],
-      "note": null
+      "raw": "H (calculated at one-quarter hit dice)",
+      "types": null,
+      "note": "H (calculated at one-quarter hit dice)"
     },
     "xp": {
       "raw": "13,650",
@@ -118,8 +93,7 @@
     }
   },
   "description": [
-    "A dragon turtle's rough, deep green shell is much the same color as the deep water the monster favors, and the silver highlights that line the shell resemble light dancing on open water. The turtle’s legs, tail, and head are a lighter green, flecked with golden highlights. An adult dragon turtle can measure from 100 to 200 feet from snout to tail. They are occasionally mistaken for rocky outcroppings or even small islands.",
-    "Dragon turtles are fierce fighters and generally attack any creature that threatens their territory or looks like a potential meal. Though they are not true dragons, they do advance through the same sort of age categories as the true dragons do; however, each age category changes the dragon turtle's Hit Dice by 5.",
+    "Dragon turtles are so large, up to 200 feet long, that they are occasionally mistaken for rocky outcroppings or even small islands. Though they are not true dragons, they do advance through the same sort of age categories as the true dragons do; however, each age category changes the dragon turtle's Hit Dice by 5.",
     "Due to their massive size, dragon turtles are immune to virtually all poisons."
   ],
   "tables": [
@@ -261,7 +235,7 @@
   ],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Dragon Turtle",
     "variant_label": null,
     "page": 75,

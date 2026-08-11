@@ -5,7 +5,10 @@
   "flags": {
     "special_weapon_required": false
   },
-  "family": null,
+  "family": {
+    "id": "mammoth",
+    "name": "Mammoth (and Mastodon)"
+  },
   "stats": {
     "armor_class": {
       "raw": "18",
@@ -16,47 +19,40 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "15 *(+11)",
-      "value": 15,
+      "raw": "13 (+10)",
+      "value": 13,
       "modifier": null,
       "hit_points": null,
       "hit_points_dice": null,
       "range": null,
-      "special_ability_stars": 1,
-      "attack_bonus": 11,
+      "special_ability_stars": 0,
+      "attack_bonus": 10,
       "note": null
     },
     "attacks": {
-      "raw": "2 tusks or 1 trample",
+      "raw": "– 2 tusks, 1 trunk grab, 2 tramples –",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d6/2d6 or 4d8",
+      "raw": "2d6 tusk,2d4 trunk,2d8 trample",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 6
-          },
-          "label": "or 4d8"
+          "label": "tusk,2d4 trunk,2d8 trample"
         }
       ],
       "note": null
     },
     "movement": {
-      "raw": "40' (15')",
+      "raw": "50' (15')",
       "modes": [
         {
           "type": "walk",
-          "feet": 40.0,
+          "feet": 50.0,
           "encounter_feet": 15.0,
           "note": null
         }
@@ -74,9 +70,9 @@
       "note": null
     },
     "save_as": {
-      "raw": "Fighter: 15",
+      "raw": "Fighter: 13",
       "class_name": "Fighter",
-      "level": 15,
+      "level": 13,
       "as_hit_dice": false,
       "note": null
     },
@@ -91,21 +87,27 @@
       "note": "special"
     },
     "xp": {
-      "raw": "2,975",
-      "value": 2975,
+      "raw": "2,175",
+      "value": 2175,
       "note": null
     }
   },
   "description": [
-    "Mastodons (and mammoths, which can also be represented by the above statistics) are hairy relatives of the elephant found in cold “lost world” areas.",
-    "A mastodon has no treasure as such, but the tusks of a mastodon are worth 2d4 x 100 gp."
+    "Mammoths are huge, shaggy prehistoric relatives of the elephant. Though found in a variety of climates, they are most common in colder territories.",
+    "Like elephants, mammoths have five distinct attack modes (two tusks, a trunk grab, and two tramples with the front feet), but a single individual can apply no more than two of these attacks to any single opponent of small or medium size; large opponents may be targeted by three of these attacks in a round. However, one can attack multiple opponents in its immediate area at the same time.",
+    "A light load for a mammoth is 8,500 pounds; a heavy load, up to 17,000 pounds.",
+    "A mammoth has no treasure as such, but its tusks are worth 2d6 x 100 gp.",
+    "Mastodons are a related species found in more temperate climates. These prehistoric relatives of the elephant are intelligent and able to communicate with each other in a rudimentary way. They are more aggressive than the common elephant and will attack any creature they see as a threat.",
+    "They have the same basic attack modes as mammoths, with the same limitations as given above.",
+    "A light load for a mastodon is 8,000 pounds; a heavy load, up to 16,000 pounds.",
+    "A mastodon has no treasure as such, but its tusks are worth 1d10 x 100 gp."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Mastodon",
-    "variant_label": null,
+    "book_release": 142,
+    "heading": "Mammoth (and Mastodon)",
+    "variant_label": "Mastodon",
     "page": 104,
     "page_valid_for_release": 107,
     "index_names": [

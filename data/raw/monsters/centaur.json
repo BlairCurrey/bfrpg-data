@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 hooves/1 weapon",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "hooves"
-        },
-        {
-          "count": 1,
-          "label": "weapon"
-        }
-      ],
+      "raw": "2 hooves, 1 weapon",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6/1d6 or by weapon",
+      "raw": "1d6 hoof, 1d6 or by weapon",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "or by weapon"
+          "label": "hoof, 1d6 or by weapon"
         }
       ],
       "note": null
@@ -121,13 +98,13 @@
     }
   },
   "description": [
-    "Centaurs appear to be half man, half horse, having the torso, arms and head of a man in the position a horse's head would otherwise occupy. A centaur is as big as a heavy horse, but much taller and slightly heavier; average males are about 7 feet tall and weigh about 2,100 pounds, and females are just a bit smaller. Centaurs may charge with a spear or lance just as a man on horseback, with the same bonuses. They typically wear leather armor when prepared for combat.",
-    "Centaurs are generally haughty and aloof, but very honorable. Most would rather die than allow humans, demi-humans, or humanoids to ride on their backs."
+    "Centaurs appear to be half man, half horse, having the torso, arms and head of a man in the position a horse's head would otherwise occupy. The horse part of a centaur is as large and powerful as a warhorse; males average 7 feet in height and weigh about a ton (2,000 pounds), while females are just a bit shorter and very close to the same weight. Centaurs may charge with a spear or lance just as a man on horseback, with the same bonuses. They typically wear leather armor when prepared for combat.",
+    "Centaurs are generally haughty and aloof, but very honorable. Most would rather die than allow any sort of humanoid to ride on their backs."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Centaur",
     "variant_label": null,
     "page": 64,

@@ -8,12 +8,12 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "13 (see below)",
+      "raw": "13 (special, see below)",
       "value": 13,
       "range": null,
       "unarmored": null,
       "hit_only_by": null,
-      "note": "(see below)"
+      "note": "(special, see below)"
     },
     "hit_dice": {
       "raw": "1",
@@ -103,7 +103,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Skeleton",
     "variant_label": null,
     "page": 116,

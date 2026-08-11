@@ -37,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "6d6",
+      "raw": "6d6 bite",
       "parsed": [
         {
           "dice": {
             "n": 6,
             "sides": 6
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -72,9 +72,9 @@
       "note": null
     },
     "save_as": {
-      "raw": "Fighter: 9",
+      "raw": "Fighter: 18",
       "class_name": "Fighter",
-      "level": 9,
+      "level": 18,
       "as_hit_dice": false,
       "note": null
     },
@@ -95,13 +95,14 @@
     }
   },
   "description": [
-    "The tyrannosaurus rex is a bipedal carnivorous dinosaur. Despite its enormous size and 6-ton weight, a tyrannosaurus is a swift runner. Its head is nearly 6 feet long, and its teeth are from 3 to 6 inches in length. It is slightly more than 30 feet long from nose to tail. A tyrannosaurus pursues and eats just about anything it sees. Its tactics are simple – charge in and bite.",
+    "The tyrannosaurus rex is a bipedal carnivorous dinosaur with a massive skull balanced by a long, heavy tail. Relative to its large and powerful hind limbs, its forelimbs are short but unusually powerful for their size, with two clawed digits. Despite this, they are not used to attack, as the tyrannosaur's powerful bite is its preferred weapon.",
+    "Individuals can grow to lengths of over 40 feet and can weigh up to 20,000 pounds, though most are a bit smaller than this, averaging around 35 feet in length and 17,000 pounds in weight.",
     "The statistics above can also be used to represent other large bipedal carnosaurs, such as the allosaurus."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Dinosaur, Tyrannosaurus Rex",
     "variant_label": null,
     "page": 67,

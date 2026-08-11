@@ -37,15 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4 + 1d4/round blood drain",
+      "raw": "1d4 bite, 1d4/round blood drain",
       "parsed": [
         {
           "dice": {
             "n": 1,
-            "sides": 4,
-            "mod": 1
+            "sides": 4
           },
-          "label": "d4"
+          "label": "bite, 1d4"
         },
         {
           "dice": null,
@@ -114,13 +113,14 @@
     }
   },
   "description": [
-    "A stirge’s coloration ranges from rust-red to reddish-brown, with a dirty yellow underside. The proboscis is pink at the tip, fading to gray at its base. A stirge’s body is about 1 foot long, with a wingspan of about 2 feet. It weighs about 1 pound.",
-    "If a stirge hits a creature, it attaches and drains blood equal to 1d4 damage per round (on its Initiative). The creature can only be removed by killing it; any attack on the creature receives an attack bonus of +2, but any attack that misses hits the victim instead."
+    "Stirges are weird winged creatures that some say may have invaded from some other plane of existence. They are relatively small, just about 1 foot long with a wingspan of about 2 feet and an average weight of 1 pound. They vaguely resemble hairless bats with a rubbery tubular proboscis and no back legs (so that their body simply comes to a blunt point at the rear).",
+    "If a stirge hits a living creature, it grabs on with hooked claws on its wing joints and quickly embeds its proboscis in the victim's body. The proboscis has rows of tiny serrated teeth on the inside, and literally turns itself inside out as it carves a way into the victim's body. This causes 1d4 points of damage, and the stirge then proceeds to suck the victim's blood, inflicting an additional 1d4 points of damage each round.",
+    "Once attached, the creature can only be removed by killing it. The victim cannot use weapons larger than a dagger or hand axe to attack the creature, and cannot attack it at all if attacked from behind. Others may attack the creature with a bonus of +2 on the die roll, but any attack that misses hits the victim instead."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Stirge",
     "variant_label": null,
     "page": 120,

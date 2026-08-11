@@ -12,7 +12,7 @@
     },
     "name": {
       "type": "string",
-      "description": "Display name as printed, inverted form included ('Ape, Carnivorous'). Composed from heading + variant label for multi-variant entries ('Wolf, Dire'). Excludes the special-weapon asterisk, which is parsed into flags.special_weapon_required."
+      "description": "Display name as printed, inverted form included ('Ape, Carnivorous'). Composed from heading + variant label for multi-variant entries ('Wolf, Dire'). Excludes special-weapon markers (Field Guide name asterisks), which are parsed into flags.special_weapon_required."
     },
     "sort_name": {
       "type": "string",
@@ -23,7 +23,7 @@
       "properties": {
         "special_weapon_required": {
           "type": "boolean",
-          "description": "True when the printed name carries an asterisk: the monster can only be hit by special (silver or magical) weapons.",
+          "description": "True when the monster can only be hit by special (silver or magical) weapons — printed as a name asterisk in the Field Guides and as (s)/(m) on Armor Class in the 4th Edition core.",
           "default": false
         }
       },
@@ -55,7 +55,7 @@
             },
             "hit_only_by": {
               "enum": ["silver_or_magic", "magic", null],
-              "description": "† printed after AC = silver_or_magic; ‡ = magic."
+              "description": "Special-weapon notation on AC: † or (s) = silver_or_magic; ‡ or (m) = magic."
             },
             "note": { "type": ["string", "null"] }
           },
@@ -246,7 +246,6 @@
         "attacks",
         "damage",
         "movement",
-        "no_appearing",
         "save_as",
         "morale",
         "xp"

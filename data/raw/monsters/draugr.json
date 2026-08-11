@@ -63,10 +63,10 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1",
+      "raw": "1, Lair 1",
       "dungeon": 1,
       "wild": null,
-      "lair": null,
+      "lair": 1,
       "note": null
     },
     "save_as": {
@@ -97,13 +97,13 @@
   },
   "description": [
     "A Draugr is the undead remains of an ancient king, generally found only in its ancient crypt. It appears as a skeleton wearing antique plate mail. A draugr usually wields a two-handed sword in combat. It can see invisible opponents.",
-    "Once per turn, a draugr can breathe a cone of ice out to 10 feet in front of it. Anyone caught in this cloud of frozen mist must save vs. Spells or be stunned (-2 to AC, in addition to losing any Dexterity and shield bonuses) and unable to act for one round. Spellcasters in the midst of casting a spell who fail their save lose the spell they were attempting to cast.",
+    "Once per turn, a draugr can breathe a cone of ice out to 10 feet in front of it. Anyone caught in this cloud of frozen mist must save vs. Spells or be stunned (-2 to AC, in addition to losing any Dexterity and shield bonuses) and unable to act for one round. Spellcasters who fail their save are unable to cast any spell for the remainder of the round.",
     "As with all undead, a draugr can be Turned by a Cleric (as a vampire), and is immune to sleep, charm or hold spells."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Draugr",
     "variant_label": null,
     "page": 28,

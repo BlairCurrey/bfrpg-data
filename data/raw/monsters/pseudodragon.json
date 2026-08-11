@@ -32,7 +32,7 @@
       "note": null
     },
     "damage": {
-      "raw": "1 HP or 1d3 + poison (sleep)",
+      "raw": "1 bite, 1d3 sting + poison (sleep)",
       "parsed": null,
       "note": null
     },
@@ -98,7 +98,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Pseudodragon",
     "variant_label": null,
     "page": 59,

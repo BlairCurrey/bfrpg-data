@@ -84,10 +84,8 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "U",
-      "types": [
-        "U"
-      ],
+      "raw": "None",
+      "types": [],
       "note": null
     },
     "xp": {
@@ -103,7 +101,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Will-o’-Wisp",
     "variant_label": null,
     "page": 77,

@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws / 1 bite",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/1d8",
+      "raw": "1d4 claw, 1d8 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
+          "label": "claw, 1d8 bite"
         }
       ],
       "note": null
@@ -114,9 +91,12 @@
       "note": "10 (8)"
     },
     "treasure_type": {
-      "raw": "B, D in lair",
-      "types": null,
-      "note": "B, D in lair"
+      "raw": "B, D",
+      "types": [
+        "B",
+        "D"
+      ],
+      "note": null
     },
     "xp": {
       "raw": "280",
@@ -131,7 +111,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Skragg",
     "variant_label": null,
     "page": 69,

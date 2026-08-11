@@ -3,9 +3,12 @@
   "name": "Ochre Jelly",
   "sort_name": "ochre jelly",
   "flags": {
-    "special_weapon_required": true
+    "special_weapon_required": false
   },
-  "family": null,
+  "family": {
+    "id": "jelly",
+    "name": "Jelly"
+  },
   "stats": {
     "armor_class": {
       "raw": "12 (only hit by fire or cold)",
@@ -92,14 +95,15 @@
     }
   },
   "description": [
-    "Ochre jellies are ochre-colored amorphous monsters, similar to the gray ooze in appearance. An ochre jelly can grow to a diameter of up to 10 feet and a thickness of about 6 inches. A typical specimen weighs about 700 pounds.",
-    "Ochre jellies can only be hit (damaged) by fire or cold. Attacks with weapons or electricity/lightning cause the creature to divide into 1d4+1 smaller jellies of 2 hit dice apiece. If divided, the resulting smaller jellies do 1d6 damage with each hit."
+    "Jellies are strange creatures made of amorphous protoplasm. They are similar to tiny single-celled creatures such as a few wizards may have studied using magic, but far larger. Jellies are always completely non-intelligent, and are thus immune to sleep or charm magic as well as any form or mind reading or telepathy. Generally they also do not check morale, but simply move toward any potential meal and attack automatically.",
+    "Ochre jellies are yellowish-brown amorphous monsters. Average individuals will be up to 10 feet in diameter, about 6 inches thick (high), and weigh up to 2,500 pounds.",
+    "Ochre jellies can only be hit (damaged) by fire or cold. Attacks with weapons or electricity/lightning cause the creature to divide into 1d4+1 smaller jellies of 2 hit dice apiece. If divided, the resulting smaller jellies do 1d6 points of damage with each hit. Other attack forms simply have no effect on the monster."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Ochre Jelly*",
+    "book_release": 142,
+    "heading": "Jelly, Ochre",
     "variant_label": null,
     "page": 107,
     "page_valid_for_release": 107,

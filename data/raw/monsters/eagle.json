@@ -1,0 +1,99 @@
+{
+  "id": "eagle",
+  "name": "Eagle",
+  "sort_name": "eagle",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 talons, 1 beak",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 talon, 1d4 beak",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "talon, 1d4 beak"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10’ Fly 160’ (10’)",
+      "modes": null,
+      "note": "10’ Fly 160’ (10’)"
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "Eagles are large birds with wingspans 6½ to 7½ feet in width. They stand about 2½ to 3 feet tall and weigh about 13 lbs. These birds have heavy talons and large beaks with a sharp hooked end. Eagles are known to carry prey up to 15 lbs. An eagle will also kill and start to eat animals that are 5 times the eagle's size, up to 80 lbs. Fish-eating eagles are usually the largest varieties, while other types hunt small animals such as rodents or snakes. Coloring is dependent on the species of eagle, and should be chosen by the GM; various brown, gray, black, or white markings are most common, though solid darker colors are sometimes seen. The beaks may range from bright yellowish orange to black. Eagles will dive at a prey and attack with both sets of talons, then attack with the beak."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Eagle",
+    "variant_label": null,
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

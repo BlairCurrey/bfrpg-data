@@ -1,0 +1,99 @@
+{
+  "id": "owl",
+  "name": "Owl",
+  "sort_name": "owl",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1",
+      "value": 1,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 talons, 1 beak",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 talon, 1d4 beak",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "talon, 1d4 beak"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "10’ Fly 160’ (10’)",
+      "modes": null,
+      "note": "10’ Fly 160’ (10’)"
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1d4",
+      "dungeon": 1,
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25",
+      "value": 25,
+      "note": null
+    }
+  },
+  "description": [
+    "Owls are birds of prey with large eyes and the ability to fly without making a sound. They are nocturnal, and have superior Darkvision of 120' range. An owl will stand about 6 to 18 inches tall with a wingspan of 20 inches. An owl’s vision is very sharp and comparable to that of a falcon. It can also hear very well, even to the point that a rodent creeping through grass will draw attention. The owl will fly over a field and listen and watch for movement and then dive for a kill with its talons."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Owl",
+    "variant_label": null,
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

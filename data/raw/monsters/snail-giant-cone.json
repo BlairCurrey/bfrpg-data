@@ -101,12 +101,12 @@
     }
   },
   "description": [
-    "A Giant Cone Snail is extremely well-camouflaged and highly toxic. It has a natural long and narrow hypodermic tube (a modified tooth) to inject poison, and can launch it up to 20 feet. Stricken victims must save vs. Poison or be paralyzed for 2d6 hours. It swallows prey whole once succumbed. Each snail has but a single tooth to launch, and if this attack is not successful, the creature will retreat inside its shell. This gives it a bonus of +6 to its AC. The snail will then simply wait for any enemy combatants to give up and leave. A giant cone snail generally will not attack groups of creatures which outnumber it, but may lay in wait for a single opponent to become isolated and thus vulnerable."
+    "A Giant Cone Snail is 4 to 6 feet high, and is extremely well-camouflaged and highly toxic. It has a natural long and narrow hypodermic tube (a modified tooth) to inject poison, and can launch it up to 20 feet. Stricken victims must save vs. Poison or be paralyzed for 2d6 hours. It swallows prey whole once succumbed. Each snail has but a single tooth to launch, and if this attack is not successful, the creature will retreat inside its shell. This gives it a bonus of +6 to its AC. The snail will then simply wait for any enemy combatants to give up and leave. A giant cone snail generally will not attack groups of creatures which outnumber it, but may lay in wait for a single opponent to become isolated and thus vulnerable."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Snail, Giant Cone",
     "variant_label": null,
     "page": 69,

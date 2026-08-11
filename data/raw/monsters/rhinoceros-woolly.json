@@ -35,14 +35,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d8 or 2d12",
+      "raw": "2d8 butt, 2d12 trample",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": "or 2d12"
+          "label": "butt, 2d12 trample"
         }
       ],
       "note": null
@@ -93,14 +93,13 @@
     }
   },
   "description": [
-    "The rhinoceros is infamous for its bad temper and willingness to charge intruders.",
-    "The statistics presented here are based on the African black rhino, which is 6 to 14 feet long, 3 to 6 feet high at the shoulder, and weighs up to 6,000 pounds. These statistics can describe any herbivore of similar size and similar natural weapons (antlers, horns, tusks, or the like).",
-    "The woolly rhinoceros is a prehistoric beast with long fur, found in primitive “lost world” areas in colder territories. They behave much as the black rhino does."
+    "A rhinoceros (or \"rhino\") is a member of any of several species (including numerous supposedly extinct species) of odd-toed hooved mammals. They are found primarily in tropical and temperate grasslands.",
+    "The woolly rhinoceros is a prehistoric beast with long fur, found in primitive \"lost world\" areas in colder territories. They behave much as the black rhino does."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Rhinoceros",
     "variant_label": "Woolly",
     "page": 111,

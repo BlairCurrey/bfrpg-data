@@ -106,14 +106,14 @@
     }
   },
   "description": [
-    "Nixies are small water fairies. As far as anyone knows, all nixies are female. Most nixies are slim and comely, with lightly scaled, pale green skin and dark green hair. They often twine shells and pearl strings in their hair and dress in wraps woven from colorful seaweed. Nixies prefer not to leave their lakes. A nixie stands about 4 feet tall and weighs about 45 pounds.",
+    "Nixies are small water fairies, just 4 feet tall and about 40 pounds at most. As far as anyone knows, all nixies are female. Most nixies are slim and comely, with lightly scaled, pale green skin and dark green hair. They often twine shells and pearl strings in their hair and dress in wraps woven from colorful seaweed.",
     "Ten or more nixies can work together to cast a powerful charm (similar to charm person). The charm lasts one year (unless dispelled). A save vs. Spells is allowed to resist. Each nixie can cast water breathing once per day, with a duration of one day. Finally, a group of nixies will often have a school of giant bass living nearby who can be called to their aid (see Fish, Giant Bass for details).",
-    "Nixies are fey creatures, and thus unpredictable. However, they are rarely malicious, attacking only when they feel threatened."
+    "Nixies are fey creatures, and thus unpredictable. However, they are rarely malicious, attacking only when they feel threatened. They do not like leaving their safe, comfortable river or lake and will do so only in the most dire need."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Nixie",
     "variant_label": null,
     "page": 107,

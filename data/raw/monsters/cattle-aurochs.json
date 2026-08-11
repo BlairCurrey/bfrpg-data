@@ -1,0 +1,112 @@
+{
+  "id": "cattle-aurochs",
+  "name": "Cattle, Aurochs",
+  "sort_name": "cattle aurochs",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "cattle-including-aurochs-and-bison",
+    "name": "Cattle (including Aurochs and Bison)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "16",
+      "value": 16,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "– 1 horn/head butt or 1 trample –",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 butt2d4 trample",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "butt2d4 trample"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "– 50’ (10') –",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 10.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": "– 50’ () –"
+    },
+    "no_appearing": {
+      "raw": "Wild 10d12",
+      "dungeon": null,
+      "wild": {
+        "n": 10,
+        "sides": 12
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "7 (9)",
+      "value": 7,
+      "note": "7 (9)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "145",
+      "value": 145,
+      "note": null
+    }
+  },
+  "description": [
+    "Cattle are large mammals with cloven hooves and horned heads. Cattle are raised mostly for their meat (beef), leather, and milk. Cattle eat grass and are fairly gentle unless spooked, in which case they will stampede (run in a group). Anyone caught in the path of the stampede will suffer at least one trampling attack, as determined by the GM. Male cattle are called bulls, females are cows, and young are calves (calf is singular). If attacked, cattle will charge, generally using their horns to attack. Bulls are larger (+1 hit die), less easily frightened (use the second listed morale figure), and are quite aggressive in defense of the herd. A bull will likely attack if he sees quick movements from creatures he might be able to reach with a charge. Meanwhile, if unable to flee cows will usually assume a roughly circular formation with their heads outward, while calves will be kept in the center, though if the opponents are small enough they may instead charge en masse, trampling all creatures in their path.",
+    "A typical small farm with cattle will have a bull, 5d4 cows, and 2d10 calves (but not more than the number of cows).",
+    "Aurochs are wild cattle; they are shaggy and rough-looking. Bison are the largest species of wild bovines. All types of bovines tend to behave in the same general way, as described above.",
+    "An ox is typically a castrated bull used as a draft animal; females may be used, rarely, but males are preferred due to their greater size and strength. Oxen are usually paired as a team to pull a fully-loaded wagon (or the equivalent of 3,000 lb). Oxen require less food and water, being able to eat rough grass better than draft horses, which makes them valuable to merchants with large caravans going over semi-arid prairie."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Cattle (including Aurochs and Bison)",
+    "variant_label": "Aurochs",
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

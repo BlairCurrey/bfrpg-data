@@ -16,18 +16,15 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "1d4hp*",
-      "value": null,
+      "raw": "½* (1d4 hit points)",
+      "value": 0.5,
       "modifier": null,
       "hit_points": null,
-      "hit_points_dice": {
-        "n": 1,
-        "sides": 4
-      },
+      "hit_points_dice": null,
       "range": null,
       "special_ability_stars": 1,
       "attack_bonus": null,
-      "note": null
+      "note": "(1d4 hit points)"
     },
     "attacks": {
       "raw": "1 sting",
@@ -40,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4 + poison",
+      "raw": "1d4 + poison sting",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": "+ poison"
+          "label": "+ poison sting"
         }
       ],
       "note": null
@@ -94,9 +91,9 @@
       "note": null
     },
     "morale": {
-      "raw": "9",
+      "raw": "9 (12 if queen is threatened)",
       "value": 9,
-      "note": null
+      "note": "9 (12 if queen is threatened)"
     },
     "treasure_type": {
       "raw": "Special",
@@ -110,12 +107,14 @@
     }
   },
   "description": [
-    "Although many times larger, growing to a length of about a foot, giant bees behave generally the same as their smaller cousins. Giant bees are usually not aggressive except when defending themselves or their hive. Those stung by a giant bee must save vs. Poison or die. A giant bee that successfully stings another creature pulls away, leaving its stinger in the creature. The bee then dies."
+    "Giant bees live in hives, generally in underground areas. In each such hive will be a queen who has 2 hit dice and inflicts only a bite doing 1d8 points of damage. She is immobile, and if she is threatened all bees in the hive will fight without checking morale. The queen is worth 75 XP if defeated.",
+    "Those stung by a giant bee must save vs. Poison or die. A giant bee that successfully stings another creature pulls away, leaving its stinger in the creature; the bee then dies.",
+    "Each giant bee hive will contain honeycomb filled with honey, which is entirely safe to eat and is worth 10 GP per gallon if carefully removed. Generally 2d10+10 gallons of honey will be present in any given hive. There is also a 15% chance that one of the cells in the honeycomb will contain special honey which acts as 1d6+1 Potions of Healing if consumed. This honey can be discovered by chance, or through the use of detect magic."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Bee, Giant",
     "variant_label": null,
     "page": 59,

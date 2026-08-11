@@ -30,19 +30,23 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 to 3 plus blood drain",
+      "raw": "1 to 3 canes, each + blood drain",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6",
+      "raw": "1d6 cane, 1d6/round blood drain",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
+          "label": "cane, 1d6"
+        },
+        {
+          "dice": null,
+          "label": "round blood drain"
         }
       ],
       "note": null
@@ -87,20 +91,20 @@
       "note": null
     },
     "xp": {
-      "raw": "100 - 280",
+      "raw": "100 – 280",
       "value": 100,
-      "note": "- 280"
+      "note": "– 280"
     }
   },
   "description": [
     "Blood roses appear to be normal rose bushes, but are actually animated plants, dimly aware of their surroundings. These plants are always in bloom, bearing beautiful flowers that are normally white (or rarely, yellow) in color.",
-    "The fragrance of the flowers is detectable up to 30' from the plant in ideal conditions. Blood roses can move about slowly, and will try to find locations sheltered from the wind in order to achieve those ideal conditions. Living creatures who smell the fragrance must save vs. Poison or become befuddled, dropping anything carried and approaching the plant. Each round such a creature or character is within the affected area, this save must be made. Befuddled characters will not resist the plant-creature's attacks; if affected creatures are removed from the area, the effect of the fragrance will expire 2d4 rounds later. Undead monsters, constructs, etc. are not affected.",
-    "Each blood rose plant will have 1, 2 or 3 whiplike canes studded with thorns with which it can attack. When a cane hits, it wraps around the victim and begins to drain blood, doing 1d6 points of damage per round. A blood rose which has recently (within one day) “eaten” this way will have flowers ranging from pink to deep wine red in color, which will fade slowly back to white or yellow as the plant digests the blood it has consumed."
+    "The fragrance of the flowers is detectable up to 30' from the plant in ideal conditions. Blood roses can move about slowly, and will try to find locations sheltered from the wind in order to achieve those ideal conditions. Living creatures who smell the fragrance must save vs. Poison or become befuddled; such a victim will drop anything carried and try to approach the plant. Each round an unaffected living creature can smell the fragrance it must make this save. Befuddled creatures will not resist the attacks of the blood rose; if affected creatures are removed from the area, the effect of the fragrance will expire 2d4 rounds later. Undead monsters, constructs, etc. are not affected.",
+    "Each blood rose plant will have 1, 2 or 3 whiplike canes studded with thorns with which it can attack. When a cane hits, it wraps around the victim and begins to drain blood, doing 1d6 points of damage per round. A blood rose which has recently (within one day) \"eaten\" in this way will have flowers ranging from pink to deep wine red in color, which will fade slowly back to white or yellow as the plant digests the blood it has consumed."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Blood Rose",
     "variant_label": null,
     "page": 61,

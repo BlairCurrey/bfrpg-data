@@ -1,0 +1,125 @@
+{
+  "id": "strangle-vine",
+  "name": "Strangle Vine",
+  "sort_name": "strangle vine",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "6",
+      "value": 6,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 entangle",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "entangle"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + 1d8/round entangle",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8,
+            "mod": 1
+          },
+          "label": "d8"
+        },
+        {
+          "dice": null,
+          "label": "round entangle"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "5'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 5.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4+1",
+      "dungeon": {
+        "n": 1,
+        "sides": 4,
+        "mod": 1
+      },
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 6",
+      "class_name": "Fighter",
+      "level": 6,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "U",
+      "types": [
+        "U"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "500",
+      "value": 500,
+      "note": null
+    }
+  },
+  "description": [
+    "A strangle vine (sometimes called an assassin vine) is a strange animated plant found in temperate and tropical forests, particularly in areas with poor-quality soil. They fertilize their soil by entangling, constricting, and killing living creatures, then depositing the bodies in loose soil around the plant's base.",
+    "Because it can lie very still indeed, a strangle vine surprises on a roll of 1-4 on 1d6. A successful hit inflicts 1d8 points of damage, and the victim becomes entangled, suffering an additional 1d8 points of damage thereafter. A victim may attempt to escape by rolling a saving throw vs. Death Ray with Strength bonus added; this is a full action, so the victim may not attempt this and also perform an attack. The plant will continue to crush its victim until one or the other is dead or the victim manages to escape.",
+    "Strangle vines are actually mobile, able to uproot themselves and move slowly from place to place; one generally only does so to seek new hunting grounds. They have no visual organs but can sense foes within 30 feet by sound and vibration.",
+    "Each plant consists of a single long vine of up to 20 feet in length, with many smaller vines 5 feet or so in length packed closely, two vines per foot or thereabouts. The smaller vines are covered in leaves, and in the fall they bear clusters of reddish-purple berries which are tough and bitter but not poisonous.",
+    "There is a similar plant found in underground environments which has leaves the color of iron with pale shiny metallic veins. They grow near geothermal vents or springs, and the rotting flesh that surrounds them often supports mushrooms of various sizes and types. This fungal growth conceals the strangle vine, allowing it to surprise on 1-5 on 1d6 as does the above-ground variety of the plant."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Strangle Vine",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Assassin Vine"
+    ],
+    "duplicated_in": []
+  }
+}

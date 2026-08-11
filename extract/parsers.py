@@ -45,12 +45,18 @@ def parse_armor_class(raw: str) -> dict:
         "note": None,
     }
     s = raw.strip()
+    # two printed notations across editions: 3rd Edition daggers († silver or
+    # magic, ‡ magic only) and 4th Edition letters ('15 (s)', '20 (m)')
     dagger = None
     if "‡" in s:
         dagger = "magic"
     elif "†" in s:
         dagger = "silver_or_magic"
     s_clean = s.replace("‡", " ").replace("†", " ")
+    m = re.search(r"\(\s*([sm])\s*\)", s_clean)
+    if m:
+        dagger = "magic" if m.group(1) == "m" else "silver_or_magic"
+        s_clean = (s_clean[: m.start()] + s_clean[m.end() :]).strip()
     m = re.match(r"^\s*(\d+)\s*(?:to|-|–)\s*(\d+)\s*(.*)$", s_clean)
     if m:
         out["range"] = {"min": int(m.group(1)), "max": int(m.group(2))}

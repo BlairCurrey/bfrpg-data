@@ -1,0 +1,123 @@
+{
+  "id": "blink-dog-flicker-beast",
+  "name": "Blink Dog (Flicker Beast)",
+  "sort_name": "blink dog flicker beast",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "4*",
+      "value": 4,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d6 bite",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 6
+          },
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d6, Wild 1d6, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 6
+      },
+      "wild": {
+        "n": 1,
+        "sides": 6
+      },
+      "lair": {
+        "n": 1,
+        "sides": 6
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 4",
+      "class_name": "Fighter",
+      "level": 4,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "6",
+      "value": 6,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "C",
+      "types": [
+        "C"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "280",
+      "value": 280,
+      "note": null
+    }
+  },
+  "description": [
+    "Blink dogs, also known as flicker beasts, are strange creatures which resemble wolves or hyenas who can teleport up to 120 feet at will. Teleportation is so easy for them that they can sometimes teleport away before being attacked. When one knows of the attacker's action (i.e. can see or possibly hear the attack about to happen) it is allowed a saving throw vs. Death Ray, and on a successful roll it teleports 1d6 x 10 feet in a random direction (but never into solid matter, nor into any dangerous area the creature knows about).",
+    "These creatures are pack hunters, using their teleportation to confuse their prey until they are able to surround it. In this way, some members of the pack will be able to attack from behind, a trick they are so good at that they receive the same benefits as a thief: +4 to hit and double damage if the hit is successful.",
+    "Blink dogs are large canines, typically light brown in color with short bristly hair; some varieties are striped or spotted. They communicate using a language of barks, growls, and yips which is somewhat limited but can convey useful tactical information. They are shy, generally avoiding a fight if possible, but they hate deceivers and will generally attack them on sight."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Blink Dog (Flicker Beast)",
+    "variant_label": null,
+    "page": 61,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Blink Dog"
+    ],
+    "duplicated_in": []
+  }
+}

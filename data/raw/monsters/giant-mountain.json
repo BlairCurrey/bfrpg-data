@@ -1,0 +1,122 @@
+{
+  "id": "giant-mountain",
+  "name": "Giant, Mountain",
+  "sort_name": "giant mountain",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "15 (13)",
+      "value": 15,
+      "range": null,
+      "unarmored": 13,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "16 (+12)",
+      "value": 16,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 0,
+      "attack_bonus": 12,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 giant weapon or 1 thrown rock",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "7d6 (8d6) giant weapon, 4d6 rock",
+      "parsed": [
+        {
+          "dice": {
+            "n": 7,
+            "sides": 6
+          },
+          "label": "(8d6) giant weapon, 4d6 rock"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40' Unarmored 50' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "unarmored",
+          "feet": 50.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d4, Wild 1d4, Lair 1d4+1",
+      "dungeon": {
+        "n": 1,
+        "sides": 4
+      },
+      "wild": {
+        "n": 1,
+        "sides": 4
+      },
+      "lair": {
+        "n": 1,
+        "sides": 4,
+        "mod": 1
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 16",
+      "class_name": "Fighter",
+      "level": 16,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "10",
+      "value": 10,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "E + 1d12x1,000 gp",
+      "types": null,
+      "note": "E + 1d12x1,000 gp"
+    },
+    "xp": {
+      "raw": "3,250",
+      "value": 3250,
+      "note": null
+    }
+  },
+  "description": [
+    "Mountain giants are the largest of all giants, with adult males averaging 24 feet in height and weighing around 16,000 pounds. Females are slightly smaller, standing 22 feet tall on the average and weighing around 14,000 pounds. They look very much like enormous, thickly built hill giants, and among humans they are often seen as little more than that. This is underselling the mountain giants, however, for though their crafting is primitive they have an intricately detailed social structure.",
+    "Mountain giants live in clans, led by the oldest male and female (or by their oldest offspring if the elders choose to delegate leadership due to advanced age). Each clan rules over and controls a group of 1d6 mountain peaks, generally spanning an area with a 5-6 mile diameter. They prefer peaks connected by high ridges so that they do not have to descend too far when walking their territory. Clan members who are mated establish households within the territory; unmarried members typically live with their parents until they are wed. The \"lair\" encounter figures above are for a single household, but if one household is attacked and the attackers subsequently retreat, upon their return they will usually find much of the rest of the clan waiting for them in ambush.",
+    "They wear armor made of wood held together with heavy rope, and wield giant clubs or staves carved from fully grown trees harvested from the lower reaches of their territory. If they live near storm giants, they may trade for better weapons (the second damage rating given above) but usually cannot afford storm giant armor.",
+    "A mountain giant can throw large stones up to 240' for 4d6 points of damage each."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Giant, Mountain",
+    "variant_label": null,
+    "page": null,
+    "page_valid_for_release": null,
+    "index_names": [],
+    "duplicated_in": []
+  }
+}

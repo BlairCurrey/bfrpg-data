@@ -32,19 +32,18 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6 + 1d6/round",
+      "raw": "1d6 bite + 1d6/round hold",
       "parsed": [
         {
           "dice": {
             "n": 1,
-            "sides": 6,
-            "mod": 1
+            "sides": 6
           },
-          "label": "d6"
+          "label": "bite + 1d6"
         },
         {
           "dice": null,
-          "label": "round"
+          "label": "round hold"
         }
       ],
       "note": null
@@ -96,12 +95,12 @@
   },
   "description": [
     "Giant leeches are slimy, segmented wormlike creatures which live in water. Salt or fresh, clean or stagnant, there are giant leech varieties for all wet environments. However, only a true leech expert can tell the various types apart. An average giant leech will be 4 to 6 feet long.",
-    "Once a giant leech hits in combat, it attaches to the victim and sucks blood, causing an additional 1d6 damage each round until the victim or the leech is dead. There is no way to remove the leech other than to kill it."
+    "Once a giant leech hits in combat, it attaches to the victim and sucks blood, causing an additional 1d6 points of damage each round until the victim or the leech is dead. There is no way to remove the leech other than to kill it."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Leech, Giant",
     "variant_label": null,
     "page": 100,

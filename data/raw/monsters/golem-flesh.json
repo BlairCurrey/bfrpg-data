@@ -11,7 +11,7 @@
   },
   "stats": {
     "armor_class": {
-      "raw": "20 ‡",
+      "raw": "20 (m)",
       "value": 20,
       "range": null,
       "unarmored": null,
@@ -40,21 +40,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d8/2d8",
+      "raw": "2d8 fist",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 8
-          },
-          "label": null
+          "label": "fist"
         }
       ],
       "note": null
@@ -102,18 +95,21 @@
     }
   },
   "description": [
-    "Golems are magically created automatons of great power. Constructing one involves the employment of mighty magic and elemental forces. The animating force for a golem is an elemental spirit. The process of creating the golem binds the spirit to the artificial body and subjects it to the will of the golem’s creator.",
-    "Being mindless, golems generally do nothing without orders from their creators. They follow instructions explicitly and are incapable of any strategy or tactics. A golem’s creator can command it if the golem is within 60 feet and can see and hear its creator. If not actively commanded, a golem usually follows its last instruction to the best of its ability, though if attacked it returns the attack. The creator can give the golem a simple command to govern its actions in his or her absence. The golem’s creator can order the golem to obey the commands of another person (who might in turn place the golem under someone else’s control, and so on), but the golem’s creator can always resume control over his creation by commanding the golem to obey him alone.",
-    "Golems have immunity to most magical and supernatural effects, except when otherwise noted. They can only be hit by magical weapons.",
-    "A flesh golem is a ghoulish collection of stolen humanoid body parts, stitched together into a single composite form. No natural animal willingly tracks a flesh golem. The golem wears whatever clothing its creator desires, usually just a ragged pair of trousers. It has no possessions and no weapons. It stands 8 feet tall and weighs almost 500 pounds. A flesh golem cannot speak, although it can emit a hoarse roar of sorts. It walks and moves with a stiff-jointed gait, as if not in complete control of its body.",
-    "When a flesh golem enters combat, there is a cumulative 1% chance each round that its elemental spirit will break free. Such a golem will go on a rampage, attacking the nearest living creature or smashing some object smaller than itself if no creature is within reach, then moving on to cause more destruction. The golem’s creator, if within 60 feet, can try to regain control by speaking firmly and persuasively to the golem; he or she must make a save vs. Spells to succeed at this, and at least 1 round of time is required for each check. It takes 1 round of inactivity by the golem to reset the golem’s berserk chance to 0%.",
-    "A magical attack that deals cold or fire damage slows a flesh golem (as the slow spell) for 2d6 rounds, with no saving throw. A magical attack that deals electricity damage breaks any slow effect on the golem and heals 1 point of damage for every 3 full points of damage the attack would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, the excess is ignored. For example, a flesh golem hit by a lightning bolt heals 3 points of damage if the attack would have dealt 11 points of damage."
+    "Golems are a kind of construct, a creature created from non-living matter and animated by application of magic. The powers required to animate a golem are prodigious, and involve summoning, capturing, and binding an elemental spirit to the constructed body. This process also binds the golem to the will of its creator.",
+    "They are mindless, and thus immune to magics affecting the mind such as sleep, charm, hold, and any form of mind reading or telepathy. They must be given explicit, detailed instructions verbally, and the controller must be within 60 feet of the golem to do so. If not actively being commanded, a golem will follow the last instructions given to it until the controller returns. If such a golem is attacked, it will fight in its own defense but will usually not pursue the attackers if they flee. The controller can order the golem to follow the commands of another, but can always resume control if desired (i.e. the controller's commands always take precedence).",
+    "Employing a golem in combat is tricky, for once one attacks an opponent there is a cumulative 1% chance each round (so 1% the first round, 2% the second, 3% the third, and so on) that the golem will stop following commands and become berserk. Once this happens the golem will attack any creature in range, choosing targets randomly when there are more than one. If all targets are killed or driven away the golem will move on, looking for more creatures to kill and breaking down any barrier that stands in its way if it is at all possible.",
+    "The berserk chance for a golem that is still under control is reset to 0% only when the golem is inactive, neither attacking nor being attacked, for one full round.",
+    "The creator of the golem (but not any other person who might have been delegated control) may try to calm the golem, speaking firmly to it to convince it to stop. The creator needs to succeed at a saving throw vs. Spells to do this, after spending a round talking to the golem. If this roll fails the golem turns its attention to the creator and pursues them with single-minded hatred.",
+    "If a berserk golem is unable to attack anyone for 5 rounds it resumes its inactive state, and the controller can again give it commands. If it begins to pursue its creator, though, it will never stop no matter how long it takes, and must normally be trapped or destroyed to stop it. It has no special way to find the creator, however, and will become inactive if it loses sight of the creator for a minimum of 1 day. If the golem is successfully calmed, it can be given commands again on the very next round of combat.",
+    "As their bodies are made of non-living matter, golems can only be hit by magical weapons. Conversely, they are less resistant to various effects due to the fact that they are not living creatures; in general, golems save as if they were Fighters of ½ their hit dice in levels. For example, a Bone Golem has 8 hit dice, but saves as a Fighter of 4th level.",
+    "Flesh golems are horrible creations made of body parts from deceased humanoids (including all character races as well as humanoid monsters), crudely stitched together and animated by magic. A flesh golem is 8 feet tall and weighs about 450 pounds.",
+    "A magical attack that deals cold or fire damage slows a flesh golem (as the reverse of the haste spell) for 2d6 rounds, with no saving throw. Attacks using lightning or electricity heal 1 point of damage per every 3 points the attack would normally inflict, rounded down; further, such an attack breaks any ongoing slow effect on the golem. As usual, healing will not increase the monster above its normal hit points. For example, a flesh golem hit by a lightning bolt which should deal 14 points of damage instead receives up to 4 points of healing."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Golem, Flesh*",
+    "book_release": 142,
+    "heading": "Golem, Flesh",
     "variant_label": null,
     "page": 92,
     "page_valid_for_release": 107,

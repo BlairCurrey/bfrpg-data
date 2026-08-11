@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/2d6",
+      "raw": "1d4 claw, 2d6 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 6
-          },
-          "label": null
+          "label": "claw, 2d6 bite"
         }
       ],
       "note": null
@@ -116,12 +93,12 @@
     }
   },
   "description": [
-    "Giant tuataras are large, being 10' to 12' long, and heavily built. They are predators with a powerful shearing bite. Giant tuataras are more resistant to cold than most lizards, and are thus sometimes found hunting deep underground. They are also known to hibernate in cold weather."
+    "Giant tuataras are large, being 10 to 12 feet long, and heavily built. They are predators with a powerful shearing bite. Giant tuataras are more resistant to cold than most lizards, and are thus sometimes found hunting deep underground. They are also known to hibernate in cold weather. Sages argue as to whether or not they are actually members of the lizard family, but the giant tuatara does not care about such things."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Lizard, Giant Tuatara",
     "variant_label": null,
     "page": 102,

@@ -92,21 +92,21 @@
       "note": null
     },
     "xp": {
-      "raw": "1* HD 37; 2* HD 100; 3* HD 175;4* HD 280; 5* HD 405 ; 6* HD 555",
+      "raw": "1 HD 37; 2 HD 100; 3 HD 175;4 HD 280; 5 HD 405; 6 HD 555",
       "value": 1,
-      "note": "* HD 37; 2* HD 100; 3* HD 175;4* HD 280; 5* HD 405 ; 6* HD 555"
+      "note": "HD 37; 2 HD 100; 3 HD 175;4 HD 280; 5 HD 405; 6 HD 555"
     }
   },
   "description": [
     "Distant relative of ochre jellies and green slimes, the Red Slime is an oozing mass that appears to be a red pool. One is easily mistaken for an ochre jelly, save for its color. This slimy creature is notorious for remaining still and hiding in holes and under ledges to surprise victims.",
-    "A red slime can extend a pseudopod up to 2 feet per HD. If its attack is successful, the target is ensnared, and the slime will feed off the victim, dealing damage automatically each round. Hit points drained from the victim are added to the red slime's current hit points; every 6 points thus added increases the monster's HD by one, to a maximum of 6 HD. Excess hit points drained after the monster reaches its maximum of 48 are ignored. Note that the damage roll increases as the monster grows in size.",
+    "A red slime can extend a pseudopod up to 2 feet per HD. If its attack is successful, the target is ensnared, and the slime will feed off the victim, dealing damage automatically each round. Hit points drained from the victim are added to the red slime's current hit points; every 8 points thus added increases the monster's HD by one, to a maximum of 6 HD. Excess hit points drained after the monster reaches its maximum of 48 are ignored. Note that the damage roll increases as the monster grows in size.",
     "An ensnared victim may attempt to escape by making an open doors check to break free. A red slime can only feed on living creatures, but can still make normal attacks against other monsters. A successful attack against a red slime may cause it to release a victim; the GM should roll 1d20, and if the die roll is equal to or less than the damage done to the red slime, the ensnared victim will be freed.",
-    "A red slime can also regenerate 1 hp per round, even if apparently slain. Damage from fire or acid will not be regenerated, and so this is the only way to permanently slay a red slime."
+    "A red slime can also regenerate 1 HP per round (up to what it had when encountered by the PCs), even if apparently slain. Damage from fire or acid will not be regenerated, and so this is the only way to permanently slay a red slime."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Red Slime",
     "variant_label": null,
     "page": 61,

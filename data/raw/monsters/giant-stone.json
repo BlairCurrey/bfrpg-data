@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "3d6 or 3d6",
+      "raw": "3d6 stone club or 3d6 rock",
       "parsed": [
         {
           "dice": {
             "n": 3,
             "sides": 6
           },
-          "label": "or 3d6"
+          "label": "stone club or 3d6 rock"
         }
       ],
       "note": null
@@ -91,9 +91,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "E plus 1d8x1000 gp",
+      "raw": "E + 1d8x1,000 gp",
       "types": null,
-      "note": "E plus 1d8x1000 gp"
+      "note": "E + 1d8x1,000 gp"
     },
     "xp": {
       "raw": "1,075",
@@ -102,14 +102,13 @@
     }
   },
   "description": [
-    "Stone giants prefer thick leather garments, dyed in shades of brown and gray to match the stone around them. Adults are about 12 feet tall and weigh about 1,500 pounds. Stone giants can live to be 800 years old.",
-    "A stone giant can throw large stones up to 300' for 3d6 damage.",
-    "Stone giants are reclusive, but they will defend their territory (typically in rocky mountainous terrain) against any who trespass therein."
+    "Stone giants are not the largest of giants, but with an average adult standing 12 feet tall and weighing roughly 1,500 pounds they are still formidable. There is no substantial difference in height between males and females. They usually dress in heavy leather clothing with sections having been boiled to stiffen them; these outfits serve as armor and give them the first AC above. Stone giants are reclusive, but they will defend their territory (typically in rocky mountainous terrain) against any who trespass therein.",
+    "A stone giant can throw large stones up to 300' for 3d6 points of damage. They will fight in groups to defend their territory but use only simple, basic tactics and strategy."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Giant, Stone",
     "variant_label": null,
     "page": 86,

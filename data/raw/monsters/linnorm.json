@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 bite/2 claws or breath",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        },
-        {
-          "count": 2,
-          "label": "claws or breath"
-        }
-      ],
+      "raw": "1 bite, 2 claws, or breath",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d8+poison/1d10/1d10 or breath",
+      "raw": "2d8 bite + poison, 1d10 claw, or breath",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": "+poison"
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 10
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 10
-          },
-          "label": "or breath"
+          "label": "bite + poison, 1d10 claw, or breath"
         }
       ],
       "note": null
@@ -120,7 +97,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Linnorm",
     "variant_label": null,
     "page": 47,

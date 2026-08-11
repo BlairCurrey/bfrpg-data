@@ -1,0 +1,314 @@
+{
+  "id": "dragon-mountain-red-dragon",
+  "name": "Dragon, Mountain (Red Dragon)",
+  "sort_name": "dragon mountain red dragon",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "dragon",
+    "name": "Dragon"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "21",
+      "value": 21,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "10** (+9)",
+      "value": 10,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 2,
+      "attack_bonus": 9,
+      "note": null
+    },
+    "attacks": {
+      "raw": "2 claws, 1 bite or breath, 1 tail",
+      "parsed": null,
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 claw, 4d8 bite or breath, 1d8 tail",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "claw, 4d8 bite or breath, 1d8 tail"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "30' Fly 80' (20')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 30.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
+          "type": "fly",
+          "feet": 80.0,
+          "encounter_feet": 20.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1, Wild 1, Lair 1d4",
+      "dungeon": 1,
+      "wild": 1,
+      "lair": {
+        "n": 1,
+        "sides": 4
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 10 (as Hit Dice)",
+      "class_name": "Fighter",
+      "level": 10,
+      "as_hit_dice": true,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "H",
+      "types": [
+        "H"
+      ],
+      "note": null
+    },
+    "xp": {
+      "raw": "1,480",
+      "value": 1480,
+      "note": null
+    }
+  },
+  "description": [
+    "Dragons are large (sometimes very large) winged reptilian monsters. Unlike wyverns, dragons have four legs as well as two wings; this is how experts distinguish \"true\" dragons from other large reptilian monsters. All dragons are long-lived, and they grow slowly for as long as they live. For this reason, they are described as having seven \"age categories,\" ranging from 3 less to 3 more hit dice than the average. For convenience, a table is provided following the description of each dragon type; this table shows the variation in hit dice, damage from their various attacks, and other features peculiar to dragons.",
+    "If one dragon is encountered, it is equally likely to be a male or female ranging from -2 to +3 hit dice (1d6-3); two are a mated pair ranging from -1 to +2 hit dice (1d4-2). If three or four are encountered, they consist of a mated pair plus one or two young of -3 hit dice in size. If this is the case, the parents receive a Morale of 12 in combat since they are protecting their young.",
+    "In combat dragons use a powerful bite, slashing claws, a long, whiplike tail, and most famously some form of breath weapon. Tactically, dragons prefer to fight while flying, making passes over ground-based enemies to strike or breathe on them. Smarter and older dragons will look for the toughest or most dangerous foe to strike down first, particularly preferring to eliminate magic-users as early in a fight as possible.",
+    "Each dragon can use its breath weapon as many times per day as it has hit dice, except that dragons of the lowest age category do not yet have a breath weapon. The breath may be used no more often than every other round, and the dragon may use its claws and tail in the same round. The tail swipe attack may only be used if there are opponents behind the dragon, while the claws may be used only on those opponents in front of the creature. Due to their serpentine necks, dragons may bite in any direction, even behind them.",
+    "The breath weapon of a dragon does 1d8 points of damage per hit die (so, a 7 hit die dragon does 7d8 points of damage with its breath). Victims may make a save vs. Dragon Breath for half damage. The breath weapon may be projected in any direction around the dragon, even behind, for the same reason that the dragon can bite those behind it.",
+    "There are three shapes (or areas of effect) which a dragon's breath weapon can cover. Each variety has a \"normal\" shape, which that type of dragon can use from the second age category (-2 hit dice) onward. Upon reaching the sixth age category (+2 hit dice), a dragon learns to shape its breath weapon into one of the other shapes (GM's option); at the seventh age category (+3 hit dice), the dragon can produce all three shapes.",
+    "The shapes are:",
+    "Cone Shaped: The breath weapon begins at the dragon's mouth, and is about 2' wide at that point; it extends up to the maximum length (based on the dragon type and age) and is the maximum width at that point (again, as given for the dragon's type and age).",
+    "Line Shaped: The breath weapon is 5' wide (regardless of the given width figure) and extends the given length in a straight line.",
+    "Cloud Shaped: The breath weapon covers an area up to the maximum given width (based on the dragon type and age) in both length and width (that is, any length figure given for the dragon type and age is ignored). A cloud-shaped breath weapon is, at most, 20' deep or high.",
+    "All dragons save for those of the lowest age category are able to speak Dragon. Each type has a given chance of \"talking;\" this is the chance that the dragon will know Common or some other humanoid language. Many who talk choose to learn Elvish. If the first roll for \"talking\" is successful, the GM may roll again, with each additional roll adding another language which the dragon may speak.",
+    "Some dragons learn to cast spells; the odds that a dragon can cast spells are the same as the odds that a dragon will learn to speak to lesser creatures, but each is rolled for separately.",
+    "All dragons crave wealth, hoarding as many coins, gems, items of jewelry, and best of all magic items in their lair as possible. The greater a dragon's hoard, the less it will seek to leave its lair, though of course it must hunt for food from time to time. Dragons rarely trust any other creature to defend their hoard, though some will entice aggressive but unintelligent creatures to live nearby in the hopes that they will kill and eat any thieves who might come nosing around.",
+    "Unlike other monsters, multiple dragons encountered in a lair together do not share treasure; generate a full treasure for each dragon individually. Treasure for dragons is special, as noted on the table on page 164. The odds of monetary treasure increase with the monster's age category, while the chances of gems, jewelry, and magic items are based upon its hit dice.",
+    "Young dragons typically have brightly colored, glossy skin; as a dragon ages, both the color and the sheen slowly become dull.",
+    "Experience Points (XP) given for dragons on the following pages are for non-spell-casting dragons of age category 4. The GM must calculate the XP award for any specific dragon as given on page 49, adding a special ability bonus (i.e. a \"star\") if the dragon casts spells.",
+    "Mountain dragons are red in color, ranging from the brilliant blood red of a hatchling to the dull terracotta color of an ancient individual. These dragons are powerfully built, with heavy-jawed heads and thick muscular bodies, yet their necks are still long enough to give them the legendary flexibility of a true dragon.",
+    "They are cruel monsters, actively seeking to hunt, torment, kill and consume intelligent creatures. They are often said to prefer women and elves, but in truth a mountain dragon will attack almost any creature less powerful than itself.",
+    "They are intelligent and self-assured, but also impatient and overconfident. One will often plan strategies in advance and then choose one at random when facing unknown opponents, without regard to whether or not the strategy is likely to work. The sheer power of a mountain dragon is often the only reason one is still alive.",
+    "Mountain dragons are immune to normal fire, and suffer only half damage from magical fire."
+  ],
+  "tables": [
+    {
+      "title": null,
+      "rows": [
+        [
+          "Mountain Dragon Age Table",
+          "Mountain Dragon Age Table",
+          "Mountain Dragon Age Table",
+          "Mountain Dragon Age Table",
+          "Mountain Dragon Age Table",
+          "Mountain Dragon Age Table",
+          "Mountain Dragon Age Table",
+          "Mountain Dragon Age Table"
+        ],
+        [
+          "Age Category",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        [
+          "Hit Dice",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        [
+          "Attack Bonus",
+          "+7",
+          "+8",
+          "+8",
+          "+9",
+          "+9",
+          "+10",
+          "+11"
+        ],
+        [
+          "Breath Weapon",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)",
+          "Fire (Cone)"
+        ],
+        [
+          "Length",
+          "-",
+          "70'",
+          "80'",
+          "90'",
+          "95'",
+          "100'",
+          "110'"
+        ],
+        [
+          "Width",
+          "-",
+          "30'",
+          "35'",
+          "45'",
+          "50'",
+          "55'",
+          "60'"
+        ],
+        [
+          "Chance/Talking",
+          "0%",
+          "15%",
+          "30%",
+          "50%",
+          "60%",
+          "70%",
+          "85%"
+        ],
+        [
+          "Spells by Level",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Level 1",
+          "-",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "5"
+        ],
+        [
+          "Level 2",
+          "-",
+          "-",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        [
+          "Level 3",
+          "-",
+          "-",
+          "-",
+          "1",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Level 4",
+          "-",
+          "-",
+          "-",
+          "-",
+          "1",
+          "2",
+          "2"
+        ],
+        [
+          "Level 5",
+          "-",
+          "-",
+          "-",
+          "-",
+          "-",
+          "1",
+          "2"
+        ],
+        [
+          "Claw",
+          "1d4",
+          "1d6",
+          "1d8",
+          "1d8",
+          "1d8",
+          "1d10",
+          "1d10"
+        ],
+        [
+          "Bite",
+          "2d6",
+          "3d6",
+          "4d6",
+          "4d8",
+          "5d8",
+          "5d8",
+          "6d8"
+        ],
+        [
+          "Tail",
+          "1d4",
+          "1d6",
+          "1d6",
+          "1d8",
+          "1d8",
+          "1d8",
+          "1d10"
+        ]
+      ]
+    }
+  ],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Dragon, Mountain (Red Dragon)",
+    "variant_label": null,
+    "page": 73,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Dragon, Red"
+    ],
+    "duplicated_in": []
+  }
+}

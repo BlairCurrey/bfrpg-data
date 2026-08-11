@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4 + poison or blindness",
+      "raw": "1d4 + poison bite, blindness spit",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": "+ poison or blindness"
+          "label": "+ poison bite, blindness spit"
         }
       ],
       "note": null
@@ -96,12 +96,12 @@
     }
   },
   "description": [
-    "Spitting cobras average about 7' in length at adulthood. They use their spreading hood to warn other creatures not to bother them, and generally refrain from attacking if possible to allow larger creatures time to retreat. Failure to retreat from the spitting cobra will likely result in the cobra spitting venom; the cobra can project its venom up to 5', and any creature hit must roll a save vs. Poison or be blinded permanently (though the cure blindness spell can be used to heal this injury). If the cobra cannot deter a creature by spitting, it will attack using its bite. In this case, those successfully hit must save vs. Poison or die."
+    "Spitting cobras average about 7' in length at adulthood. They use their spreading hood to warn other creatures not to bother them, and generally refrain from attacking if possible to allow larger creatures time to retreat. Failure to retreat from the spitting cobra will likely result in the cobra spitting venom; the cobra can project its venom up to 5', and any living creature hit must roll a save vs. Poison or be blinded permanently (though the cure blindness spell can heal this injury). If the cobra cannot deter a creature by spitting, it will attack using its bite. In this case, those hit must save vs. Poison or die."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Snake, Spitting Cobra",
     "variant_label": null,
     "page": 118,

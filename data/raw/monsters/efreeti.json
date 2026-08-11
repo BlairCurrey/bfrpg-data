@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "21 ‡",
+      "raw": "21 (m)",
       "value": 21,
       "range": null,
       "unarmored": null,
@@ -27,19 +27,24 @@
       "note": null
     },
     "attacks": {
-      "raw": "1",
-      "parsed": null,
+      "raw": "1 huge weapon or magic",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "huge weapon or magic"
+        }
+      ],
       "note": null
     },
     "damage": {
-      "raw": "2d8 or special",
+      "raw": "2d8 huge weapon or see below",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": "or special"
+          "label": "huge weapon or see below"
         }
       ],
       "note": null
@@ -93,17 +98,17 @@
     }
   },
   "description": [
-    "The efreet (singular efreeti) are humanoid creatures from the Elemental Plane of Fire. An efreeti in its natural form stands about 12 feet tall and weighs about 2,000 pounds. Efreet are malicious by nature. They love to mislead, befuddle, and confuse their foes. They do this for enjoyment as much as for tactical reasons.",
-    "Note that the 12 morale reflects an efreeti's absolute control over its own fear, but does not indicate that the creature will throw its life away easily. Use the “9” figure to determine whether an outmatched efreeti decides to leave a combat.",
-    "Efreet have a number of magical powers, which can be used at will (that is, without needing magic words or gestures): become invisible, with unlimited uses per day; assume gaseous form, as the potion, up to one hour per day; create illusions, as the spell phantasmal force but including sound as well as visual elements, three times per day; create flame, with unlimited uses; and create a wall of fire (as the spell), once per day. Create flame allows the efreet to cause a flame to appear in its hand or otherwise on its person at will; it behaves as desired by the efreet, becoming as large as a torchflame or as small as a candle, and ignites flammable material just as any ordinary flame does. The flame can be thrown as a weapon with a range of up to 60', causing 1d8 points of damage on a successful hit. The efreet can create another flame, and throw it as well if desired, once per round.",
+    "Efreet (singular efreeti) are a race of manlike creatures believed to be from the Elemental Plane of Fire. They are large beings, 11 to 12 feet in height and weighing around 2,000 pounds, though their weight is generally immaterial due to their ability to fly by magical means.",
+    "Note that the 12 morale reflects an efreeti's absolute control over its own fear, but does not indicate that the creature will throw its life away easily. Use the \"9\" figure to determine whether an outmatched efreeti decides to leave a combat.",
+    "Efreet have a number of magical powers, which can be used at will (that is, without needing magic words or gestures): become invisible, with unlimited uses per day; assume gaseous form, as the potion, up to one hour per day; create illusions, as the spell phantasmal force but including sound as well as visual elements, three times per day; create flame, with unlimited uses; and create a wall of fire (as the spell), once per day. Create flame allows the efreet to cause a flame to appear in its hand or otherwise on its person at will; it behaves as desired by the efreet, becoming as large as a torch flame or as small as a candle, and ignites flammable material just as any ordinary flame does. The flame can be thrown as a weapon with a range of up to 60', causing 1d8 points of damage on a successful hit. The efreet can create another flame, and throw it as well if desired, once per round.",
     "Efreet may assume the form of a column of fire at will, with no limit as to the number of times per day this power may be used; an efreeti in flame-form fights as if it were a fire elemental.",
     "Due to their highly magical nature, efreet cannot be harmed by non-magical weapons. They are immune to normal fire, and suffer only half damage from magical fire attacks."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Efreeti*",
+    "book_release": 142,
+    "heading": "Efreeti",
     "variant_label": null,
     "page": 76,
     "page_valid_for_release": 107,

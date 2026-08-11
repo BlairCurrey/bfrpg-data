@@ -1,0 +1,118 @@
+{
+  "id": "antelope-herd-animals",
+  "name": "Antelope (Herd Animals)",
+  "sort_name": "antelope herd animals",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": null,
+  "stats": {
+    "armor_class": {
+      "raw": "13",
+      "value": 13,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "1 to 4",
+      "value": null,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": {
+        "min": 1,
+        "max": 4
+      },
+      "special_ability_stars": 0,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 butt",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "butt"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d4 or 1d6 or 1d8 (see below)",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 4
+          },
+          "label": "or 1d6 or 1d8 (see below)"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "80' (10')",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 80.0,
+          "encounter_feet": 10.0,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "Wild 3d10",
+      "dungeon": null,
+      "wild": {
+        "n": 3,
+        "sides": 10
+      },
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 1 to 4 (as Hit Dice)",
+      "class_name": "Fighter",
+      "level": 1,
+      "as_hit_dice": true,
+      "note": "to 4"
+    },
+    "morale": {
+      "raw": "5 (7)",
+      "value": 5,
+      "note": "5 (7)"
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "25 - 240",
+      "value": 25,
+      "note": "- 240"
+    }
+  },
+  "description": [
+    "The statistics above represent the swifter sorts of wild herd animals, including deer (1 hit die, usually), antelope (2 hit dice), elk (3 hit dice), and moose (4 hit dice). They are skittish and will flee if provoked, but males are more aggressive in the presence of females (use the parenthesized morale in this case).",
+    "Cattle, aurochs, and bison are not included in this category but rather can be found on page 72.",
+    "Generally, 1 hit die herd animals inflict 1d4 points of damage on a hit, 2 and 3 hit die animals inflict 1d6, and 4 hit die animals inflict 1d8. The GM should feel free to vary from these figures as he or she sees fit; there are many types of herd animals in the world, and some are better armed than others."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Antelope (Herd Animals)",
+    "variant_label": null,
+    "page": 56,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Antelope"
+    ],
+    "duplicated_in": []
+  }
+}

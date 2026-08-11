@@ -95,12 +95,12 @@
     }
   },
   "description": [
-    "Narwhals are aquatic mammals resembling large dolphins with a single (or rarely, double) tusk protruding straight forward from the mouth. The tusk is helical in shape, and they are sometimes cut short and sold as “unicorn horns.” However, they have no particular magical value. Narwhals are found in cold northern seas. They are not particularly aggressive."
+    "Narwhals are aquatic mammals resembling large dolphins with a single (or rarely, double) tusk protruding straight forward from the mouth. The tusk is helical in shape, and they are sometimes cut short and sold as \"unicorn horns.\" However, they have no particular magical value. Narwhals are found in cold northern seas. They are not particularly aggressive."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Whale, Narwhal",
     "variant_label": null,
     "page": 126,

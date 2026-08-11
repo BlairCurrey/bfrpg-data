@@ -27,26 +27,19 @@
       "note": "+   (AB +8)"
     },
     "attacks": {
-      "raw": "1 bite / 1 constrict or spells/powers",
+      "raw": "1 bite, 1 constrict, or spells/powers",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d3 + poison/2d4",
+      "raw": "1d3 bite + poison, 2d4 constrict",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 3
           },
-          "label": "+ poison"
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 4
-          },
-          "label": null
+          "label": "bite + poison, 2d4 constrict"
         }
       ],
       "note": null
@@ -70,14 +63,17 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1d2 Wild, Lair 1d6",
-      "dungeon": null,
+      "raw": "1d2, Lair 1d6",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
       "wild": null,
       "lair": {
         "n": 1,
         "sides": 6
       },
-      "note": "1d2 Wild"
+      "note": null
     },
     "save_as": {
       "raw": "Fighter: 9+",
@@ -114,7 +110,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Couatl",
     "variant_label": null,
     "page": 20,

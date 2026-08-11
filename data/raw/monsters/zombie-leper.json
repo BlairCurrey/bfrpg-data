@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "2 claws, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d3/1d3/1d3 + disease",
+      "raw": "1d3 claw, 1d3 + disease bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 3
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 3
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 3
-          },
-          "label": "+ disease"
+          "label": "claw, 1d3 + disease bite"
         }
       ],
       "note": null
@@ -121,7 +98,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Zombie, Leper",
     "variant_label": null,
     "page": 78,

@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "17 ‡",
+      "raw": "17 (m)",
       "value": 17,
       "range": null,
       "unarmored": null,
@@ -27,18 +27,21 @@
       "note": "(AB +8)"
     },
     "attacks": {
-      "raw": "1 weapon or whip",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "weapon or whip"
-        }
-      ],
+      "raw": "1 whip + special",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "By weapon + 2 or 2d6 or special",
-      "parsed": null,
+      "raw": "2d6 + special",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 6
+          },
+          "label": "+ special"
+        }
+      ],
       "note": null
     },
     "movement": {
@@ -60,10 +63,10 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1",
+      "raw": "1, Lair 1",
       "dungeon": 1,
       "wild": null,
-      "lair": null,
+      "lair": 1,
       "note": null
     },
     "save_as": {
@@ -97,7 +100,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Infernal, Vega*",
     "variant_label": null,
     "page": 43,

@@ -11,26 +11,26 @@
   },
   "stats": {
     "armor_class": {
-      "raw": "22 ‡",
-      "value": 22,
+      "raw": "23 (m)",
+      "value": 23,
       "range": null,
       "unarmored": null,
       "hit_only_by": "magic",
       "note": null
     },
     "hit_dice": {
-      "raw": "16* (AB +12)",
+      "raw": "16* (+12)",
       "value": 16,
       "modifier": null,
       "hit_points": null,
       "hit_points_dice": null,
       "range": null,
       "special_ability_stars": 1,
-      "attack_bonus": null,
-      "note": "(AB +12)"
+      "attack_bonus": 12,
+      "note": null
     },
     "attacks": {
-      "raw": "-- special --",
+      "raw": "– 1 strike or 1 thunderclap –",
       "parsed": null,
       "note": null
     },
@@ -48,23 +48,29 @@
       "note": null
     },
     "movement": {
-      "raw": "Fly 120'",
+      "raw": "– 40' Fly 80' –",
       "modes": [
         {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        },
+        {
           "type": "fly",
-          "feet": 120.0,
+          "feet": 80.0,
           "encounter_feet": null,
           "note": null
         }
       ],
-      "note": null
+      "note": "– –"
     },
     "no_appearing": {
-      "raw": "-- special --",
+      "raw": "– special –",
       "dungeon": null,
       "wild": null,
       "lair": null,
-      "note": "-- special --"
+      "note": "– special –"
     },
     "save_as": {
       "raw": "Fighter: 16",
@@ -74,14 +80,14 @@
       "note": null
     },
     "morale": {
-      "raw": "-- 10 --",
+      "raw": "– 10 –",
       "value": null,
-      "note": "-- 10 --"
+      "note": "– 10 –"
     },
     "treasure_type": {
-      "raw": "-- None --",
+      "raw": "– None –",
       "types": null,
-      "note": "-- None --"
+      "note": "– None –"
     },
     "xp": {
       "raw": "3,385",
@@ -90,23 +96,31 @@
     }
   },
   "description": [
-    "Elementals are incarnations of the elements that compose existence.",
-    "It is possible to summon an elemental by one of three means: By the use of a staff, or of a device, or by casting a spell. For each elemental type, separate statistics are provided for each of these three categories.",
-    "Due to their highly magical nature, elementals cannot be harmed by non-magical weapons.",
-    "The Core Rules present elementals conforming to the classical elements of European tradition (air, earth, fire, and water). Asian traditions present a different group: fire, earth, metal, water, and wood. Metal and wood elementals are presented below, completing this set (when added to the fire, earth, and water elementals found in the Core Rules). Additionally, cold and lightning elementals are provided for those who wish to be less traditional. As always, the Game Master decides what sort of monsters appear in his or her world.",
-    "A Lightning Elemental resembles dark clouds, lit from within by flashes of lightning. It can magnetically draw metal items towards itself as if using telekinesis. It deals an extra 1d8 points of damage to creatures that are in contact with water or metal but not touching solid ground. A lightning elemental takes double damage when attacked by air or wind attacks (including air elementals). A lightning elemental can choose either to strike a single creature or create a mighty thunderclap. If the latter attack is used, all creatures within a 30 foot radius must save vs. Paralysis or be deafened for 1d8 turns."
+    "An elemental is a being formed from one of the foundational elements of reality. In Western traditions, the classical elements are air, earth, fire, and water; Asian traditions include a different group: fire, earth, metal, water, and wood. This book presents the full range needed for either tradition, and to those types are added cold and lightning elementals for those who wish to be less traditional. As always, the Game Master decides what sort of monsters appear in their world, and so not all of the following creatures may be encountered.",
+    "Each type of elemental may be summoned to the material plane by means of one of three different methods:",
+    "Conjured by the 5th level Magic-User spell conjure elemental; or,",
+    "Summoned by means of a magical staff; or,",
+    "Summoned by a device, as given in the Miscellaneous Magic subsection of the Treasure section of this book.",
+    "These three types of elementals are quite reasonably called staff, device, and conjured elementals. The hit dice of an elemental depends on the type, as follows:",
+    "The summoner of an elemental must concentrate on it to control it, and may take no other action, including attacking, being attacked, or moving, or control will be lost. Once control is lost it cannot be regained, and the uncontrolled elemental will move directly toward the summoner and attack.",
+    "Elementals must be summoned from a large quantity of the appropriate natural material. For example, air elementals require a large quantity of air (so small underground spaces will not support the summoning of one); earth elementals require access to natural earth or stone (and worked stone such as the stone walls of a castle will not work); fire elementals require a large fire such as a bonfire; and water elementals require access to a substantial body of water, at the very least a river or lake (small streams and artificial pools will not work). Finally, when an elemental is summoned, no other elemental of the same type may be summoned in the same day within a radius of 100 miles of the location.",
+    "Non-magical weapons cannot harm an elemental. Attacks made by an elemental should be considered magical for purposes of determining how much damage creatures resistant to the elemental's attack form should suffer.",
+    "Generally, elementals are immune to both normal and magical forms of their own attack form. Most are more susceptible to attacks from one or two specific other types of elemental; this is noted in the text for each type.",
+    "A lightning elemental resembles dark clouds lit from within by flashes of lightning. One can magnetically draw metal items towards itself as if using telekinesis. It deals 1d8 extra points of damage to creatures that are in contact with water or metal but not touching solid ground. A lightning elemental takes double damage when attacked by air or wind attacks (including air elementals), and from the attacks of wood elementals as well. A lightning elemental can choose either to strike a single creature or create a mighty thunderclap. If the latter attack is used, all creatures within a 30 foot radius must save vs. Paralysis or be deafened for 1d8 turns."
   ],
   "tables": [],
   "provenance": {
-    "book": "fg1",
-    "book_release": 42,
-    "heading": "Elemental, Lightning*",
+    "book": "core",
+    "book_release": 142,
+    "heading": "Elemental, Lightning",
     "variant_label": "Spell",
-    "page": 29,
-    "page_valid_for_release": 31,
+    "page": null,
+    "page_valid_for_release": null,
     "index_names": [
       "Elemental, Lightning (Spell)"
     ],
-    "duplicated_in": []
+    "duplicated_in": [
+      "fg1"
+    ]
   }
 }

@@ -107,14 +107,22 @@ def validate_schema(records: dict[str, dict]) -> list[str]:
 def validate_oracle(records: dict[str, dict]) -> list[str]:
     index = json.loads((ROOT / "data" / "index.json").read_text())
     aliases_path = ROOT / "data" / "index-aliases.toml"
-    known_gaps = {}
+    known_gaps, removed = {}, {}
     if aliases_path.exists():
-        known_gaps = tomllib.loads(aliases_path.read_text()).get("known_missing_from_index", {})
+        cfg = tomllib.loads(aliases_path.read_text())
+        known_gaps = cfg.get("known_missing_from_index", {})
+        removed = cfg.get("removed_from_sources", {})
 
     errors = []
     covered = {n for r in records.values() for n in r["provenance"]["index_names"]}
     for e in index["data"]:
-        if e["name"] not in covered:
+        if e["name"] in covered:
+            if e["name"] in removed:
+                errors.append(
+                    f"index entry {e['name']!r} is listed in [removed_from_sources] "
+                    "but now has a record — retire the entry"
+                )
+        elif e["name"] not in removed:
             errors.append(f"index entry {e['name']!r} ({e['book']}) has no record")
 
     for rid, r in records.items():
@@ -136,14 +144,22 @@ def build_meta(count: int) -> dict:
     manifest = tomllib.loads((ROOT / "sources" / "manifest.toml").read_text())
     version = (ROOT / "VERSION").read_text().strip()
     sources = {
-        key: {"title": b["title"], "release": b["release"], "sha256": b["sha256"]}
+        key: {
+            "title": b["title"],
+            "release": b["release"],
+            "sha256": b["sha256"],
+            "license": b["license"],
+        }
         for key, b in manifest["books"].items()
     }
     return {
         "dataset": "bfrpg-data",
         "dataset_version": version,
         "schema_version": "v1",
-        "license": "Open Game License v1.0a",
+        "license": (
+            "Mixed, by source book (see LICENSE.data): core records CC BY-SA 4.0; "
+            "Field Guide records OGL 1.0a"
+        ),
         "built_at": datetime.datetime.now(datetime.UTC).isoformat(timespec="seconds"),
         "count": count,
         "sources": sources,
@@ -226,7 +242,7 @@ def emit_sqlite(records: list[dict], meta: dict) -> None:
                 s["hit_dice"]["raw"],
                 s["hit_dice"]["special_ability_stars"],
                 s["movement"]["raw"],
-                s["no_appearing"]["raw"],
+                s.get("no_appearing", {}).get("raw"),
                 s["save_as"]["raw"],
                 s["morale"]["value"],
                 s.get("treasure_type", {}).get("raw"),
@@ -255,10 +271,15 @@ def emit_datapackage(meta: dict) -> None:
         "homepage": "https://github.com/bfrpg-data/bfrpg-data",
         "licenses": [
             {
+                "name": "CC-BY-SA-4.0",
+                "title": "Creative Commons Attribution-ShareAlike 4.0 (core records)",
+                "path": "https://creativecommons.org/licenses/by-sa/4.0/",
+            },
+            {
                 "name": "OGL-1.0a",
-                "title": "Open Game License v1.0a",
+                "title": "Open Game License v1.0a (Field Guide records)",
                 "path": "https://github.com/bfrpg-data/bfrpg-data/blob/main/LICENSE.data",
-            }
+            },
         ],
         "sources": [
             {"title": s["title"], "version": f"r{s['release']}"} for s in meta["sources"].values()

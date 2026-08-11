@@ -30,34 +30,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 hooves/1 horn (+3 attack bonus)",
+      "raw": "2 hooves, 1 horn (+3 attack bonus)",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d8/1d8/1d6+3",
+      "raw": "1d8 hoof,1d6+3 horn",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6,
-            "mod": 3
-          },
-          "label": null
+          "label": "hoof,1d6+3 horn"
         }
       ],
       "note": null
@@ -108,16 +93,16 @@
     }
   },
   "description": [
-    "Unicorns are horselike creatures having a single spirally-twisted horn in the middle of the forehead. A typical adult unicorn grows to 8 feet in length, stands 5 feet high at the shoulder, and weighs 1,200 pounds. Females are slightly smaller and slimmer than males. A unicorn has deep sea-blue, violet, brown, or fiery gold eyes. Males sport a white beard.",
-    "Unicorns normally attack only when defending themselves or their forests. They either charge, impaling foes with their horns like lances, or strike with their hooves. The horn is a +3 magic weapon, though its power fades if removed from the unicorn.",
+    "Unicorns are horse-like creatures having a single spirally-twisted horn in the middle of the forehead. This horn is in fact a magic weapon with an added attack and damage bonus of +3; if removed from the unicorn or the unicorn dies the horn loses this effect. A unicorn may perform a charging attack with its horn, but it cannot also attack with its hooves in the same round.",
+    "Most unicorns are white, sometimes with the faintest tinge of lavender, pink, or gold visible in sunlight. Adult male unicorns have beards similar to those of goats. The eyes of a unicorn are almost always a bright, often unlikely color such as gold, sea-blue, deep green, violet, or even a luminous-looking magenta. Adult male unicorns stand an average of 5 feet at the shoulder and weigh 1,100 to 1,300 pounds. Females are slightly smaller, generally 4¾ feet at the shoulder with a weight from 950 to 1,200 pounds.",
     "Three times per day a unicorn can cast cure light wounds by a touch of its horn. Once per day a unicorn can transport itself 360' (as the spell dimension door), and can carry a full load (possibly including a rider) while doing so. A light load for a unicorn is up to 300 pounds; a heavy load, up to 550 pounds.",
-    "An Alicorn resembles a unicorn in all details, save that they always have yellow, orange or red eyes, and (if one gets close enough to see) pronounced, sharp canine teeth. Alicorns are as evil as unicorns are good, using their razor-sharp horns and clawlike hooves as weapons. They attack any weaker creatures for the sheer pleasure of killing, but will try to avoid stronger parties.",
-    "Alicorns cannot heal or transport themselves by magic as unicorns do. However, alicorns may become invisible at will, exactly as if wearing a ring of invisibility."
+    "An alicorn resembles a unicorn in all details, save that they always have yellow, orange or red eyes, and (if one gets close enough to see) pronounced, sharp canine teeth. Alicorns are as evil as unicorns are good, using their razor-sharp horns and clawlike hooves as weapons. They attack weaker creatures for the sheer pleasure of killing, but will try to avoid stronger parties. They may make charging attacks just as unicorns do.",
+    "Alicorns cannot heal or transport themselves by magic as unicorns do. However, alicorns may become invisible at will, exactly as if wearing a Ring of Invisibility."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Unicorn (and Alicorn)",
     "variant_label": "Unicorn",
     "page": 123,

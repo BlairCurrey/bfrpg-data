@@ -5,7 +5,10 @@
   "flags": {
     "special_weapon_required": false
   },
-  "family": null,
+  "family": {
+    "id": "hyena",
+    "name": "Hyena (and Hyenodon)"
+  },
   "stats": {
     "armor_class": {
       "raw": "13",
@@ -37,14 +40,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d8",
+      "raw": "1d8 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -62,14 +65,11 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1d6, 1d8 Wild Lair 1d8",
-      "dungeon": {
-        "n": 1,
-        "sides": 6
-      },
+      "raw": "1d6 Wild/Lair 1d8",
+      "dungeon": null,
       "wild": null,
       "lair": null,
-      "note": "1d8 Wild Lair 1d8"
+      "note": "1d6 Wild/Lair 1d8"
     },
     "save_as": {
       "raw": "Fighter: 3",
@@ -95,14 +95,15 @@
     }
   },
   "description": [
-    "These ancient four legged predators are named for their tooth shape, and while they are not technically prehistoric hyenas, the statistics work for the giant prehistoric varieties of hyenas as well. Many varieties of hyenodons were smallish, sometimes no bigger than a common hyena, and the statistics for standard hyenas may be used for them. The above statistics are for the larger types of Hyenodons or giant varieties of Hyena. A notable feature is that their massively built skull features a long jaw (similar to that of a crocodile) full of teeth, with four great fangs."
+    "Hyenas are doglike carnivores who exhibit some of the behaviors of canines but are not related. They not only hunt but also scavenge and steal meals. A hungry hyena will chew on anything that is even remotely tainted by blood, meat or other food traces. They will mostly be found in the same savanna-like environments where lions and zebras may be found. They can live in clans of up to a hundred individuals, though smaller groups are more common. They are among the favorite pets of gnolls, who may take them into regions where they are not normally found.",
+    "Hyenodon refers to ancient four-legged predators whose name means \"hyena tooth.\" While they are not technically hyenas, the statistics given may be used for the giant prehistoric hyena varieties as well; likewise, some varieties of hyenodon were smaller, and the statistics for standard hyenas may be used for them."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Hyenodon",
-    "variant_label": null,
+    "book_release": 142,
+    "heading": "Hyena (and Hyenodon)",
+    "variant_label": "Hyenodon",
     "page": 98,
     "page_valid_for_release": 107,
     "index_names": [

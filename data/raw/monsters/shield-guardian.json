@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "20 ‡",
+      "raw": "20 (m)",
       "value": 20,
       "range": null,
       "unarmored": null,
@@ -16,15 +16,15 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "15+20** (+5)",
+      "raw": "15+20** (AB +5)",
       "value": 15,
       "modifier": 20,
       "hit_points": null,
       "hit_points_dice": null,
       "range": null,
       "special_ability_stars": 2,
-      "attack_bonus": 5,
-      "note": null
+      "attack_bonus": null,
+      "note": "(AB +5)"
     },
     "attacks": {
       "raw": "1 fist",
@@ -81,10 +81,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "B, O",
+      "raw": "L",
       "types": [
-        "B",
-        "O"
+        "L"
       ],
       "note": null
     },
@@ -102,7 +101,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Shield Guardian*",
     "variant_label": null,
     "page": 66,

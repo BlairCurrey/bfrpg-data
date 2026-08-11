@@ -27,11 +27,11 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 miniature weapon",
+      "raw": "1 weapon",
       "parsed": [
         {
           "count": 1,
-          "label": "miniature weapon"
+          "label": "weapon"
         }
       ],
       "note": null
@@ -103,14 +103,14 @@
     }
   },
   "description": [
-    "A Faun is a fey-related race that resembles a sort of strange cross of goat with a small human or elf-like being. Standing only about 4 to 5 feet tall, it has a human-like torso and head, but the legs and feet of a goat. A faun can also have other features reminiscent of goats, such as small horns or large ears. Fauns share the halfling’s love of a simple agrarian life, and frequently are found wherever alcoholic beverages are made.",
-    "Fauns do not have their own language, preferring to speak Elvish amongst themselves. They also know the language of Halflings, their most common neighbors, and many also know the secret languages of fey races such as pixies or dryads. Most adventuring fauns who travel outside their small shires know Common.",
+    "A Faun is a fey-related race that resembles a sort of strange cross of goat with a small Human or Elf-like being. Standing only about 4 to 5 feet tall, it has a Human-like torso and head, but the legs and feet of a goat. A faun can also have other features reminiscent of goats, such as small horns or large ears. Fauns share the Halfling’s love of a simple agrarian life, and frequently are found wherever alcoholic beverages are made.",
+    "Fauns do not have their own language, preferring to speak Elvish among themselves. They also know the language of Halflings, their most common neighbors, and many also know the secret languages of fey races such as pixies or dryads. Most adventuring fauns who travel outside their small shires know Common.",
     "The Ibix is the cousin to the faun, with a head that is much more goat-like. Unlike fauns, an ibix is ill-tempered and generally considered evil, sometimes even allying with humanoids such as goblins. It has identical statistics to those listed above, except that it speaks Goblin rather than Halfling."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Faun (and Ibix)",
     "variant_label": null,
     "page": 31,

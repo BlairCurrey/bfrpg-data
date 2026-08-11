@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "19+‡",
+      "raw": "19+(m)",
       "value": 19,
       "range": null,
       "unarmored": null,
@@ -98,7 +98,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Lich*",
     "variant_label": null,
     "page": 46,

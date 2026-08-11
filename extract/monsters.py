@@ -28,10 +28,16 @@ RAW_DIR = ROOT / "data" / "raw" / "monsters"
 
 BOOKS = {
     "core": {
-        "heading_style": {"SubHeading"},
-        "bounds": ("PART 6: MONSTERS", "PART 7: TREASURE"),
-        "bounds_style": "MainHeading",
+        # 4th Edition has a dedicated MonsterHeading style, used only for
+        # monster entries (including Beasts of Burden), so no chapter bounds
+        # are needed
+        "heading_style": {"MonsterHeading"},
+        "bounds": None,
+        "bounds_style": None,
         "skip_headings": set(),
+        # 4th Edition marks special-weapon monsters with (s)/(m) on Armor
+        # Class, not with a name asterisk
+        "name_asterisk_special": False,
     },
     "fg1": {
         # some monsters ("Aranea") use plain SubHeading instead of the
@@ -41,12 +47,14 @@ BOOKS = {
         "bounds": None,
         "bounds_style": None,
         "skip_headings": {"Terms Used In This Work"},
+        "name_asterisk_special": True,
     },
     "fg2": {
         "heading_style": {"SubHeading - Field Guide Monster Name", "SubHeading"},
         "bounds": None,
         "bounds_style": None,
         "skip_headings": {"Terms Used In This Work"},
+        "name_asterisk_special": True,
     },
 }
 
@@ -142,9 +150,16 @@ class IndexOracle:
         self.sorted[(e.book, sorted_tokens(key_name))].append((e, display))
 
     def match(self, book: str, candidates: list[str]) -> tuple[IndexEntry, str, int] | None:
-        """Returns (entry, display name, index of the winning candidate)."""
+        """Returns (entry, display name, index of the winning candidate).
+        Tier order matters: an exact weak-key hit ('Skeletaire' against
+        'Skeletaire (Zombraire)') names the record better than a sorted-token
+        hit against the full parenthesized form."""
         for i, cand in enumerate(candidates):
             hits = self.exact.get((book, norm(cand)))
+            if hits:
+                return (*hits[0], i)
+        for i, cand in enumerate(candidates):
+            hits = self.weak.get((book, norm(cand)))
             if hits:
                 return (*hits[0], i)
         for i, cand in enumerate(candidates):
@@ -153,10 +168,17 @@ class IndexOracle:
                 e, _display = hits[0]
                 # word order differed → the index's own form is the display name
                 return e, strip_and_clause(e.name), i
-        for i, cand in enumerate(candidates):
-            hits = self.weak.get((book, norm(cand)))
-            if hits:
-                return (*hits[0], i)
+        return None
+
+    def match_any_book(self, candidates: list[str]) -> tuple[IndexEntry, str, int] | None:
+        """Cross-book lookup, used only to *name* records the current book's
+        index does not know: when the core absorbs a Field Guide monster, the
+        record must get the same name (and so the same id) in both books, or
+        the two printings cannot be recognized as one monster."""
+        for book in BOOK_PRIORITY:
+            hit = self.match(book, candidates)
+            if hit:
+                return hit
         return None
 
 
@@ -289,6 +311,10 @@ def stat_column_groups(t: Table) -> list[tuple[list[str | None], dict[str, str]]
 def parse_stats(stat_rows: dict[str, str]) -> dict:
     stats: dict = {}
     for label, value in stat_rows.items():
+        if not value.strip():
+            # a blank printed cell is an absent stat, not an empty value
+            # (e.g. the Bison column's No. Appearing in core r142)
+            continue
         key, fn = STAT_PARSERS[label]
         stats[key] = fn(value)
     return stats
@@ -366,11 +392,12 @@ def extract_book(book: str, manifest: dict, oracle: IndexOracle) -> list[dict]:
                 for other in all_labels:
                     if other != variant_clean and other in heading_clean:
                         candidates.append(heading_clean.replace(other, variant_clean))
-                # a variant label repeating a heading word means the heading
-                # itself may name this variant ('Fish, Giant Barracuda' /
-                # Giant) — but only as a last resort, after every composed
-                # candidate has failed both exact and sorted-token matching
-                fallback = [base, heading_clean] if variant_clean in heading_clean else []
+                # a variant label repeating a word of the *base* name means
+                # the heading itself may name this variant ('Fish, Giant
+                # Barracuda' / Giant) — last resort only. Matching against the
+                # full heading would be wrong: in 'Ant, Giant (and Huge,
+                # Large)' the Huge column must not resolve to 'Ant, Giant'.
+                fallback = [base, heading_clean] if variant_clean in base else []
             else:
                 candidates, fallback = [base, heading_clean], []
             hit = oracle.match(book, candidates)
@@ -378,42 +405,71 @@ def extract_book(book: str, manifest: dict, oracle: IndexOracle) -> list[dict]:
                 fb = oracle.match(book, fallback)
                 if fb:
                     hit = (fb[0], fb[1], len(candidates) + fb[2])
-            prelim.append((variant_label, variant_clean, stat_rows, hit))
+            prelim.append((variant_label, variant_clean, stat_rows, hit, candidates))
 
         # when siblings matched the index by bare column label ('Camel'),
         # unmatched siblings are also standalone names ('Mule', 'Horse, War')
-        bare_label_entry = any(hit and hit[2] == 0 for _, v, _, hit in prelim if v)
+        bare_label_entry = any(hit and hit[2] == 0 for _, v, _, hit, _ in prelim if v)
 
-        for variant_label, variant_clean, stat_rows, hit in prelim:
-            has_star = heading_has_star or bool(variant_label and "*" in variant_label)
+        for variant_label, variant_clean, stat_rows, hit, candidates in prelim:
+            has_star = cfg["name_asterisk_special"] and (
+                heading_has_star or bool(variant_label and "*" in variant_label)
+            )
             if hit:
                 entry, display, _rank = hit
                 name = strip_asterisks(strip_and_clause(display))
                 page = entry.page
                 index_names = [entry.name]
             else:
-                if variant_clean and (
+                # not in this book's index: name it anyway. Another book's
+                # index may know the monster (the 4E core absorbed Field
+                # Guide monsters) — borrowing that name keeps ids identical
+                # across books so the printings merge into one record.
+                other = oracle.match_any_book(candidates) if candidates else None
+                tail = base[len(head) :].strip(" ,(/)").strip()
+                tail_parts = [
+                    p.strip() for p in re.split(r"\s*(?:,|\band\b|\bor\b|&)\s*", tail) if p.strip()
+                ]
+                if other:
+                    name = strip_asterisks(strip_and_clause(other[1]))
+                elif variant_clean and (
                     bare_label_entry or norm(base).split()[0] in norm(variant_clean).split()
                 ):
                     name = variant_clean
-                elif variant_clean and variant_clean in heading_clean:
+                elif variant_clean and (
+                    (tail and tail in all_labels)
+                    or (len(tail_parts) > 1 and variant_clean in tail_parts)
+                ):
+                    # the base's tail names sibling variants, so variants
+                    # substitute for it: 'Ant, Giant (and Huge, Large)' /
+                    # Huge → 'Ant, Huge'; 'Weasel, Normal and Giant (or
+                    # Ferret)' / Normal → 'Weasel, Normal'
+                    name = f"{head}, {variant_clean}"
+                elif variant_clean and variant_clean in base:
                     # the heading names this variant ('Fish, Giant Barracuda'
                     # for the Giant column)
                     name = base
                 elif variant_clean:
+                    # variants qualify the full base:
+                    # 'Bear, Quill' / Common → 'Bear, Quill, Common'
                     name = f"{base}, {variant_clean}"
                 else:
                     name = base
                 page, index_names = None, []
 
+            stats = parse_stats(stat_rows)
+            # the special-weapon requirement is printed as a name asterisk in
+            # the Field Guides and as (s)/(m) on Armor Class in the 4E core —
+            # either way it lands on the same flag
+            ac_special = stats.get("armor_class", {}).get("hit_only_by") is not None
             records.append(
                 {
                     "id": slug(name),
                     "name": name,
                     "sort_name": norm(name),
-                    "flags": {"special_weapon_required": has_star},
+                    "flags": {"special_weapon_required": has_star or ac_special},
                     "family": fam,
-                    "stats": parse_stats(stat_rows),
+                    "stats": stats,
                     "description": fam_prose + prose,
                     "tables": tables,
                     "provenance": {
@@ -488,11 +544,49 @@ def reconcile(book: str, records: list[dict], oracle: IndexOracle, page_valid_fo
                 attach(r, e, page_valid_for)
 
 
+BOOK_PRIORITY = {"core": 0, "fg1": 1, "fg2": 2}
+
+
+def merge_cross_book_duplicates(records: list[dict]) -> list[dict]:
+    """The 4th Edition core absorbed a number of Field Guide monsters, so the
+    same id can legitimately be extracted from two books. Keep one record —
+    the core version wins over the field guides — and note the other
+    printings in provenance.duplicated_in, carrying their index entries so
+    the oracle still resolves. Same-book collisions are left for the
+    duplicate-id gate to reject."""
+    by_id: dict[str, list[dict]] = defaultdict(list)
+    for r in records:
+        by_id[r["id"]].append(r)
+    out = []
+    for group in by_id.values():
+        books = {r["provenance"]["book"] for r in group}
+        if len(group) == 1 or len(books) < len(group):
+            out.extend(group)  # unique, or same-book dup → let the gate fail
+            continue
+        group.sort(key=lambda r: BOOK_PRIORITY[r["provenance"]["book"]])
+        primary, rest = group[0], group[1:]
+        prov = primary["provenance"]
+        prov["duplicated_in"] = sorted(r["provenance"]["book"] for r in rest)
+        for r in rest:
+            for name in r["provenance"]["index_names"]:
+                if name not in prov["index_names"]:
+                    prov["index_names"].append(name)
+        out.append(primary)
+    return out
+
+
 def load_index_aliases() -> dict:
     path = ROOT / "data" / "index-aliases.toml"
     if not path.exists():
         return {}
     return tomllib.loads(path.read_text()).get("aliases", {})
+
+
+def load_removed_from_sources() -> dict:
+    path = ROOT / "data" / "index-aliases.toml"
+    if not path.exists():
+        return {}
+    return tomllib.loads(path.read_text()).get("removed_from_sources", {})
 
 
 def apply_index_aliases(all_records: list[dict], oracle: IndexOracle, manifest: dict) -> list[str]:
@@ -552,7 +646,9 @@ def main() -> int:
     if broken_aliases:
         return 1
 
-    # id uniqueness across books is a hard extraction failure
+    all_records = merge_cross_book_duplicates(all_records)
+
+    # id uniqueness within a book is a hard extraction failure
     by_id: dict[str, list[dict]] = defaultdict(list)
     for r in all_records:
         by_id[r["id"]].append(r)
@@ -572,8 +668,11 @@ def main() -> int:
     print(f"wrote {len(all_records)} records to {RAW_DIR.relative_to(ROOT)}")
 
     # coverage summary against the oracle
+    removed = load_removed_from_sources()
     matched_names = {n for r in all_records for n in r["provenance"]["index_names"]}
-    unmatched_index = [e.name for e in oracle.entries if e.name not in matched_names]
+    unmatched_index = [
+        e.name for e in oracle.entries if e.name not in matched_names and e.name not in removed
+    ]
     if unmatched_index:
         print(f"\nindex entries with no record ({len(unmatched_index)}):")
         for n in unmatched_index:

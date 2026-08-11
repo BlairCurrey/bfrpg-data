@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d6 or 4d6",
+      "raw": "2d6 bite, 4d6 trample",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": "or 4d6"
+          "label": "bite, 4d6 trample"
         }
       ],
       "note": null
@@ -101,7 +101,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Hippopotamus",
     "variant_label": null,
     "page": 38,

@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "15 †",
+      "raw": "15 (s)",
       "value": 15,
       "range": null,
       "unarmored": null,
@@ -95,16 +95,16 @@
     }
   },
   "description": [
-    "A wight’s appearance is a weird and twisted reflection of the form it had in life. A wight is about the height and weight of a human. Wights do not possess any of the abilities they had in life.",
-    "If a wight touches (or is touched by) a living creature, that living creature suffers one level of energy drain (as described in the Encounter section). No saving throw is allowed. Striking a wight with a weapon does not count as “touching” it.",
-    "Any humanoid slain by a wight becomes a wight by the next sunset (but not less than 12 hours later). Wight spawn are under the command of the wight that created them and remain enslaved until its death.",
-    "Like all undead, wights may be Turned by Clerics and are immune to sleep, charm and hold magics. Wights are harmed only by silver or magical weapons, and take only half damage from burning oil."
+    "Wights are undead monsters who have been twisted and deformed by their transformation. Their eyes are entirely black, and their bodies radiate a coldness that living creatures can feel from several feet away.",
+    "If a wight touches or is touched by a living creature, that creature suffers one level of energy drain (as described in the Encounter section). No saving throw is allowed. Striking a wight with a weapon does not count as \"touching\" it, but punching or kicking one does.",
+    "Any humanoid slain by a wight becomes a wight by the next sunset (but not less than 12 hours later). They are slaves to the wight who created them until and unless that wight is destroyed. Wights remember almost nothing from their previous life, though a few very close friends or loved ones might be recalled (and hated, and possibly hunted by the monster).",
+    "Like all undead, wights may be Turned by Clerics and are immune to sleep, charm, and hold magics. Wights are harmed only by silver or magical weapons, and take only half damage from burning oil."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Wight*",
+    "book_release": 142,
+    "heading": "Wight",
     "variant_label": null,
     "page": 126,
     "page_valid_for_release": 107,

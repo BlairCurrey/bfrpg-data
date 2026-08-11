@@ -27,60 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "3 thorn / 1 acid / 1 leaves",
-      "parsed": [
-        {
-          "count": 3,
-          "label": "thorn"
-        },
-        {
-          "count": 1,
-          "label": "acid"
-        },
-        {
-          "count": 1,
-          "label": "leaves"
-        }
-      ],
+      "raw": "3 thorn, 1 acid, 1 leaves",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/1d4/3d8/1d8",
+      "raw": "1d4 thorn, 3d8 acid, 1d8 leaves",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 3,
-            "sides": 8
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
+          "label": "thorn, 3d8 acid, 1d8 leaves"
         }
       ],
       "note": null
@@ -139,7 +98,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Guard Fern",
     "variant_label": null,
     "page": 36,

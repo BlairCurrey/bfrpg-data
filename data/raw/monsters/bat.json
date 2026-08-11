@@ -102,14 +102,14 @@
     }
   },
   "description": [
-    "Bats are nocturnal flying mammals. The statistics presented here describe small, insectivorous bats. They have a natural sonar that allows them to operate in total darkness; for game purposes, treat this ability as Darkvision.",
-    "A group of normal-sized bats has no effective attack (at least in terms of doing damage) but can confuse those in the area, flying around apparently randomly. For every ten bats in the area, one creature can be confused; such a creature will suffer a penalty of -2 on all attack and saving throw rolls while the bats remain in the area.",
+    "Bats have a natural sonar that allows them to operate in total darkness; for game purposes, treat this ability as equivalent to Darkvision.",
+    "A group of normal-sized bats has no effective attack (at least in terms of inflicting damage), but can confuse those in the area, flying around apparently randomly. For every ten bats in the area, one creature can be confused; such a creature will suffer a penalty of -2 on all attack and saving throw rolls while the bats remain in the area.",
     "A giant bat has a wingspan of 15 feet and weighs about 200 pounds. They have the same sensory abilities as normal-sized bats, but being much larger, they are able to attack adventurers; many are carnivorous, making such attacks likely."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Bat (and Bat, Giant)",
     "variant_label": "Bat",
     "page": 58,

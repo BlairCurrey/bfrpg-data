@@ -15,8 +15,8 @@
       "value": 20,
       "range": null,
       "unarmored": null,
-      "hit_only_by": null,
-      "note": "(m)"
+      "hit_only_by": "magic",
+      "note": null
     },
     "hit_dice": {
       "raw": "10* (+9)",
@@ -105,22 +105,24 @@
     }
   },
   "description": [
-    "Salamanders are large, lizard-like elemental creatures. They arrive through the conjuring of nature forces by high-level Magic-Users. Due to their highly magical nature, they cannot be harmed by non-magical weapons.",
-    "Lightning Salamanders come from the Element of Air. A lightning salamander resembles a giant snake more than 12 feet long with two dragon-like heads (on short but flexible necks). Its scales are all the colors of lightning: white, blue, purple, and yellow. A lightning salamander constantly emits little bolts of lightning; all creatures within 20 feet of the salamander that are not lightning-resistant suffer 1d8 points of damage per round. A lightning salamander is immune to damage from any type of electrical or lightning attack. It is intelligent and can speak the language of the Element of Air, and many will also know Elvish, Common, and/or Dragon.",
-    "Despite having two heads a lightning salamander has only one mind; either head may speak or both may, but it is very rare to meet a lightning salamander who can speak different words with each head at the same time (although those who can are known to sing duets with themselves, which may give away its location to those listening).",
-    "Flame, frost, and lightning salamanders hate each other, and each type will attack the others on sight, in preference to any other nearby foe."
+    "Salamanders are large, lizard-like creatures from the elemental planes. They are sometimes found on the material plane; they can arrive through naturally-occurring dimensional rifts, or they may be summoned by high-level Magic-Users. Due to their highly magical nature, they cannot be harmed by non-magical weapons.",
+    "Flame, frost, and lightning salamanders hate each other, and each type will attack the others on sight in preference to any other nearby foe.",
+    "Lightning Salamanders come from the Elemental Plane of Air. A lightning salamander resembles a giant snake more than 12 feet long with two dragon-like heads (on short but flexible necks). Its scales are all the colors of lightning: white, blue, purple, and yellow. A lightning salamander constantly emits little bolts of lightning; all creatures within 20 feet of the salamander that are not lightning-resistant suffer 1d8 points of damage per round. A lightning salamander is immune to damage from any type of electrical or lightning attack. It is intelligent and can speak the language of the Plane of Air, and many will also know Elvish, Common, and/or Dragon.",
+    "Despite having two heads a lightning salamander has only one mind; either head may speak or both may, but it is very rare to meet a lightning salamander who can speak different words with each head at the same time (although those who can are known to sing duets with themselves, which may give away one's location to those listening)."
   ],
   "tables": [],
   "provenance": {
-    "book": "fg2",
-    "book_release": 49,
-    "heading": "Salamander, Lightning*",
+    "book": "core",
+    "book_release": 142,
+    "heading": "Salamander, Lightning",
     "variant_label": null,
-    "page": 64,
-    "page_valid_for_release": 32,
+    "page": null,
+    "page_valid_for_release": null,
     "index_names": [
       "Salamander, Lightning*"
     ],
-    "duplicated_in": []
+    "duplicated_in": [
+      "fg2"
+    ]
   }
 }

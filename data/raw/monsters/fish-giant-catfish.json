@@ -27,42 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 bite/2 fins",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        },
-        {
-          "count": 2,
-          "label": "fins"
-        }
-      ],
+      "raw": "1 bite, 2 fins",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d8/1d4+poison/1d4+poison",
+      "raw": "2d8 bite, 1d4+poison fin",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": "+poison"
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": "+poison"
+          "label": "bite, 1d4+poison fin"
         }
       ],
       "note": null
@@ -119,7 +96,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Fish, Giant Catfish",
     "variant_label": null,
     "page": 80,

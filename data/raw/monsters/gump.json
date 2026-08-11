@@ -32,7 +32,7 @@
       "note": null
     },
     "damage": {
-      "raw": "1d8+3/1d8+3 or by weapon +3",
+      "raw": "1d8+3 fist or by weapon +3",
       "parsed": [
         {
           "dice": {
@@ -40,15 +40,7 @@
             "sides": 8,
             "mod": 3
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8,
-            "mod": 3
-          },
-          "label": "or by weapon +3"
+          "label": "fist or by weapon +3"
         }
       ],
       "note": null
@@ -66,10 +58,10 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1",
+      "raw": "1, Lair 1",
       "dungeon": 1,
       "wild": null,
-      "lair": null,
+      "lair": 1,
       "note": null
     },
     "save_as": {
@@ -100,12 +92,12 @@
   "description": [
     "A Gump is a large and blubbery humanoid that stands just over a head taller than a human male, with a broad, jagged toothed grin and small deep-set eyes. Meeting the gaze of a gump is dangerous.",
     "Anyone who meets the gaze of a gump must save vs. Paralysis at +2 or suffer the effects of a hold person spell for 1d4+1 rounds. Anyone facing a gump in combat is deemed to have met its gaze, as is anyone who is surprised by the monster. Those who attempt to fight a gump while averting their eyes suffer a -4 penalty on attack rolls. It is safe to view a gump's reflection in a mirror or other reflective surface; anyone using a mirror to fight a gump suffers a penalty of -2 to attack. Characters fighting a gump must make the saving throw each round if not taking measures to avoid the monster's gaze.",
-    "A gump communicates with an odd jibbering and slobbery voice that is difficult to understand. It can also speak Common and the languages of goblinoid creatures."
+    "A gump communicates with an odd jibbering and slobbery voice that is difficult to understand. It can speak Common and the languages of goblinoid creatures."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Gump",
     "variant_label": null,
     "page": 37,

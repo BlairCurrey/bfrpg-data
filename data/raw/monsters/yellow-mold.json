@@ -27,12 +27,12 @@
       "note": null
     },
     "attacks": {
-      "raw": "Special",
+      "raw": "Spore cloud (1/day)",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "See below",
+      "raw": "Choking, see below",
       "parsed": null,
       "note": null
     },
@@ -75,12 +75,12 @@
     }
   },
   "description": [
-    "If disturbed, a patch of this mold bursts forth with a cloud of poisonous spores. Each patch covers from 10 to 25 square feet; several patches may grow adjacent to each other, and will appear to be a single patch in this case. Each patch can emit a cloud of spores once per day. All within 10 feet of the mold will be affected by the spores and must save vs. Death Ray or take 1d8 points of damage per round for 6 rounds. Sunlight renders yellow mold dormant."
+    "If disturbed, a patch of this mold will discharge a cloud of toxic spores. Each patch covers from 10 to 25 square feet; several patches may grow adjacent to each other, and will appear to be a single patch in this case. Each patch can emit a cloud of spores once per day. All within 10 feet of the mold will be affected by the spores and must save vs. Death Ray or take 1d8 points of damage per round for 6 rounds. Brief exposure to sunlight makes a patch of yellow mold dormant, while longer exposures kills it."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Yellow Mold",
     "variant_label": null,
     "page": 128,

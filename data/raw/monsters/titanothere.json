@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d6 or 3d8",
+      "raw": "2d6 butt, 3d8 trample",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": "or 3d8"
+          "label": "butt, 3d8 trample"
         }
       ],
       "note": null
@@ -90,12 +90,12 @@
     }
   },
   "description": [
-    "A titanothere is a huge prehistoric animal that resembles the rhinoceros; adults average 10' tall and 13' long. They have large, forked horns rather than the pointed horns of rhinos. Like rhinos, they are herd animals, and males aggressively defend the herd; females only enter combat if the male(s) are defeated or the attackers are very numerous. If a single titanothere is encountered, it will be a rogue male; they are bad tempered and prone to attacking smaller creatures that enter their territory."
+    "A titanothere is a huge prehistoric animal that resembles the rhinoceros; adults average 10' tall and 13' long. They have large, forked horns rather than the pointed horns of rhinos. Like rhinos, they are herd animals, and males aggressively defend the herd; females only enter combat if all males are defeated or the attackers are very numerous. If a single titanothere is encountered, it will be a rogue male; they are bad tempered and prone to attacking smaller creatures that enter their territory."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Titanothere",
     "variant_label": null,
     "page": 121,

@@ -101,12 +101,12 @@
     }
   },
   "description": [
-    "The Deinonychus (sometimes mistakenly called a \"Velociraptor\") is a medium-sized feathered dinosaur weighting approximately 150 pounds and reaching about 11 feet of length (tail included). It is an avid predator and a skilled pack-hunter; its warm blood, aerodynamic build and vicious maw allow it to feed on larger but more primitive dinosaurs."
+    "The Deinonychus (sometimes mistakenly called a \"Velociraptor\") is a medium-sized feathered dinosaur weighing approximately 150 pounds and reaching about 11 feet of length (tail included). It is an avid predator and a skilled pack-hunter; its warm blood, aerodynamic build and vicious maw allow it to feed on larger but more primitive dinosaurs."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Dinosaur, Deinonychus",
     "variant_label": null,
     "page": 66,

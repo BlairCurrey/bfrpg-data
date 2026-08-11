@@ -27,11 +27,11 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 tentacle",
+      "raw": "4 tentacles",
       "parsed": [
         {
-          "count": 1,
-          "label": "tentacle"
+          "count": 4,
+          "label": "tentacles"
         }
       ],
       "note": null
@@ -100,7 +100,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Violet Fungus",
     "variant_label": null,
     "page": 77,

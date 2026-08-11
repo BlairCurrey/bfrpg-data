@@ -27,56 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "4 tentacles / 1 bite",
-      "parsed": [
-        {
-          "count": 4,
-          "label": "tentacles"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "4 tentacles, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/1d4/1d4/1d3",
+      "raw": "1d4 tentacle, 1d3 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 3
-          },
-          "label": null
+          "label": "tentacle, 1d3 bite"
         }
       ],
       "note": null
@@ -136,7 +99,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Grick",
     "variant_label": null,
     "page": 35,

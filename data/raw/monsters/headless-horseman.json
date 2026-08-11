@@ -27,25 +27,25 @@
       "note": "+"
     },
     "attacks": {
-      "raw": "1 weapon (also see Mount)",
+      "raw": "1 weapon (also see mount)",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d8 or by weapon (also see Mount)",
+      "raw": "1d8 or by weapon (also see mount)",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": "or by weapon (also see Mount)"
+          "label": "or by weapon (also see mount)"
         }
       ],
       "note": null
     },
     "movement": {
-      "raw": "30' (also see Mount)",
+      "raw": "30' (also see mount)",
       "modes": [
         {
           "type": "walk",
@@ -54,14 +54,14 @@
           "note": null
         }
       ],
-      "note": "(also see Mount)"
+      "note": "(also see mount)"
     },
     "no_appearing": {
-      "raw": "1 (plus Mount)",
+      "raw": "1 (plus mount)",
       "dungeon": null,
       "wild": null,
       "lair": null,
-      "note": "1 (plus Mount)"
+      "note": "1 (plus mount)"
     },
     "save_as": {
       "raw": "Fighter: 7+",
@@ -81,9 +81,9 @@
       "note": null
     },
     "xp": {
-      "raw": "800+ (plus XP of Mount)",
+      "raw": "800+ (plus XP of mount)",
       "value": 800,
-      "note": "+ (plus XP of Mount)"
+      "note": "+ (plus XP of mount)"
     }
   },
   "description": [
@@ -94,7 +94,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Headless Horseman",
     "variant_label": null,
     "page": 37,

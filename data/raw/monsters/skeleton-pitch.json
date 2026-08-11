@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6 or by weapon +special",
+      "raw": "1d6 punch by weapon + special",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "or by weapon +special"
+          "label": "punch by weapon + special"
         }
       ],
       "note": null
@@ -79,9 +79,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "B",
+      "raw": "U",
       "types": [
-        "B"
+        "U"
       ],
       "note": null
     },
@@ -99,7 +99,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Skeleton, Pitch",
     "variant_label": null,
     "page": 68,

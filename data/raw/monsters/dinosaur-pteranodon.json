@@ -40,14 +40,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d6",
+      "raw": "2d6 bite",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -75,9 +75,9 @@
       "note": null
     },
     "save_as": {
-      "raw": "Fighter: 3",
+      "raw": "Fighter: 5",
       "class_name": "Fighter",
-      "level": 3,
+      "level": 5,
       "as_hit_dice": false,
       "note": null
     },
@@ -104,7 +104,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Dinosaur, Pterodactyl (and Pteranodon)",
     "variant_label": "Pteranodon",
     "page": 66,

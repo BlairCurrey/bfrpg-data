@@ -5,7 +5,10 @@
   "flags": {
     "special_weapon_required": false
   },
-  "family": null,
+  "family": {
+    "id": "ant-giant",
+    "name": "Ant, Giant (and Huge, Large)"
+  },
   "stats": {
     "armor_class": {
       "raw": "17",
@@ -27,24 +30,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 bite",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "– 1 bite –",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d6",
+      "raw": "2d6 bite",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -62,15 +60,12 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "2d6, Wild 2d6, Lair 4d6",
+      "raw": "2d6,Lair 4d6",
       "dungeon": {
         "n": 2,
         "sides": 6
       },
-      "wild": {
-        "n": 2,
-        "sides": 6
-      },
+      "wild": null,
       "lair": {
         "n": 4,
         "sides": 6
@@ -85,14 +80,14 @@
       "note": null
     },
     "morale": {
-      "raw": "7 on first sighting, 12 after engaged",
-      "value": 7,
-      "note": "7 on first sighting, 12 after engaged"
+      "raw": "– 7 on first sighting, 12 after engaged –",
+      "value": null,
+      "note": "– 7 on first sighting, 12 after engaged –"
     },
     "treasure_type": {
-      "raw": "U or special",
+      "raw": "– U or special –",
       "types": null,
-      "note": "U or special"
+      "note": "– U or special –"
     },
     "xp": {
       "raw": "240",
@@ -101,15 +96,16 @@
     }
   },
   "description": [
-    "Giant ants are among the hardiest and most adaptable vermin. Soldiers and workers are about 5 to 6 feet long, while queens can grow to a length of 9 feet. Giant ants may be red or black; there is no statistical difference between them. Though relatively shy when first encountered, once combat begins they will fight to the death. They are known to collect shiny things, and so will sometimes have a small amount of treasure in their lair.",
-    "Giant ants may occasionally mine shiny metals such as gold or silver; one in three (1-2 on 1d6) giant ant lairs will contain 1d100 x 1d100 gp value in relatively pure nuggets."
+    "Giant ants are fantastically enlarged versions of the more common variety of ants. Normal workers are 5 to 6 feet long; queens are larger, growing up to 9 feet in length. Giant ants may be red or black; there is no statistical difference between them. Though relatively shy when first encountered, once combat begins they will fight to the death. They are known to collect shiny things, and so will sometimes have a small amount of treasure in their lair.",
+    "Giant ants may occasionally mine shiny metals such as gold or silver; one in three (1-2 on 1d6) giant ant lairs will contain 1d100 x 1d100 gp value in relatively pure nuggets.",
+    "Large and huge ants are similar to giant ants in all ways except for size; large ants are 1 to 2 feet long, while huge ants are 3 to 4 feet in length. Though smaller, their colonies have more members, and so their lair treasures are of similar size to those found in the lairs of giant ants."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Ant, Giant",
-    "variant_label": null,
+    "book_release": 142,
+    "heading": "Ant, Giant (and Huge, Large)",
+    "variant_label": "Giant",
     "page": 56,
     "page_valid_for_release": 107,
     "index_names": [

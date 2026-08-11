@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4 or 1d2",
+      "raw": "1d4 tail, 1d2 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": "or 1d2"
+          "label": "tail, 1d2 bite"
         }
       ],
       "note": null
@@ -90,12 +90,12 @@
     }
   },
   "description": [
-    "A Giant Pounder Snail is often heard from a distance, pounding the ground with a hard bony appendage to locate hollows and burrows to break into and then engulf any living matter therein. The appendage is shaped much like a war hammer or mace. Its mouth is little more than rough grinding surfaces, and do little more than 1d2 points of damage, but if provoked they will bite."
+    "A Giant Pounder Snail is the size of a large dog or pony. It is often heard from a distance, pounding the ground with a hard bony appendage to locate hollows and burrows to break into and then engulf any living matter therein. The appendage is shaped much like a war hammer or mace. Its mouth is little more than rough grinding surfaces, and do little more than 1d2 points of damage, but if provoked they will bite."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Snail, Giant Pounder",
     "variant_label": null,
     "page": 69,

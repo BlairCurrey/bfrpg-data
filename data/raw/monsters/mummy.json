@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "17 ‡ (see below)",
+      "raw": "17 (m) (see below)",
       "value": 17,
       "range": null,
       "unarmored": null,
@@ -27,8 +27,13 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 touch + disease",
-      "parsed": null,
+      "raw": "1 touch",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "touch"
+        }
+      ],
       "note": null
     },
     "damage": {
@@ -95,14 +100,14 @@
     }
   },
   "description": [
-    "Mummies are undead monsters, linen-wrapped preserved corpses animated through the auspices of dark desert gods best forgotten. Most mummies are 5 to 6 feet tall and weigh about 120 pounds.",
-    "As they are undead, mummies are immune to sleep, charm and hold magic. They can only be injured by spells, fire, or magical weapons; furthermore, magic weapons do only half damage, while any sort of fire-based attack does double damage. Those injured by mummy attacks will contract mummy rot, a disease that prevents normal or magical healing; a cure disease spell must be applied to the victim before he or she may again regain hit points."
+    "Mummies are undead monsters, magically animated corpses wrapped in burial cloths. They are normally man-sized, but due to their desiccation one will normally not weigh more than about 100 pounds.",
+    "As they are undead, mummies are immune to sleep, charm, and hold magic. They can only be injured by spells, fire, or magical weapons; furthermore, magic weapons do only half damage, while any sort of fire-based attack does double damage. Those injured by mummy attacks will contract mummy rot, a disease that prevents normal or magical healing; a cure disease spell must be applied to the victim before they may again regain hit points."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Mummy*",
+    "book_release": 142,
+    "heading": "Mummy",
     "variant_label": null,
     "page": 107,
     "page_valid_for_release": 107,

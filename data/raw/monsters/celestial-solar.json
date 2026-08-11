@@ -79,9 +79,9 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "E",
+      "raw": "V",
       "types": [
-        "E"
+        "V"
       ],
       "note": null
     },
@@ -99,7 +99,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Celestial, Solar",
     "variant_label": null,
     "page": 17,

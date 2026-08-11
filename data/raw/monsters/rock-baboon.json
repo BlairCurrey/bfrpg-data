@@ -27,35 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 club/1 bite",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "club"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "1 club or 1 fist, 1 bite",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d4",
+      "raw": "1d6 club or 1d4 fist, 1d4 bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
+          "label": "club or 1d4 fist, 1d4 bite"
         }
       ],
       "note": null
@@ -118,7 +102,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Rock Baboon",
     "variant_label": null,
     "page": 112,

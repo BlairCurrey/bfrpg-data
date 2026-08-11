@@ -8,8 +8,8 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "16",
-      "value": 16,
+      "raw": "18",
+      "value": 18,
       "range": null,
       "unarmored": null,
       "hit_only_by": null,
@@ -27,26 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 beak/1 wings or 1 feather throw",
+      "raw": "1 beak, 1 wings or 1 feather throw",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d6 or 1d4",
+      "raw": "1d4 beak, 1d6 wing, 1d4 feather",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "or 1d4"
+          "label": "beak, 1d6 wing, 1d4 feather"
         }
       ],
       "note": null
@@ -119,7 +112,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Bronze Bird",
     "variant_label": null,
     "page": 14,

@@ -84,9 +84,9 @@
       "note": null
     },
     "xp": {
-      "raw": "25 - 240",
-      "value": 25,
-      "note": "- 240"
+      "raw": "1 HD 25, 2 HD 75 3 HD 145, 4 HD 240",
+      "value": 1,
+      "note": "HD 25, 2 HD 75 3 HD 145, 4 HD 240"
     }
   },
   "description": [
@@ -97,7 +97,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Water Termite, Giant",
     "variant_label": null,
     "page": 125,

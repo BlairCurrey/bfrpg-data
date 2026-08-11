@@ -27,31 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 horns or hooves",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "horns or hooves"
-        }
-      ],
+      "raw": "1 horns or 2 hooves",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6 or 1d4",
+      "raw": "1d6 horn, 1d4 hoof",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "or 1d4"
+          "label": "horn, 1d4 hoof"
         }
       ],
       "note": null
@@ -105,12 +93,12 @@
     }
   },
   "description": [
-    "Dwarves are known for their War Rams, which are specifically bred for strength and aggression. It attacks with either its great horns (needing a short run or charge) or with its hooves. Like the mundane breeds of ram, a war ram can negotiate rocky terrain with ease. The climbing speed listed above assumes its native terrain of rocky slopes; a war ram cannot climb walls, trees, or other objects in the traditional sense."
+    "Dwarves are known for their War Rams, which are specifically bred for strength and aggression. It attacks with either its great horns (needing a short run or charge) or its hooves. Like the mundane breeds of ram, a war ram can negotiate rocky terrain with ease. The climbing speed listed above assumes its native terrain of rocky slopes and cliffsides; a war ram cannot climb walls, trees, or other objects in the traditional sense."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Ram, War",
     "variant_label": null,
     "page": 60,

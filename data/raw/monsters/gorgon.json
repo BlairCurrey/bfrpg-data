@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d6 or petrification",
+      "raw": "2d6 gore, petrification breath",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": "or petrification"
+          "label": "gore, petrification breath"
         }
       ],
       "note": null
@@ -90,13 +90,13 @@
     }
   },
   "description": [
-    "Gorgons are magical monsters resembling bulls made of iron. Their breath can turn living creatures to stone; it covers an area 60' long by 10' wide, and can be used as many times per day as the monster has hit dice, but no more often than every other round. A save vs. Petrification is allowed to resist.",
-    "A typical gorgon stands over 6 feet tall at the shoulder, measures 8 feet from snout to tail, and weighs about 4,000 pounds. Gorgons are nothing if not aggressive. They attack intruders on sight, attempting to gore or petrify them. There is no way to calm these furious creatures, and they are impossible to domesticate."
+    "Gorgons are magical monsters resembling cattle made of iron. Their breath can turn living creatures to stone; it covers an area 60' long by 10' wide, and can be used as many times per day as the monster has hit dice, but no more often than every other round. A save vs. Petrify is allowed to resist.",
+    "An adult male (bull) gorgon weighs up to 4,500 pounds and can be as much as 7 feet tall at the shoulder and up to 9 feet long. Females (cows) will be a bit smaller, perhaps no more than 6 feet at the shoulder and 8 feet long with a weight of around 4,000 pounds. However, their combat statistics are much the same as the males. Any group of more than one gorgon will consist of one bull with the rest being cows."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Gorgon",
     "variant_label": null,
     "page": 93,

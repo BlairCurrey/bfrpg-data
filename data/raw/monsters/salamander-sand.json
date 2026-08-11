@@ -15,8 +15,8 @@
       "value": 18,
       "range": null,
       "unarmored": null,
-      "hit_only_by": null,
-      "note": "(m)"
+      "hit_only_by": "magic",
+      "note": null
     },
     "hit_dice": {
       "raw": "7* (+4)",
@@ -30,24 +30,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 bite",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "1 bite, 1 transform stone to sand",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6 + petrification",
+      "raw": "1d6 bite, save or trapped in sand",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "+ petrification"
+          "label": "bite, save or trapped in sand"
         }
       ],
       "note": null
@@ -106,22 +101,25 @@
     }
   },
   "description": [
-    "Salamanders are large, lizard-like elemental creatures. They arrive through the conjuring of nature forces by high-level Magic-Users. Due to their highly magical nature, they cannot be harmed by non-magical weapons.",
-    "Sand Salamanders come from the Element of Earth. A sand salamander resembles a giant sea turtle with six flippers and a serpentine neck and head, with scales of varying shades of gray or brown.",
-    "The sand salamander's most feared attack is its bite; anyone bitten by one must save vs. Petrify or be turned to stone. In addition to attacking, a sand salamander can temporarily transform any stone within a 20 feet radius into sand. Characters in the affected area must save vs. Paralysis each round in order to move through the sand, and if the save is successful, the character is still reduced to half his or her normal movement.",
-    "A sand salamander is immune to piercing attacks and suffers half damage from cutting attacks. It is intelligent and can speak the language of the Element of Earth; many may also know Elvish, Common, or Dragon."
+    "Salamanders are large, lizard-like creatures from the elemental planes. They are sometimes found on the material plane; they can arrive through naturally-occurring dimensional rifts, or they may be summoned by high-level Magic-Users. Due to their highly magical nature, they cannot be harmed by non-magical weapons.",
+    "Flame, frost, and lightning salamanders hate each other, and each type will attack the others on sight in preference to any other nearby foe.",
+    "Sand salamanders come from the Elemental Plane of Earth. A sand salamander resembles a giant sea turtle with six flippers and a serpentine neck and head, with scales of varying shades of gray or brown.",
+    "The sand salamander's most feared attack is its bite, for any living creature bitten by one must save vs. Petrify or be turned to stone. In addition to attacking, a sand salamander can temporarily transform any stone within a 20 foot radius into sand. Characters in the affected area must save vs. Paralysis each round in order to move through the sand, and if the save is successful, the character is still reduced to half their normal movement. Whenever the sand salamander moves out of range, the sand \"congeals\" back into stone, and any character in the affected area must save vs. Paralysis or become trapped. Extraction of a trapped person may take quite a long time, chipping and hammering at the stone to break it apart.",
+    "A sand salamander is immune to piercing attacks (such as spears or arrows) and suffers half damage from cutting attacks. It is intelligent and can speak the language of the Plane of Earth; many may also know Elvish, Common, or Dragon."
   ],
   "tables": [],
   "provenance": {
-    "book": "fg2",
-    "book_release": 49,
-    "heading": "Salamander, Sand*",
+    "book": "core",
+    "book_release": 142,
+    "heading": "Salamander, Sand",
     "variant_label": null,
-    "page": 65,
-    "page_valid_for_release": 32,
+    "page": null,
+    "page_valid_for_release": null,
     "index_names": [
       "Salamander, Sand*"
     ],
-    "duplicated_in": []
+    "duplicated_in": [
+      "fg2"
+    ]
   }
 }

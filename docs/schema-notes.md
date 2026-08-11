@@ -45,10 +45,11 @@ entries (`Elemental, Air (Device)` is its own line).
   `elemental-air-staff`). Published ids are never renamed or reissued; a
   wrong id gets an entry in `data/aliases.json` mapping old → new.
 
-The special-weapon asterisk (`Wight*`) is *not* part of `name`; it is parsed
-to `flags.special_weapon_required`. It is notation, not a name — the index
-and the books are inconsistent about carrying it, and two spellings of the
-same monster would otherwise produce two ids.
+The special-weapon marker is *not* part of `name`; it is parsed to
+`flags.special_weapon_required`. It is notation, not a name — the field
+guides print it as a name asterisk (`Wight*`), the 4E core as `(s)`/`(m)` on
+Armor Class — and two spellings of the same monster would otherwise produce
+two ids.
 
 ## Raw-alongside-parsed
 
@@ -66,8 +67,9 @@ Field-specific notes:
   (`hit_points`), `1d4 Hit Points` (`hit_points_dice`), `½` (`value: 0.5`),
   `7 to 9` (`range`), XP asterisks (`special_ability_stars`), and attack-
   bonus overrides `12* (+10)` (`attack_bonus`).
-- `armor_class`: parenthesized unarmored AC, `†` → `hit_only_by:
-  "silver_or_magic"`, `‡` → `"magic"`, ranges (`18 to 20`).
+- `armor_class`: parenthesized unarmored AC, ranges (`18 to 20`), and the
+  special-weapon notations of both editions: `†`/`(s)` → `hit_only_by:
+  "silver_or_magic"`, `‡`/`(m)` → `"magic"`.
 - `movement`: ordered `modes`; the unlabeled first mode is `walk`;
   parenthesized values are `encounter_feet`.
 - `no_appearing`: `dungeon` (unlabeled first value) / `wild` / `lair`.
@@ -76,8 +78,19 @@ Field-specific notes:
 - `attacks`/`damage`: best-effort `parsed` arrays, null for `-- special --`
   and friends.
 
-`stats.treasure_type` is optional (not in `required`): at least one printed
-stat block omits the row entirely.
+`stats.treasure_type` and `stats.no_appearing` are optional (not in
+`required`): at least one printed stat block omits the Treasure Type row
+entirely (Beasts of Burden), and one prints a blank No. Appearing cell (the
+Bison column). A blank cell is an absent stat, not an empty value.
+
+## Cross-book duplicates
+
+When the same monster is printed in two books (the 4E core absorbed several
+Field Guide monsters), the dataset keeps **one record** — the core printing —
+with the other books listed in `provenance.duplicated_in` and their index
+entries merged into `index_names`. Record naming consults the index across
+books so both printings compose the same id and can be recognized as one
+monster.
 
 ## Provenance
 

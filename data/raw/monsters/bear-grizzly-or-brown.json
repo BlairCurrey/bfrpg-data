@@ -30,34 +30,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite + hug",
+      "raw": "2 claws, 1 bite + hug",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/1d8 + 2d8 hug",
+      "raw": "1d4 claw, 1d8 bite, 2d8 hug",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8,
-            "mod": 2
-          },
-          "label": "d8 hug"
+          "label": "claw, 1d8 bite, 2d8 hug"
         }
       ],
       "note": null
@@ -112,12 +97,12 @@
   },
   "description": [
     "Bears attack by rending opponents with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
-    "These massive carnivores weigh more than 1,800 pounds and stand nearly 9 feet tall when they rear up on their hind legs. They are bad-tempered and territorial."
+    "Brown bears are huge, carnivorous, and aggressive. An adult male weighs 400 to 800 pounds and four feet high at the shoulder; females are slightly smaller, but just as bloodthirsty."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Bear, Grizzly (or Brown)",
     "variant_label": null,
     "page": 59,

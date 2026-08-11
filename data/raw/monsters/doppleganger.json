@@ -27,24 +27,24 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 fist",
+      "raw": "1 fist or by weapon",
       "parsed": [
         {
           "count": 1,
-          "label": "fist"
+          "label": "fist or by weapon"
         }
       ],
       "note": null
     },
     "damage": {
-      "raw": "1d12 or by weapon",
+      "raw": "1d12 fist, 1d6 or by weapon",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 12
           },
-          "label": "or by weapon"
+          "label": "fist, 1d6 or by weapon"
         }
       ],
       "note": null
@@ -103,14 +103,14 @@
     }
   },
   "description": [
-    "Dopplegangers are strange beings that are able to take on the shapes of those they encounter; they can also read minds (as the spell, ESP, but with no limit of duration). In its natural form, the creature looks more or less humanoid, but slender and frail, with gangly limbs and half-formed features. The flesh is pale and hairless. Its large, bulging eyes are yellow with slitted pupils. A doppleganger is hardy, with a natural agility not in keeping with its frail appearance. In its natural form a doppleganger is about 5½ feet tall and weighs about 150 pounds.",
-    "Dopplegangers make excellent use of their natural mimicry to stage ambushes, bait traps, and infiltrate humanoid society. Although not usually evil, they are interested only in themselves and regard all others as playthings to be manipulated and deceived.",
-    "When in its natural form, a doppleganger strikes with its powerful fists. In the shape of a warrior or some other armed person, it attacks with whatever weapon is appropriate. In such cases, it uses its mind reading power to employ the same tactics and strategies as the person it is impersonating."
+    "Dopplegangers are weird humanoid creatures who are able to take on the appearance of nearly any other humanoid ranging from 3 feet up to 7 feet in height. They can also read minds (as the spell, mind reading, but with unlimited duration), an ability that can even be used to speak any language known to the creature whose mind is being read. In their natural form (which few creatures ever see) they are pale and pasty looking, slim, around 5½ feet tall and weighing about 150 pounds. Their features look unformed and incomplete.",
+    "Dopplegangers wish to live a life of ease, and in pursuit of that goal they will seek to take the place of any character they meet who they believe can help them get that kind of life. This usually means separating the victim from any allies and quietly killing them. While a doppleganger can duplicate the appearance of the clothing and equipment worn by a creature, such items are part of the creature and cannot, for example, be laid down or handed to someone. Taking the clothing and equipment of a victim is thus the preferred tactic.",
+    "A doppleganger can mimic the sound of the voice of any living creature as well as the appearance of any humanoid. Their mind reading ability will be used to help them behave like the person they have replaced."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Doppleganger",
     "variant_label": null,
     "page": 69,

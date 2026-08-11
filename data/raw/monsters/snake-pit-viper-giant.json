@@ -1,0 +1,126 @@
+{
+  "id": "snake-pit-viper-giant",
+  "name": "Snake, Pit Viper, Giant",
+  "sort_name": "snake pit viper giant",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "snake-pit-viper",
+    "name": "Snake, Pit Viper (and Rattlesnake)"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "15",
+      "value": 15,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "2*",
+      "value": 2,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 bite",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "bite"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "1d8 + poison",
+      "parsed": [
+        {
+          "dice": {
+            "n": 1,
+            "sides": 8
+          },
+          "label": "+ poison"
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "40'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 40.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1d2, Wild 1d2, Lair 1d2",
+      "dungeon": {
+        "n": 1,
+        "sides": 2
+      },
+      "wild": {
+        "n": 1,
+        "sides": 2
+      },
+      "lair": {
+        "n": 1,
+        "sides": 2
+      },
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 2",
+      "class_name": "Fighter",
+      "level": 2,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "8",
+      "value": 8,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "100",
+      "value": 100,
+      "note": null
+    }
+  },
+  "description": [
+    "Pit vipers are highly venomous snakes. There are many varieties ranging in size from 2' to 12' at adulthood; the statistics above are for an \"average\" variety which reaches about 9' in length. Giant-sized pit vipers are much bigger, and range from 14' to 20' in length at adulthood.",
+    "Those bitten by a pit viper must save vs. Poison or die.",
+    "Pit vipers are named for the thermally sensitive \"pits\" between their eyes and nostrils. These are used to detect birds, mammals, and lizards, the natural prey of these snakes. Even though lizards are cold-blooded, pit vipers can still sense them because their temperature is often slightly higher or lower than their surroundings.",
+    "Rattlesnakes are a variety of pit viper; in addition to the details given above, a rattlesnake has a rattle (from which it gets its name) at the end of its tail. The rattle is used to warn away larger creatures."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Snake, Pit Viper (and Rattlesnake)",
+    "variant_label": "Giant",
+    "page": 117,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Snake, Pit Viper",
+      "Snake, Giant Rattlesnake"
+    ],
+    "duplicated_in": []
+  }
+}

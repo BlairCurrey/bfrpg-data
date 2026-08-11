@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "15 ‡",
+      "raw": "15 (m)",
       "value": 15,
       "range": null,
       "unarmored": null,
@@ -27,53 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite/1 horn",
-      "parsed": [
-        {
-          "count": 2,
-          "label": "claws"
-        },
-        {
-          "count": 1,
-          "label": "bite"
-        },
-        {
-          "count": 1,
-          "label": "horn"
-        }
-      ],
+      "raw": "2 claws, 1 bite, 1 horn",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/1d6/1d4",
+      "raw": "1d4 claw, 1d6 bite, 1d4 horn",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
+          "label": "claw, 1d6 bite, 1d4 horn"
         }
       ],
       "note": null
@@ -138,14 +104,14 @@
     }
   },
   "description": [
-    "Gargoyles are demonic-looking winged humanoid monsters with gray stone-like skin. They are often mistaken for winged stone statues, for they can remain still indefinitely without moving. Gargoyles use this disguise to ambush their foes, surprising on 1-4 on 1d6 if their foes do not otherwise suspect them. They are cruel monsters, inflicting pain on other creatures for the sole purpose of enjoyment.",
-    "Gargoyles require no food, water, or air. Due to their highly magical nature, they can only be harmed by magical weapons."
+    "Gargoyles are demonic-looking winged humanoid monsters with gray stone-like skin. They can remain still for an extended period, and are thus often mistaken for stone statues. Gargoyles use this disguise to ambush their foes, surprising on 1-4 on 1d6 if their foes do not otherwise suspect them. They are cruel monsters, inflicting pain on other creatures for the sole purpose of enjoyment.",
+    "Gargoyles can go for very long periods of time, on the order of decades, without air or sustenance. Due to their highly magical nature, they can only be harmed by magical weapons."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
-    "heading": "Gargoyle*",
+    "book_release": 142,
+    "heading": "Gargoyle",
     "variant_label": null,
     "page": 81,
     "page_valid_for_release": 107,

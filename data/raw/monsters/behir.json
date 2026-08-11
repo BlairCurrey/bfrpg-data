@@ -27,33 +27,19 @@
       "note": "(AB +10)"
     },
     "attacks": {
-      "raw": "1 bite/constriction/6 claws or breath",
+      "raw": "1 bite+constriction, 6 claws or breath",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "2d10/1d8/1d4(x6) or breath",
+      "raw": "2d10 bite, 1d8 constriction, 1d4 claw, or breath",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 10
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": "(x6) or breath"
+          "label": "bite, 1d8 constriction, 1d4 claw, or breath"
         }
       ],
       "note": null
@@ -71,13 +57,16 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "1d2",
+      "raw": "1d2, Lair 1d2",
       "dungeon": {
         "n": 1,
         "sides": 2
       },
       "wild": null,
-      "lair": null,
+      "lair": {
+        "n": 1,
+        "sides": 2
+      },
       "note": null
     },
     "save_as": {
@@ -106,13 +95,13 @@
     }
   },
   "description": [
-    "The Behir is a serpentine monster that can slither like a snake or use its dozen legs to move with considerable speed. A behir is around 40 feet long and weighs about 4,000 pounds. The coloration of a behir ranges from ultramarine to deep blue with bands of gray-brown. A behirs often knows the common language of the region.",
+    "The Behir is a serpentine monster that can slither like a snake or use its dozen legs to move with considerable speed. A behir is around 40 feet long and weighs about 4,000 pounds. The coloration of a behir ranges from ultramarine to deep blue with bands of gray-brown. A behir often knows the common language of the region.",
     "A behir will bite its foe and then coil around it. On following rounds, the behir causes 1d8 points of constriction damage and rakes at the victim with 6 of its claws for 1d4 points of damage each. Alternatively, a behir can swallow whole a small or medium-sized creature that it has bitten. The swallowed creature takes 1d8 points of damage each round. The swallowed creature may attempt to cut its way out using a small edged weapon such as a dagger to deal 20 points of damage to the behir's insides (AC 15). The behir may swallow multiple creatures and each must cut their own way out. A behir can breathe forth a bolt of lightning once every 10 rounds, dealing 7d6 points of damage to all in its path (20 ft. long x 5 ft. wide). Those struck may save vs. Dragon Breath for half damage."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Behir",
     "variant_label": null,
     "page": 10,

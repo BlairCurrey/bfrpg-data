@@ -37,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d6",
+      "raw": "2d6 bite",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -109,7 +109,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Beetle, Giant Tiger",
     "variant_label": null,
     "page": 60,

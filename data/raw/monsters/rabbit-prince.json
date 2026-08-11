@@ -96,12 +96,12 @@
     "The Rabbit Prince appears as a four foot tall, bipedal rabbit dressed in ruined finery, wearing an old crown and wielding a broken sword. A rabbit prince will roam the wilderness, occasionally attacking farming villages. It has a deep hatred for predators and will defend fellow (ordinary) rabbits from any attackers it sees.",
     "The rabbit prince attacks with supernatural strength, moving rapidly and erratically so that anyone trying to attack with ranged weapons suffers a -2 penalty to his or her attack roll. In addition to normal movement, a rabbit prince can leap up to 20 feet and still make an attack in the same round.",
     "Instead of attacking, a rabbit prince may rapidly thump its foot loudly upon the ground. Anyone within 20 feet must save vs. Paralysis or be unable to cast spells for the remainder of that round (but other actions are still possible). Any spells which would be cast simultaneously with the rabbit prince's initiative are lost, just as if the caster had been attacked.",
-    "A rabbit prince is a solitary creature, almost never found in each others' company."
+    "A rabbit prince is a solitary creature, almost never found in the company of another of its kind."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Rabbit Prince",
     "variant_label": null,
     "page": 59,

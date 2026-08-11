@@ -37,15 +37,8 @@
       "note": null
     },
     "damage": {
-      "raw": "1d8/1d8 + poison",
+      "raw": "1d8 + poison",
       "parsed": [
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
-        },
         {
           "dice": {
             "n": 1,
@@ -102,12 +95,12 @@
     }
   },
   "description": [
-    "A Giant Two-Headed Snake is rarely surprised, as at least one head is usually alert. Each head can attack an individual target, although the targets have to be close to each other. Its poison is quite potent, and saves are made with a -2 penalty."
+    "A Giant Two-Headed Snake has a shell 8 to 10 feet in diameter. It is rarely surprised, as at least one head is usually alert. Each head can attack an individual target, although the targets have to be close to each other. Its poison is quite potent, and saves are made with a -2 penalty."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Snake, Giant Two-Headed",
     "variant_label": null,
     "page": 70,

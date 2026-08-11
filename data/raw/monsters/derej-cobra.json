@@ -92,12 +92,12 @@
     }
   },
   "description": [
-    "A Derej Cobra's poison increases in virulence every time it hits. A derej cobra rolls 1d4 points of damage for its first hit, 1d6 for its second hit, and so on up to 1d12; after 1d12, the damage becomes 2d6, then 2d8, then 2d10. This increased damage potential is reduced 1 die level per turn after combat ends, to a minimum of 1d4."
+    "A Derej Cobra's bite increases in damage every time it strikes. A derej cobra rolls 1d4 points of damage for its first hit, 1d6 for its second hit, and so on up to 1d12; after 1d12, the damage becomes 2d6, then 2d8, then 2d10. This increased damage potential is reduced 1 die level per turn after combat ends, to a minimum of 1d4."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Derej Cobra",
     "variant_label": null,
     "page": 24,

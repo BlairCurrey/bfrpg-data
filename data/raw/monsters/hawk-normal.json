@@ -19,18 +19,15 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "1d4 Hit Points",
-      "value": null,
+      "raw": "½ (1d4 hit points)",
+      "value": 0.5,
       "modifier": null,
       "hit_points": null,
-      "hit_points_dice": {
-        "n": 1,
-        "sides": 4
-      },
+      "hit_points_dice": null,
       "range": null,
       "special_ability_stars": 0,
       "attack_bonus": null,
-      "note": null
+      "note": "(1d4 hit points)"
     },
     "attacks": {
       "raw": "1 claw or bite",
@@ -43,14 +40,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d2",
+      "raw": "1d2 claw or bite",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 2
           },
-          "label": null
+          "label": "claw or bite"
         }
       ],
       "note": null
@@ -104,13 +101,14 @@
     }
   },
   "description": [
-    "Hawks are similar to eagles but slightly smaller, being 1 to 2 feet long with wingspans of 6 feet or less.",
-    "Giant hawks are 4 to 6 feet long, with wingspans of 12 feet or more; they can carry off creatures of Halfling size or smaller."
+    "Normal hawks (or falcons) are raptors, predatory birds that typically subsist on small snakes and other vermin. Most have wingspans of less than 5 feet and a body length of no more than 2 feet.",
+    "Giant hawks are 4 to 6 feet long, with wingspans of 12 feet or more; they can carry off creatures of Halfling size or smaller.",
+    "All hawks will shy away from combat with any creature of equal or greater size, unless forced or cornered or their eggs or offspring are threatened."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Hawk",
     "variant_label": "Normal",
     "page": 96,

@@ -32,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6(x6) + special",
+      "raw": "1d6 + special",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": "(x6) + special"
+          "label": "+ special"
         }
       ],
       "note": null
@@ -93,7 +93,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Gibbering Mouther",
     "variant_label": null,
     "page": 34,

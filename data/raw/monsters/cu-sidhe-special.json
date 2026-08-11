@@ -3,7 +3,7 @@
   "name": "Cu-Sidhe, Special",
   "sort_name": "cu sidhe special",
   "flags": {
-    "special_weapon_required": false
+    "special_weapon_required": true
   },
   "family": {
     "id": "cu-sidhe",
@@ -11,7 +11,7 @@
   },
   "stats": {
     "armor_class": {
-      "raw": "16 †",
+      "raw": "16 (s)",
       "value": 16,
       "range": null,
       "unarmored": null,
@@ -105,9 +105,9 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Cu-Sidhe",
-    "variant_label": "Special",
+    "variant_label": "Special*",
     "page": 21,
     "page_valid_for_release": 31,
     "index_names": [

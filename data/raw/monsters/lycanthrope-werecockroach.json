@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "15 †",
+      "raw": "15 (s)",
       "value": 15,
       "range": null,
       "unarmored": null,
@@ -117,7 +117,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Lycanthrope, Werecockroach*",
     "variant_label": null,
     "page": 47,

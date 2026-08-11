@@ -1,9 +1,13 @@
 name: Release
 
-# Tag-triggered, no local builds ever: push a tag `v<VERSION>` matching the
-# VERSION file and this workflow fetches sources (verifying sha256 against the
-# manifest — upstream republishes silently), extracts, validates, diffs
+# Tag-triggered: push a tag `v<VERSION>` matching the VERSION file and this
+# workflow validates the committed data through every build gate, diffs
 # against the previous release, and publishes GitHub Release + npm + PyPI.
+#
+# The source ODTs are provided manually and are not committed, so the release
+# builds from the committed, extraction-verified data/ tree. When the sources
+# are available via the CI cache, extraction is re-run here as an extra
+# consistency check.
 
 on:
   push:
@@ -31,11 +35,26 @@ jobs:
           test "v$(cat VERSION)" = "${GITHUB_REF_NAME}" || {
             echo "tag ${GITHUB_REF_NAME} != VERSION $(cat VERSION)"; exit 1; }
 
-      - name: Fetch sources (sha256-verified, fail loudly on mismatch)
-        run: uv run python extract/fetch.py
+      - name: Restore source ODTs (if previously cached)
+        uses: actions/cache@v4
+        with:
+          path: sources/odt
+          key: odt-${{ hashFiles('sources/manifest.toml') }}
 
-      - name: Extract and verify committed data
+      - name: Check whether sources are available
+        id: sources
         run: |
+          if ls sources/odt/*.odt >/dev/null 2>&1; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "source ODTs not available; releasing from committed data"
+          fi
+
+      - name: Verify sources and re-extract
+        if: steps.sources.outputs.present == 'true'
+        run: |
+          uv run python extract/verify.py
           uv run python extract/index.py
           uv run python extract/monsters.py
           git diff --exit-code data/
@@ -79,7 +98,7 @@ jobs:
             --notes-file dist/RELEASE_NOTES.md \
             dist/bestiary.json dist/bestiary.ndjson dist/bfrpg.sqlite \
             dist/diff.json dist/SHA256SUMS dist/schema-bundled.json \
-            /tmp/monsters.tar.gz LICENSE.data ATTRIBUTION.md
+            dist/datapackage.json /tmp/monsters.tar.gz LICENSE.data ATTRIBUTION.md
 
       - name: Publish npm
         working-directory: dist/npm

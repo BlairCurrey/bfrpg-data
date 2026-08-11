@@ -11,7 +11,7 @@
   },
   "stats": {
     "armor_class": {
-      "raw": "19 ‡",
+      "raw": "19 (m)",
       "value": 19,
       "range": null,
       "unarmored": null,
@@ -35,7 +35,7 @@
       "note": null
     },
     "damage": {
-      "raw": "1d10+4/1d10+4 or 1d6+poison",
+      "raw": "1d10+4 claw or 1d6+poison sting",
       "parsed": [
         {
           "dice": {
@@ -43,15 +43,7 @@
             "sides": 10,
             "mod": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 10,
-            "mod": 4
-          },
-          "label": "or 1d6+poison"
+          "label": "claw or 1d6+poison sting"
         }
       ],
       "note": null
@@ -75,11 +67,11 @@
       "note": null
     },
     "no_appearing": {
-      "raw": "Varies",
-      "dungeon": null,
+      "raw": "1",
+      "dungeon": 1,
       "wild": null,
       "lair": null,
-      "note": "Varies"
+      "note": null
     },
     "save_as": {
       "raw": "Cleric: 12",
@@ -112,7 +104,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Bone Horror*",
     "variant_label": "Greater",
     "page": 13,

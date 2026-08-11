@@ -32,7 +32,7 @@
       "note": null
     },
     "damage": {
-      "raw": "grab or 2d6",
+      "raw": "tongue grab or 2d6 bite",
       "parsed": null,
       "note": null
     },
@@ -91,7 +91,7 @@
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Lizard, Giant Horned Chameleon",
     "variant_label": null,
     "page": 101,

@@ -37,12 +37,12 @@
       "note": null
     },
     "damage": {
-      "raw": "1d6",
+      "raw": "1d4",
       "parsed": [
         {
           "dice": {
             "n": 1,
-            "sides": 6
+            "sides": 4
           },
           "label": null
         }
@@ -97,7 +97,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Derej Rat",
     "variant_label": null,
     "page": 24,

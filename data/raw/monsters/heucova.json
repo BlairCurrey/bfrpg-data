@@ -8,7 +8,7 @@
   "family": null,
   "stats": {
     "armor_class": {
-      "raw": "16 †",
+      "raw": "16 (s)",
       "value": 16,
       "range": null,
       "unarmored": null,
@@ -32,21 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4 or by weapon",
+      "raw": "1d4 claw or by weapon",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": "or by weapon"
+          "label": "claw or by weapon"
         }
       ],
       "note": null
@@ -107,12 +100,12 @@
   "description": [
     "A Heucova is a Cleric who has been cursed to undeath for his or her faithlessness. It resembles a skeleton wrapped in old, tattered robes or rusting armor. Small points of red light can be seen in each of its empty eye sockets. A heucova speaks and reads all the languages it knew in life.",
     "A heucova is a cowardly combatant, preferring to set up traps and ambushes for potential interlopers. It will attack Clerics before anyone else. Those struck by the heucova's claws must save vs. Poison or contract a terrible wasting disease. Each day the target takes 1d3 points of Constitution damage. Those reduced to 0 Constitution die, and rise as a zombie on the following day, under the control of the heucova. A cure disease spell must be used to prevent death. Ability points lost due to a heucova's disease return at a rate of 1 per day of complete rest. All heucova are capable of casting spells as a Cleric (level 1d4+1), however these spells are always reversed.",
-    "A heucova can be Turned by a Cleric (as a wight), and like all undead are immune to sleep, charm, and hold spells. A heucova can only harmed by silver or magical weapons. In addition, it takes 1d6 points of damage from the touch of a holy symbol."
+    "A heucova can be Turned by a Cleric (as a wight), and like all undead are immune to sleep, charm, and hold spells. A heucova can only be harmed by silver or magical weapons. In addition, it takes 1d6 points of damage from the touch of a holy symbol."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Heucova*",
     "variant_label": null,
     "page": 38,

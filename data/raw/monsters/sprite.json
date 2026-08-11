@@ -16,18 +16,15 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "1d4 Hit Points *",
-      "value": null,
+      "raw": "½ (1d4 hit points) *",
+      "value": 0.5,
       "modifier": null,
       "hit_points": null,
-      "hit_points_dice": {
-        "n": 1,
-        "sides": 4
-      },
+      "hit_points_dice": null,
       "range": null,
       "special_ability_stars": 1,
       "attack_bonus": null,
-      "note": null
+      "note": "(1d4 hit points)"
     },
     "attacks": {
       "raw": "1 dagger or 1 spell",
@@ -35,14 +32,14 @@
       "note": null
     },
     "damage": {
-      "raw": "1d4 or by spell",
+      "raw": "1d4 dagger or by spell",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": "or by spell"
+          "label": "dagger or by spell"
         }
       ],
       "note": null
@@ -107,13 +104,13 @@
     }
   },
   "description": [
-    "Sprites are reclusive fey creatures, looking like tiny elves just a foot tall with dragonfly-like wings. They go out of their way to fight evil and ugliness and to protect their homelands. Sprites fight their opponents with spell-like abilities and pint-sized weaponry. They prefer ambushes and other trickery over direct confrontation.",
-    "Five sprites acting together can cast remove curse, or its reversed form bestow curse, once per day. The latter spell is often used as an attack."
+    "Sprites are reclusive fey creatures which resemble tiny elves just a foot tall with dragonfly-like wings. Though they may act as tricksters on occasion, they hate all forms of evil and ugliness, fighting all such foes with their tiny weapons and their magical abilities. Sprites are clever but they are not deep thinkers, and sometimes can be fooled into helping an evil creature or harming a good one due to their natural belief that evil is ugly and ugly is evil.",
+    "Five sprites acting together can cast remove curse, or its reversed form bestow curse, once per day."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Sprite",
     "variant_label": null,
     "page": 119,

@@ -37,14 +37,14 @@
       "note": null
     },
     "damage": {
-      "raw": "2d4",
+      "raw": "2d4 bite",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 4
           },
-          "label": null
+          "label": "bite"
         }
       ],
       "note": null
@@ -101,13 +101,13 @@
     }
   },
   "description": [
-    "These luminous nocturnal insects are prized by miners and adventurers. They have two glands, one above each eye, that produce a red glow. The glands’ luminosity persists for 1d6 days after removal from the beetle, illuminating a roughly circular area with a 10-foot radius.",
-    "Giant fire beetles are about 2 feet long. They are normally timid but will fight if cornered. Like most beetles, they have more or less the same visual acuity in all directions, and thus suffer no penalty to Armor Class when attacked from behind."
+    "Giant fire beetles are huge, being 18 to 30 inches long, and have shiny black carapaces. Each has a pair of glowing red organs located just below their eyes which illuminate a radius of 10 feet around the creature. These glands continue to glow for 1d6 days after one is killed, and may be removed and used for illumination by any adventurers not too squeamish to do so.",
+    "They are normally timid but will fight if cornered. Like most beetles, they have more or less the same visual acuity in all directions, and thus those who attack them from behind receive no bonus to do so."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Beetle, Giant Fire",
     "variant_label": null,
     "page": 60,

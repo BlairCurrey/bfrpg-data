@@ -3,7 +3,7 @@
   "name": "Mithridatium Bush",
   "sort_name": "mithridatium bush",
   "flags": {
-    "special_weapon_required": false
+    "special_weapon_required": true
   },
   "family": null,
   "stats": {
@@ -12,8 +12,8 @@
       "value": 11,
       "range": null,
       "unarmored": null,
-      "hit_only_by": null,
-      "note": "(s)"
+      "hit_only_by": "silver_or_magic",
+      "note": null
     },
     "hit_dice": {
       "raw": "3*",

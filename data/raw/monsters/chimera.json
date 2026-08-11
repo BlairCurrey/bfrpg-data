@@ -27,47 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/3 heads + special",
+      "raw": "2 claws, 1 lion bite, 1 goat horns, 1 dragon bite or breath",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d4/1d4/2d4/2d4/3d4 + special",
+      "raw": "1d4 claw, 2d4 bite (lion or dragon), 1d8 horns (goat), 3d4 dragon breath",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 4
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 4
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 3,
-            "sides": 4
-          },
-          "label": "+ special"
+          "label": "claw, 2d4 bite (lion or dragon), 1d8 horns (goat), 3d4 dragon breath"
         }
       ],
       "note": null
@@ -132,13 +104,13 @@
     }
   },
   "description": [
-    "Chimeras are strange creatures having a lion's body with the heads of a lion, a goat, and a dragon, and the wings of a dragon. A chimera is about 5 feet tall at the shoulder, nearly 10 feet long, and weighs about 4,000 pounds. A chimera’s dragon head might be black, blue, green, red, or white, and has the same type of breath weapon as that sort of dragon. Regardless of type, the dragon's head breathes a 50' long cone with a 10' wide end, for 3d6 points of damage; victims may save vs. Dragon Breath for one-half damage.",
+    "Chimeras are strange creatures having a lion's body with the heads of a lion, a goat, and a dragon, and the wings of a dragon. The dragon head of a chimera could be any common dragon except cloud (i.e. desert, forest, ice, mountain, plains, or sea), and has the same type of breath weapon as that sort of dragon. Regardless of type, the dragon's head breathes a 50' long cone with a 10' wide end which inflicts 3d6 points of damage; victims may save vs. Dragon Breath for one-half damage.",
     "Chimeras are cruel and voracious. They can speak Dragon but seldom bother to do so, except when toadying to more powerful creatures."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Chimera",
     "variant_label": null,
     "page": 65,

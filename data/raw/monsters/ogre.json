@@ -27,24 +27,24 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 weapon",
+      "raw": "1 huge weapon",
       "parsed": [
         {
           "count": 1,
-          "label": "weapon"
+          "label": "huge weapon"
         }
       ],
       "note": null
     },
     "damage": {
-      "raw": "2d6",
+      "raw": "2d6 huge weapon",
       "parsed": [
         {
           "dice": {
             "n": 2,
             "sides": 6
           },
-          "label": null
+          "label": "huge weapon"
         }
       ],
       "note": null
@@ -107,13 +107,13 @@
     }
   },
   "description": [
-    "Ogres appear as large, very ugly humans. Adult ogres stand 9 to 10 feet tall and weigh 600 to 650 pounds. Their skin color ranges from dull yellow to dull brown. Their clothing consists of poorly cured furs and hides, which add to their naturally repellent odor. Ogres are brutish and aggressive, but inherently lazy. They employ direct attacks in combat, typically using large clubs, axes, or pole arms, generally causing 2d6 damage. If normal weapons are employed, an ogre has a +3 bonus to damage due to strength. If an ogre fights bare-handed, it does 1d8 subduing damage per hit.",
-    "One out of every six ogres will be a pack leader of 6+1 Hit Dice (500 XP). Ogres gain a +1 bonus to their morale if they are led by a pack leader. In ogre lairs of 10 or greater, there will also be an ogre bully of 8+2 Hit Dice (875 XP), with an Armor Class of 17 (13) (movement 20') and having a +4 bonus to damage due to strength. Ogre bullies generally wire together pieces of chainmail to wear over their hides. Ogres gain +2 to morale so long as the ogre bully is present (and alive)."
+    "Ogres appear as large, very ugly humans. They are brutish and aggressive, but inherently lazy. They employ direct attacks in combat, typically using large clubs, axes, or pole arms, generally causing 2d6 points of damage. If normal weapons are employed, an ogre has a +3 bonus to damage due to strength. If an ogre fights bare-handed, it does 1d8 points of subduing damage per hit.",
+    "One out of every six ogres will be a pack leader of 6+1 Hit Dice (500 XP). Ogres gain a +1 bonus to their morale if they are led by a pack leader. In ogre lairs of 10 or greater, there will also be an ogre bully of 8+2 Hit Dice (875 XP), with an Armor Class of 17 (13) (movement 20') and having a +4 bonus to damage due to strength. Ogre bullies generally wire together pieces of chainmail to wear over their hides. Ogres gain +2 to morale so long as the ogre bully leads them."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Ogre",
     "variant_label": null,
     "page": 108,

@@ -1,5 +1,11 @@
 name: CI
 
+# Lint, tests, build gates, and package assembly all run against the
+# committed data and need no source documents. The source ODTs are provided
+# manually (see sources/manifest.toml); when they are available via the
+# cache, CI additionally re-runs extraction and fails if the committed data
+# has drifted from what the extractors produce.
+
 on:
   push:
     branches: [main]
@@ -17,26 +23,39 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Cache source ODTs
+      - name: Restore source ODTs (if previously cached)
         uses: actions/cache@v4
         with:
           path: sources/odt
           key: odt-${{ hashFiles('sources/manifest.toml') }}
 
-      - name: Fetch sources (sha256-verified)
-        run: uv run python extract/fetch.py
+      - name: Check whether sources are available
+        id: sources
+        run: |
+          if ls sources/odt/*.odt >/dev/null 2>&1; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "source ODTs not available; skipping extraction drift check"
+          fi
 
       - name: Lint
         run: |
           uv run ruff check .
           uv run ruff format --check .
 
+      - name: Verify sources against manifest
+        if: steps.sources.outputs.present == 'true'
+        run: uv run python extract/verify.py
+
       - name: Regenerate index and records
+        if: steps.sources.outputs.present == 'true'
         run: |
           uv run python extract/index.py
           uv run python extract/monsters.py
 
       - name: Committed data matches extractors
+        if: steps.sources.outputs.present == 'true'
         run: git diff --exit-code data/
 
       - name: Tests

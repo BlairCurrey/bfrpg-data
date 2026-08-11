@@ -16,13 +16,13 @@
       "note": null
     },
     "hit_dice": {
-      "raw": "1+2",
+      "raw": "1+2*",
       "value": 1,
       "modifier": 2,
       "hit_points": null,
       "hit_points_dice": null,
       "range": null,
-      "special_ability_stars": 0,
+      "special_ability_stars": 1,
       "attack_bonus": null,
       "note": null
     },
@@ -89,8 +89,8 @@
       "note": null
     },
     "xp": {
-      "raw": "25",
-      "value": 25,
+      "raw": "37",
+      "value": 37,
       "note": null
     }
   },
@@ -101,7 +101,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Snake, Vort",
     "variant_label": null,
     "page": 70,

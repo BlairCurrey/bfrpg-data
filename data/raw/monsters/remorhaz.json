@@ -30,24 +30,19 @@
       "note": "(AB +11)"
     },
     "attacks": {
-      "raw": "1 bite",
-      "parsed": [
-        {
-          "count": 1,
-          "label": "bite"
-        }
-      ],
+      "raw": "1 bite (+ special on 20)",
+      "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "4d6 (7-8 HD), 5d6 (9-12 HD), or6d6 (13-14 HD)",
+      "raw": "4d6 (7-8 HD), 5d6 (9-12 HD), or6d6 (13-14 HD) (+ possible special)",
       "parsed": [
         {
           "dice": {
             "n": 4,
             "sides": 6
           },
-          "label": "(7-8 HD), 5d6 (9-12 HD), or6d6 (13-14 HD)"
+          "label": "(7-8 HD), 5d6 (9-12 HD), or6d6 (13-14 HD) (+ possible special)"
         }
       ],
       "note": null
@@ -101,14 +96,14 @@
     }
   },
   "description": [
-    "A Remorhaz is light blue in color but pulses with a reddish glow from the heat its body produces. It is a little more than 20 feet long and about 5 feet wide, and weighs about 10,000 pounds. A remorhaze hides under the snow and ice until it hears movement above it, attacking with surprise.",
+    "A Remorhaz is light blue in color but pulses with a reddish glow from the heat its body produces. It is a little more than 20 feet long and about 5 feet wide, and weighs about 10,000 pounds. A remorhaz hides under the snow and ice until it hears movement above it, attacking with surprise.",
     "On an attack roll of 20, the remorhaz swallows prey of small or medium size whole. Once inside, the opponent takes 2d8 points of bludgeoning damage plus 8d6 points of fire damage per round from the remorhaz’s gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 15). Once the victim exits, muscular action closes the hole; another swallowed opponent must cut his or her own way out.",
-    "An enraged remorhaz generates heat so intense that anything touching its body takes points of 8d6 fire damage. Creatures striking a remorhaz with natural or unarmed attacks are subject to this damage, but creatures striking with melee weapons are not. This heat can melt or char weapons; any non-magical weapon will be destroyed on a hit. Magical weapons are allowed a save vs. Dragon Breath to avoid destruction, adding any relevant attack bonus to the roll. Treasure recovered will probably be heat resistant, for obvious reasons."
+    "An enraged remorhaz generates heat so intense that anything touching its body takes 8d6 points of fire damage. Creatures striking a remorhaz with natural or unarmed attacks are subject to this damage, but creatures striking with melee weapons are not. This heat can melt or char weapons; any non-magical weapon will be destroyed on a hit. Magical weapons are allowed a save vs. Dragon Breath to avoid destruction, adding any relevant attack bonus to the roll. Treasure recovered will probably be heat resistant, for obvious reasons."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Remorhaz",
     "variant_label": null,
     "page": 62,

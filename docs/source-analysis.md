@@ -1,153 +1,139 @@
 # Source analysis
 
-Findings from inspecting the four ODT source documents, written before any
-parser. See `sources/manifest.toml` for exact releases and hashes.
+Findings from inspecting the ODT source documents, maintained as the sources
+move to newer releases. See `sources/manifest.toml` for exact releases and
+hashes. The source documents are provided manually: download them from the
+official downloads page, https://www.basicfantasy.org/downloads.html, into
+`sources/odt/` (`extract/verify.py` checks them against the manifest).
 
-## Documents inspected
+## Documents
 
-| Document | Release | License | Notes |
+| Document | Release | License (per front matter) | Notes |
 |---|---|---|---|
-| Core Rules | 3rd Ed. r107 | OGL 1.0a | Monsters are Part 6, pp. ~55–130 |
-| Field Guide vol. 1 | r42 | OGL 1.0a | Newer than what the index covers (r31) |
-| Field Guide vol. 2 | r49 | OGL 1.0a | Newer than what the index covers (r32) |
-| Monster Index | r7 | OGL 1.0a | Explicitly keyed to core r107 / FG1 r31 / FG2 r32 |
+| Core Rules, 4th Edition | r142 | CC BY-SA 4.0 (textual material) | Dedicated `MonsterHeading` style |
+| Field Guide vol. 1, 2nd Edition | r45 | OGL 1.0a | |
+| Field Guide vol. 2 | r49 | OGL 1.0a | |
+| Monster Index | r7 | OGL 1.0a | Pages keyed to core r107 / FG1 r31 / FG2 r32 |
 
-**Licensing: all four documents are distributed under the Open Game License
-v1.0a, not CC BY-SA.** The brief assumed CC BY-SA; that is true only of the
-4th Edition core rules (2023+), which we do not have yet (basicfantasy.org
-blocks non-interactive downloads; current ODTs must be fetched manually).
-`LICENSE.data` and `ATTRIBUTION.md` must follow OGL 1.0a while the dataset is
-built from these releases: the compiled dataset is a derivative Open Game
-Content work and must carry the full OGL text and the complete Section 15
-copyright chain (reproduced in each book's back matter and in the index's
-Section3).
+**Licensing is mixed and per-book.** The 4th Edition core distributes its
+textual material under CC BY-SA 4.0 (artwork is separately owned and is not
+extracted); the Field Guides and the index are Open Game Content under OGL
+1.0a. `LICENSE.data` reflects both, and each record's `provenance.book`
+determines which applies. License terms differ between editions of the same
+book, so upgrading a source in the manifest requires re-verifying its front
+matter.
 
 ## ODT mechanics
 
 - An ODT is a zip; `content.xml` holds the document body, `styles.xml` the
   named styles, `meta.xml` title/dates. Only `content.xml` is needed for
-  parsing; named style definitions relevant to us also appear there.
-- Paragraphs carry *automatic* style names (`P122`); each automatic style has a
-  `style:parent-style-name` pointing at the named style (`SubHeading`).
-  Parsers must resolve automatic → named styles before filtering; matching on
-  literal `P122` would be release-specific.
-- Body content nests inside `text:section` elements (the books use
-  multi-column sections), so parsers must walk sections recursively, not just
-  iterate the body's direct children.
+  parsing.
+- Paragraphs carry *automatic* style names (`P122`); each automatic style has
+  a `style:parent-style-name` pointing at the named style (`MonsterHeading`).
+  Parsers resolve automatic → named styles (with `_XX_` hex decoding) before
+  filtering; matching on literal automatic names would be release-specific.
+- Body content nests inside `text:section` elements (multi-column layout), so
+  parsers walk sections recursively.
 - Page numbers are a *layout* artifact and do not exist in `content.xml`.
   Page provenance therefore comes from the Monster Index, not from the books.
 
-## Stat block format (identical across all three books)
+## Stat block format
 
 A monster entry is:
 
-1. **Heading paragraph** — named style `SubHeading` (core) or
-   `SubHeading - Field Guide Monster Name` (both field guides).
+1. **Heading paragraph** — named style `MonsterHeading` (core 4E) or
+   `SubHeading - Field Guide Monster Name` (field guides; a few monsters use
+   plain `SubHeading`, and one FG2 heading is a mis-styled body paragraph the
+   parser recovers by splitting at a second stat table).
 2. **Stat table** — a 10-row label/value table, one label column plus one
    value column *per variant*. Multi-variant tables have an extra first row:
-   empty cell, then variant names (`Normal ┃ Giant`, `Staff ┃ Device ┃ Spell`).
-3. **Prose paragraphs** (`Text body`) until the next heading. May include
-   sub-tables (e.g. dragon age tables) introduced by `TableTitle` paragraphs.
+   empty cell, then variant names (`Normal ┃ Giant`, `Staff ┃ Device ┃
+   Spell`, `Giant ┃ Huge ┃ Large`).
+3. **Prose paragraphs** until the next heading, possibly with sub-tables
+   (dragon age tables) introduced by `TableTitle` paragraphs.
 
 Row labels, in fixed order (one FG1 table has typo `No of Attacks:`):
 
     Armor Class: / Hit Dice: / No. of Attacks: / Damage: / Movement: /
     No. Appearing: / Save As: / Morale: / Treasure Type: / XP:
 
-Census: core 182 stat tables (165 single-variant, 17 multi), FG1 184, FG2 189.
-One core table stacks two 10-row blocks vertically (rows 11–21 repeat the
-labels); one FG2 dragon age table matches a naive "contains Armor Class"
-search — parsers must key on the label *column*, not cell text anywhere.
+Census: core r142 has 221 `MonsterHeading` entries yielding 258 variant
+records; FG1 r45 yields 204; FG2 r49 yields 192. After cross-book merging
+(below): 638 records.
+
+Known irregularities the parser handles:
+
+- **Beasts of Burden** (core): one table with two vertically stacked variant
+  blocks (7 variants), no Treasure Type row.
+- The **Bison** column's No. Appearing cell is blank in print — the stat is
+  omitted from that record rather than stored empty.
+- Values spanning columns (`– 1 horn/head butt or 1 trample –`) reach every
+  variant via table-span expansion.
 
 ### Family headings without tables
 
-Some headings introduce a family with prose only, then per-variant headings
-follow, each with its own table: `Dragon` → `Dragon, Black` …; `Elemental*` →
-`Elemental, Air*` …; `Bear` → `Bear, Black` …. Rule: a heading with no stat
-table before the next heading is grouping metadata, not a monster record.
+A heading with prose but no stat table introduces a family (`Dragon`,
+`Elemental`, `Bear`); the per-variant entries follow, each with its own
+table. The family's intro prose is prepended to each member's description,
+and members get `family` grouping metadata. Multi-variant tables also form a
+family from their own heading (`Wolf` → wolf-normal, wolf-dire).
 
-### Non-monster headings in the monster style
+### Cross-book duplicates
 
-FG1 r42 has `Terms Used In This Work` in the monster-name style. Core's
-`SubHeading` style is used across the whole book, so core parsing must be
-bounded to Part 6 (between main headings `Monster Descriptions` and
-`PART 7: TREASURE`). Headings without stat tables fall out naturally via the
-family rule, but explicit skip-lists may still be needed.
+The 4th Edition core absorbed a number of Field Guide monsters (the
+Cold/Lightning/Metal/Wood elementals, two salamanders, Zombraire/Skeletaire).
+The same monster extracted from two books keeps **one record** — core wins —
+with the other printings noted in `provenance.duplicated_in` and their index
+entries carried along. Naming for such records consults the index across
+books so both printings produce the same id.
 
-## Notation inside values (all needs raw-alongside-parsed)
+## Notation inside values (all kept raw-alongside-parsed)
 
-- **Name asterisk** (`Wight*`, `Elemental, Air*`): monster can only be hit by
-  special (silver/magical) weapons. Part of the printed name; semantically a
-  flag.
+- **Special-weapon requirement**: the field guides mark it with an asterisk
+  after the monster name (`Wight*`); the 4E core marks it on Armor Class as
+  `(s)` (silver or magic) / `(m)` (magic only), and older printings used
+  daggers (`†`/`‡`). All three notations parse to the same
+  `flags.special_weapon_required` and `armor_class.hit_only_by`.
 - **Hit dice**: `4`, `1+1`, `1-1`, `1 Hit Point`, `1d4 Hit Points`, `½`,
-  ranges (`18 to 20`), asterisks for XP special-ability bonus (`7**`,
-  `8*`), explicit attack-bonus overrides (`12* (+10)`).
-- **Armor class**: `† = hit only by silver or magical weapons`,
-  `‡ = hit only by magical weapons`, parenthesized value = unarmored
-  (`15 (11)`), annotations like `17 ‡ (see below)`.
+  ranges (`18 to 20`), XP-bonus asterisks (`7**`), attack-bonus overrides
+  (`12* (+10)`).
+- **Armor class**: parenthesized unarmored value (`15 (11)`), annotations
+  (`17 ‡ (see below)`).
 - **Movement**: multiple modes with encounter movement in parens:
-  `40' (10') / Fly 120' (40')`, `10' Swim 60'`, `30' Glide 90' Climb 20'`.
-- **No. Appearing**: dice with contexts: `1d6, Wild 2d4, Lair 2d4` (comma
-  and space variants both occur: `5d10,Wild 5d10`).
-- **Save As**: `Fighter: 4`, `Normal Man`, `Magic-User: 8`,
-  `Fighter: 7 (as Hit Dice)`.
-- **XP**: plain numbers with thousands separators (`1,015`), annotated
-  (`360*`).
-- **Treasure Type**: `None`, letters (`H`), compound (`Q, R each; D in lair`).
+  `40' (10') / Fly 120' (40')`, `30' Glide 90' Climb 20'`.
+- **No. Appearing**: contexts: `1d6, Wild 2d4, Lair 2d4` (spacing varies).
+- **Save As**: `Fighter: 4`, `Normal Man`, `Fighter: 7 (as Hit Dice)`.
+- **XP**: thousands separators (`1,015`), annotations (`360*`).
+- **Treasure Type**: `None`, letters, compound (`Q, R each; D in lair`).
 - **Morale**: usually a number, sometimes conditional (`8 or 12`).
 
 ## The Monster Index (the oracle)
 
-Structure: four `text:section`s — intro, **by Hit Dice** listing, **alphabetical**
-listing, OGL text. Listings are paragraphs of named style `Page Listing`:
-monster name, `text:tab`, then a page reference `[CFG]\d+` (C = core,
-F = FG1, G = FG2). Names may end in literal dot-leader periods that must be
-stripped (`Hawk, Normal.`). The alphabetical section has exactly **632**
-entries: C=205, F=229, G=198.
+Four `text:section`s — intro, by-Hit-Dice listing, **alphabetical listing**
+(the oracle), OGL text. Listings are `Page Listing` paragraphs: name, tab,
+`[CFG]\d+` reference (C = core, F = FG1, G = FG2). The alphabetical section
+has exactly **632** entries: C=205, F=229, G=198.
 
-Index names are mostly *variant-level* (`Dragon, Black`, `Wolf, Dire`,
-`Elemental, Air (Device)`) while book headings are sometimes *entry-level*
-(`Wolf` with Normal/Dire columns). Index↔record resolution has to handle:
+Index names are mostly variant-level while book headings are sometimes
+entry-level; resolution handles variant splits, combined entries
+(`Rat, Normal and Giant`), cross-listings (`Alicorn (and Unicorn)` /
+`Unicorn (and Alicorn)`; `Skeletaire (Zombraire)`), inverted names, and
+`(and X)` heading splits. See `extract/monsters.py` for the tiered matching.
 
-- **Variant splits**: index `Wolf, Normal` + `Wolf, Dire` → one book table
-  with two columns. (Index C=205 vs. 187 core headings.)
-- **Combined entries**: index `Rat, Normal and Giant` is a *single* entry for
-  a two-variant table.
-- **Cross-listings**: `Alicorn (and Unicorn)` and `Unicorn (and Alicorn)`
-  both → C123, the same book entry.
-- **Split of "(and X)" headings**: book heading `Aboleth (and Skum)` but
-  index lists `Aboleth` → F2 and `Skum` → F2 separately. Same for
-  `Faun (and Ibix)`, `Zombraire (and Skeletaire)`, `Bat (and Bat, Giant)`,
-  `Dragophant (and Alpha)`, `Mink (and Giant Mink)`.
-- **Inverted names**: `Ape, Carnivorous` style is the norm in both index and
-  books; sort order in the index follows the printed inverted form.
-- **Annotation suffixes**: index names keep the special-weapon asterisk
-  (`Advi, Avenger*`).
+## Index ↔ book drift
 
-## Version skew (current, must be resolved before release)
+The index r7 states its pages are correct for core r107 / FG1 r31 / FG2 r32,
+all earlier than the current sources. Consequences, all explicit in the data:
 
-The index r7 states its pages are correct for core r107 / FG1 r31 / FG2 r32.
-Our FG1 is r42 and FG2 is r49, so some monsters in those books are absent
-from the index (added after r31/r32), and some page numbers have drifted.
-Expected consequences, to quantify in Milestone 2:
+- Page numbers are "as of" the index's stated releases; each record carries
+  `page_valid_for_release` alongside `book_release` so the gap is visible.
+- Monsters added after the index (most of the 4E core additions) are listed
+  with reasons in `[known_missing_from_index]` in `data/index-aliases.toml`.
+- Renames between index and current books are resolved in `[aliases]`
+  (e.g. Assassin Vine → Strangle Vine, Displacer → Deceiver, the
+  Nazgorean respelling, the 4E terrain-named dragons).
+- Monsters no longer present in any source (Caveman, Gold Dragon) are
+  documented in `[removed_from_sources]`.
 
-- FG headings with no index entry → coverage-gap report, not CI failure,
-  until a matching index release is obtained.
-- Page numbers for F/G entries are treated as "as of the index's stated
-  releases" in provenance.
-
-The internally consistent pairing is index r7 ↔ core r107, which is what the
-first end-to-end build should treat as authoritative.
-
-## Weird cases to carry into schema design
-
-- Multi-variant entries: dragons (7 core types + age tables), elementals
-  (type × summoning method matrix — index treats *each cell* as an entry),
-  bears, whales, giants, "Rat, Normal and Giant".
-- Family intro prose (Dragon, Elemental) that applies to all variants.
-- Sub-tables inside entries (dragon age tables, vampire tables).
-- Monsters duplicated across books: none found yet at identical names, but
-  cross-listed names within a book exist (Alicorn/Unicorn).
-- Stat values spanning columns (`-- special --` spans all three elemental
-  columns).
-- The core "Caveman"-style stacked table (two stat blocks in one table).
+The build fails if any entry in those tables stops being true — that is the
+signal an upstream release or a newer index resolved the drift.

@@ -27,26 +27,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "1 bite / 1 tail + special (crush)",
+      "raw": "1 bite, 1 tail + special (crush)",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6 + special",
+      "raw": "1d6 bite, 1d6 crush + special",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": "+ special"
+          "label": "bite, 1d6 crush + special"
         }
       ],
       "note": null
@@ -92,10 +85,8 @@
       "note": null
     },
     "treasure_type": {
-      "raw": "C",
-      "types": [
-        "C"
-      ],
+      "raw": "None",
+      "types": [],
       "note": null
     },
     "xp": {
@@ -111,7 +102,7 @@
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Cloaker",
     "variant_label": null,
     "page": 19,

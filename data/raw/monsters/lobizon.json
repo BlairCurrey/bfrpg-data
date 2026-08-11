@@ -12,8 +12,8 @@
       "value": 14,
       "range": null,
       "unarmored": null,
-      "hit_only_by": null,
-      "note": "(s)"
+      "hit_only_by": "silver_or_magic",
+      "note": null
     },
     "hit_dice": {
       "raw": "3**",

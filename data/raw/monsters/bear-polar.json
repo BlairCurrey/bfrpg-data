@@ -30,34 +30,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite + hug",
+      "raw": "2 claws, 1 bite + hug",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d6/1d6/1d10 + 2d8 hug",
+      "raw": "1d6 claw, 1d10 bite, 2d8 hug",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 6
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 6
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 10,
-            "mod": 2
-          },
-          "label": "d8 hug"
+          "label": "claw, 1d10 bite, 2d8 hug"
         }
       ],
       "note": null
@@ -112,12 +97,12 @@
   },
   "description": [
     "Bears attack by rending opponents with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
-    "These long, lean carnivores are slightly taller than grizzly bears, and just as hostile."
+    "Polar bears are found in far northern regions. They are larger and more powerful than brown bears, and just as hostile."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Bear, Polar",
     "variant_label": null,
     "page": 59,

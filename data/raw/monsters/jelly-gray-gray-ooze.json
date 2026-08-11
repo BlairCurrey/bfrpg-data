@@ -1,0 +1,115 @@
+{
+  "id": "jelly-gray-gray-ooze",
+  "name": "Jelly, Gray (Gray Ooze)",
+  "sort_name": "jelly gray gray ooze",
+  "flags": {
+    "special_weapon_required": false
+  },
+  "family": {
+    "id": "jelly",
+    "name": "Jelly"
+  },
+  "stats": {
+    "armor_class": {
+      "raw": "12",
+      "value": 12,
+      "range": null,
+      "unarmored": null,
+      "hit_only_by": null,
+      "note": null
+    },
+    "hit_dice": {
+      "raw": "3*",
+      "value": 3,
+      "modifier": null,
+      "hit_points": null,
+      "hit_points_dice": null,
+      "range": null,
+      "special_ability_stars": 1,
+      "attack_bonus": null,
+      "note": null
+    },
+    "attacks": {
+      "raw": "1 pseudopod",
+      "parsed": [
+        {
+          "count": 1,
+          "label": "pseudopod"
+        }
+      ],
+      "note": null
+    },
+    "damage": {
+      "raw": "2d8",
+      "parsed": [
+        {
+          "dice": {
+            "n": 2,
+            "sides": 8
+          },
+          "label": null
+        }
+      ],
+      "note": null
+    },
+    "movement": {
+      "raw": "1'",
+      "modes": [
+        {
+          "type": "walk",
+          "feet": 1.0,
+          "encounter_feet": null,
+          "note": null
+        }
+      ],
+      "note": null
+    },
+    "no_appearing": {
+      "raw": "1",
+      "dungeon": 1,
+      "wild": null,
+      "lair": null,
+      "note": null
+    },
+    "save_as": {
+      "raw": "Fighter: 3",
+      "class_name": "Fighter",
+      "level": 3,
+      "as_hit_dice": false,
+      "note": null
+    },
+    "morale": {
+      "raw": "12",
+      "value": 12,
+      "note": null
+    },
+    "treasure_type": {
+      "raw": "None",
+      "types": [],
+      "note": null
+    },
+    "xp": {
+      "raw": "175",
+      "value": 175,
+      "note": null
+    }
+  },
+  "description": [
+    "Jellies are strange creatures made of amorphous protoplasm. They are similar to tiny single-celled creatures such as a few wizards may have studied using magic, but far larger. Jellies are always completely non-intelligent, and are thus immune to sleep or charm magic as well as any form or mind reading or telepathy. Generally they also do not check morale, but simply move toward any potential meal and attack automatically.",
+    "Gray jellies are amorphous creatures that live only to eat. They inhabit underground areas, scouring caverns, ruins, and dungeons in search of organic matter, living or dead. Average individuals will be up to 10 feet in diameter, about 6 inches thick (high), and weigh up to 2,500 pounds.",
+    "The acid secretions of the gray jelly can dissolve most organic matter and most metals; stone and glass are not affected, however. After a successful hit, the jelly will stick to the creature attacked, dealing 2d8 damage per round automatically. Normal (non-magical) armor or clothing dissolves and becomes useless immediately. Any non-magical weapon made of metal or wood which hits a gray jelly will be similarly destroyed. Magical weapons, armor, and clothing are allowed a saving throw (use the wearer's save vs. Death Ray, adding any magical \"plus\" value to the roll if applicable)."
+  ],
+  "tables": [],
+  "provenance": {
+    "book": "core",
+    "book_release": 142,
+    "heading": "Jelly, Gray (Gray Ooze)",
+    "variant_label": null,
+    "page": 94,
+    "page_valid_for_release": 107,
+    "index_names": [
+      "Gray Ooze"
+    ],
+    "duplicated_in": []
+  }
+}

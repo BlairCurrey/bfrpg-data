@@ -90,12 +90,12 @@
     }
   },
   "description": [
-    "A Giant Bola Spider forms a long thread of silk, attaches a net of webbing to the end, and then throws it at its target. If its attack succeeds the victim is entangled, and the spider begins to drag the victim in. Entangled individuals may break free on a roll of 1 on 1d6 (modified by Strength bonus, as with a check to open doors). Any small or medium creature thus entangled will be drawn to the spider in 1 round, and then bitten with a bonus of +4 on the monster's attack roll."
+    "A Giant Bola Spider is the size of a pony; it forms a long thread of silk, attaches a net of webbing to the end, and then throws it at its target. If its attack succeeds the victim is entangled, and the spider begins to drag the victim in. Entangled individuals may break free on a roll of 1 on 1d6 (modified by Strength bonus, as with a check to open doors). Any small or medium creature thus entangled will be drawn to the spider in 1 round, and then bitten with a bonus of +4 on the monster's attack roll."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Spider, Giant Bola",
     "variant_label": null,
     "page": 71,

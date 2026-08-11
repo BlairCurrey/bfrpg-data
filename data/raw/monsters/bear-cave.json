@@ -30,34 +30,19 @@
       "note": null
     },
     "attacks": {
-      "raw": "2 claws/1 bite + hug",
+      "raw": "2 claws, 1 bite + hug",
       "parsed": null,
       "note": null
     },
     "damage": {
-      "raw": "1d8/1d8/2d6 + 2d8 hug",
+      "raw": "1d8 claw, 2d6 bite, 2d8 hug",
       "parsed": [
         {
           "dice": {
             "n": 1,
             "sides": 8
           },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 1,
-            "sides": 8
-          },
-          "label": null
-        },
-        {
-          "dice": {
-            "n": 2,
-            "sides": 6,
-            "mod": 2
-          },
-          "label": "d8 hug"
+          "label": "claw, 2d6 bite, 2d8 hug"
         }
       ],
       "note": null
@@ -115,12 +100,12 @@
   },
   "description": [
     "Bears attack by rending opponents with their claws, dragging them in and biting them. A successful hit with both paws indicates a hug attack for additional damage (as given for each specific bear type). All bears are very tough to kill, and are able to move and attack for one round after losing all hit points.",
-    "These monstrous bears are even larger than grizzly bears. They are ferocious killers, attacking almost anything of equal or smaller size."
+    "These monstrous bears are even larger than brown bears, with one weighing up to 1,800 pounds and when on all four feet are up to six feet high at the shoulder. They are ferocious killers, attacking almost anything of equal or smaller size."
   ],
   "tables": [],
   "provenance": {
     "book": "core",
-    "book_release": 107,
+    "book_release": 142,
     "heading": "Bear, Cave",
     "variant_label": null,
     "page": 58,

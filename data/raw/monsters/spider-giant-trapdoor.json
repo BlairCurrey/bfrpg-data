@@ -95,12 +95,13 @@
     }
   },
   "description": [
-    "A Giant Trapdoor Spider digs deep tunnels and covers the entrance with a trapdoor-like patch of silk covered in dirt, leaves, and other camouflage. It often lays out camouflaged sensory threads of silk. It springs out to attack passing creatures by detecting vibrations, trying to drag them inside its lair (see the wrestling rules in the Encounters section of the Basic Fantasy RPG Core Rules). The trap doors can be detected as secret doors, but the spider will usually attack long before the search can be completed. When lying in wait in its tunnel, it surprises on 1-4 on 1d6."
+    "A Giant Trapdoor Spider is a pony-sized spider, and digs deep tunnels and covers the entrance with a trapdoor-like patch of silk covered in dirt, leaves, and other camouflage. It often lays out camouflaged sensory threads of silk.",
+    "It springs out to attack passing creatures by detecting vibrations, trying to drag them inside its lair (see the wrestling rules in the Encounters section of the Basic Fantasy RPG Core Rules). The trap doors can be detected as secret doors, but the spider will usually attack long before the search can be completed. When lying in wait in its tunnel, it surprises on 1-4 on 1d6."
   ],
   "tables": [],
   "provenance": {
     "book": "fg1",
-    "book_release": 42,
+    "book_release": 45,
     "heading": "Spider, Giant Trapdoor",
     "variant_label": null,
     "page": 72,
