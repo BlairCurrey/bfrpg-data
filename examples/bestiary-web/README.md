@@ -25,5 +25,5 @@ Then open:
 
 ## Run against the published dataset
 
-Once `@bfrpg/data` is on npm, just serve or host the file with no query
-string — it reads `https://cdn.jsdelivr.net/npm/@bfrpg/data@latest/bestiary.json`.
+Once `bfrpg-data` is on npm, just serve or host the file with no query
+string — it reads `https://cdn.jsdelivr.net/npm/bfrpg-data@latest/bestiary.json`.

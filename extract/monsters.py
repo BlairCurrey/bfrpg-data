@@ -263,7 +263,7 @@ def is_stat_table(t: Table) -> bool:
 # ------------------------------------------------------------- table parsing
 
 
-def stat_column_groups(t: Table) -> list[tuple[list[str | None], dict[str, str]]]:
+def stat_column_groups(t: Table) -> list[tuple[str | None, dict[str, str]]]:
     """Split a stat table into blocks of (variant labels, {label: value per
     variant}). Handles single-column tables (labels [None]), multi-variant
     header rows, and vertically stacked blocks (Beasts of Burden)."""

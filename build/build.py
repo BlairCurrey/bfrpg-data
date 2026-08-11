@@ -268,7 +268,7 @@ def emit_datapackage(meta: dict) -> None:
             "Monster records extracted from the Basic Fantasy RPG Core Rules, "
             "Field Guide volumes 1-2, and the BFRPG Monster Index."
         ),
-        "homepage": "https://github.com/bfrpg-data/bfrpg-data",
+        "homepage": "https://github.com/BlairCurrey/bfrpg-data",
         "licenses": [
             {
                 "name": "CC-BY-SA-4.0",
@@ -278,7 +278,7 @@ def emit_datapackage(meta: dict) -> None:
             {
                 "name": "OGL-1.0a",
                 "title": "Open Game License v1.0a (Field Guide records)",
-                "path": "https://github.com/bfrpg-data/bfrpg-data/blob/main/LICENSE.data",
+                "path": "https://github.com/BlairCurrey/bfrpg-data/blob/main/LICENSE.data",
             },
         ],
         "sources": [

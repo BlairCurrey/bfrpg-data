@@ -15,22 +15,25 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_DIR = ROOT / "schemas" / "v1"
 DIST = ROOT / "dist"
 MONSTER_ID = "tag:bfrpg-data,2026:schemas/v1/monster.json"
 
+Schema = dict[str, Any]
 
-def load_schemas() -> dict[str, dict]:
-    out = {}
+
+def load_schemas() -> dict[str, Schema]:
+    out: dict[str, Schema] = {}
     for p in SCHEMA_DIR.glob("*.json"):
         s = json.loads(p.read_text())
         out[s["$id"]] = s
     return out
 
 
-def deref(node, schemas: dict[str, dict], base_id: str):
+def deref(node: Any, schemas: dict[str, Schema], base_id: str) -> Any:
     """Inline every cross-document $ref. Same-document refs (#/$defs/...) are
     rewritten against the bundled root, which keeps a copy of each source
     document's $defs under a namespaced key."""
@@ -41,9 +44,9 @@ def deref(node, schemas: dict[str, dict], base_id: str):
                 doc_id, frag = base_id, ref[1:]
             else:
                 doc_id, _, frag = ref.partition("#")
-            target: object = schemas[doc_id]
+            target: Any = schemas[doc_id]
             for part in [p for p in frag.split("/") if p]:
-                target = target[part]  # type: ignore[index]
+                target = target[part]
             resolved = deref(copy.deepcopy(target), schemas, doc_id)
             extra = {k: v for k, v in node.items() if k != "$ref"}
             if isinstance(resolved, dict):
@@ -57,7 +60,7 @@ def deref(node, schemas: dict[str, dict], base_id: str):
 
 def main() -> int:
     schemas = load_schemas()
-    bundled = deref(copy.deepcopy(schemas[MONSTER_ID]), schemas, MONSTER_ID)
+    bundled: Schema = deref(copy.deepcopy(schemas[MONSTER_ID]), schemas, MONSTER_ID)
     bundled.pop("$id", None)
     bundled["title"] = "Monster"
     DIST.mkdir(exist_ok=True)

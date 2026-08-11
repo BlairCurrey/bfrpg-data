@@ -98,7 +98,7 @@ class Table:
                     else:
                         cells.append("")
                 elif ln == "table-cell":
-                    text = " ".join("".join(cell.itertext()).split())
+                    text = " ".join("".join(str(t) for t in cell.itertext()).split())
                     span = int(cell.get(f"{{{TABLE}}}number-columns-spanned", "1"))
                     cells.extend([text] * span)
                     skip = span - 1

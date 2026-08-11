@@ -32,7 +32,7 @@ include it as `LICENSE`.
 
 ```
 This product uses monster data from the bfrpg-data project
-(https://github.com/bfrpg-data/bfrpg-data), derived from the Basic Fantasy
+(https://github.com/BlairCurrey/bfrpg-data), derived from the Basic Fantasy
 Role-Playing Game Core Rules, 4th Edition (© 2006-2025 Chris Gonnerman,
 CC BY-SA 4.0), the Basic Fantasy Field Guide volumes 1 and 2 (© 2010-2023
 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors, OGL 1.0a),

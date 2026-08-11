@@ -1,7 +1,7 @@
-"""Assemble the @bfrpg/data npm package in dist/npm/.
+"""Assemble the bfrpg-data npm package in dist/npm/.
 
 Zero runtime dependencies: JSON data files, generated index.d.ts, and exports
-subpaths so `@bfrpg/data/monsters/goblin.json` works. npm publication also
+subpaths so `bfrpg-data/monsters/goblin.json` works. npm publication also
 provides the versioned CDN via jsDelivr. The SQLite artifact stays on GitHub
 Releases — it does not belong in node_modules.
 
@@ -36,15 +36,15 @@ def main() -> int:
     (PKG / "index.js").write_text('module.exports = require("./bestiary.json");\n')
 
     package_json = {
-        "name": "@bfrpg/data",
+        "name": "bfrpg-data",
         "version": version,
         "description": (
             "Basic Fantasy RPG monster dataset, extracted from the official "
             "source documents. Data files only, zero dependencies."
         ),
         "license": "SEE LICENSE IN LICENSE",
-        "homepage": "https://github.com/bfrpg-data/bfrpg-data#readme",
-        "repository": {"type": "git", "url": "git+https://github.com/bfrpg-data/bfrpg-data.git"},
+        "homepage": "https://github.com/BlairCurrey/bfrpg-data#readme",
+        "repository": {"type": "git", "url": "git+https://github.com/BlairCurrey/bfrpg-data.git"},
         "keywords": ["bfrpg", "basic-fantasy", "rpg", "monsters", "bestiary", "dataset", "osr"],
         "main": "./index.js",
         "types": "./index.d.ts",
@@ -61,18 +61,21 @@ def main() -> int:
     }
     (PKG / "package.json").write_text(json.dumps(package_json, indent=2) + "\n")
 
-    readme = f"""# @bfrpg/data
+    readme = f"""# bfrpg-data
 
 Basic Fantasy RPG monster dataset ({version}). Data files only — no code, no
-dependencies. See the [project README](https://github.com/bfrpg-data/bfrpg-data)
+dependencies. See the [project README](https://github.com/BlairCurrey/bfrpg-data)
 for formats, schema, and attribution requirements.
 
+> This is an unofficial community project, not affiliated with or endorsed by
+> the Basic Fantasy Project or Chris Gonnerman.
+
 ```js
-const bestiary = require("@bfrpg/data");        // {{ meta, data }}
-import goblin from "@bfrpg/data/monsters/goblin.json";
+const bestiary = require("bfrpg-data");        // {{ meta, data }}
+import goblin from "bfrpg-data/monsters/goblin.json";
 ```
 
-CDN (jsDelivr): `https://cdn.jsdelivr.net/npm/@bfrpg/data@{version}/bestiary.json`
+CDN (jsDelivr): `https://cdn.jsdelivr.net/npm/bfrpg-data@{version}/bestiary.json`
 
 Licensing is per source book (core records CC BY-SA 4.0, Field Guide records
 OGL 1.0a) — see LICENSE and ATTRIBUTION.md.

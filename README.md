@@ -8,20 +8,23 @@ Monster Index.
 
 No server, no API — just files.
 
+> This is an unofficial community project, not affiliated with or endorsed by
+> the Basic Fantasy Project or Chris Gonnerman.
+
 ## Pick your format
 
 | You are building… | Use | Where |
 |---|---|---|
-| A static site or SPA | `bestiary.json` — everything in one envelope-wrapped file | CDN: `https://cdn.jsdelivr.net/npm/@bfrpg/data@<version>/bestiary.json` |
+| A static site or SPA | `bestiary.json` — everything in one envelope-wrapped file | CDN: `https://cdn.jsdelivr.net/npm/bfrpg-data@<version>/bestiary.json` |
 | A VTT module or mobile app | `bfrpg.sqlite` — normalized tables **plus FTS5 full-text search** over names and descriptions | GitHub Releases |
 | A data pipeline | `bestiary.ndjson` — one record per line | CDN or Releases |
-| A single-monster lookup | `monsters/<id>.json` — per-record files | CDN: `…/@bfrpg/data@<version>/monsters/goblin.json` |
-| A JS/TS app | `npm install @bfrpg/data` — data + generated `.d.ts`, zero deps | npm |
+| A single-monster lookup | `monsters/<id>.json` — per-record files | CDN: `…/bfrpg-data@<version>/monsters/goblin.json` |
+| A JS/TS app | `npm install bfrpg-data` — data + generated `.d.ts`, zero deps | npm |
 | A Python app | `pip install bfrpg-data` — data + generated pydantic models | PyPI |
 
 ```js
-import bestiary from "@bfrpg/data";              // { meta, data }
-import goblin from "@bfrpg/data/monsters/goblin.json";
+import bestiary from "bfrpg-data";              // { meta, data }
+import goblin from "bfrpg-data/monsters/goblin.json";
 ```
 
 ```python
@@ -46,7 +49,7 @@ snippet:
 
 ```
 This product uses monster data from the bfrpg-data project
-(https://github.com/bfrpg-data/bfrpg-data), derived from the Basic Fantasy
+(https://github.com/BlairCurrey/bfrpg-data), derived from the Basic Fantasy
 Role-Playing Game Core Rules, 4th Edition (© 2006-2025 Chris Gonnerman,
 CC BY-SA 4.0), the Basic Fantasy Field Guide volumes 1 and 2 (© 2010-2023
 Chris Gonnerman, R. Kevin Smoot, James Lemon, and Contributors, OGL 1.0a),

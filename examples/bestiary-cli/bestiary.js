@@ -3,7 +3,7 @@
  * Tiny bestiary lookup CLI — the integration test for the publish path.
  *
  * It consumes the published artifact from the jsDelivr CDN (the URL that
- * exists because @bfrpg/data is on npm), not local files.
+ * exists because bfrpg-data is on npm), not local files.
  *
  *   node bestiary.js goblin              look up by id or name substring
  *   node bestiary.js --book core --hd 4  filter by book / hit dice
@@ -12,7 +12,7 @@
  * a version): BESTIARY_URL=http://localhost:8000/bestiary.json node bestiary.js goblin
  */
 
-const DEFAULT_URL = "https://cdn.jsdelivr.net/npm/@bfrpg/data@latest/bestiary.json";
+const DEFAULT_URL = "https://cdn.jsdelivr.net/npm/bfrpg-data@latest/bestiary.json";
 
 function parseArgs(argv) {
   const args = { query: null, book: null, hd: null };

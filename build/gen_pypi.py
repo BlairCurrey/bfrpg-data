@@ -76,7 +76,7 @@ dependencies = ["pydantic>=2.0"]
 keywords = ["bfrpg", "basic-fantasy", "rpg", "monsters", "bestiary", "dataset", "osr"]
 
 [project.urls]
-Homepage = "https://github.com/bfrpg-data/bfrpg-data"
+Homepage = "https://github.com/BlairCurrey/bfrpg-data"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/bfrpg_data"]
@@ -87,6 +87,9 @@ packages = ["src/bfrpg_data"]
 
 Basic Fantasy RPG monster dataset ({version}) with generated pydantic models.
 
+> This is an unofficial community project, not affiliated with or endorsed by
+> the Basic Fantasy Project or Chris Gonnerman.
+
 ```python
 from bfrpg_data import load_monsters
 
@@ -94,7 +97,7 @@ monsters = load_monsters()
 dragons = [m for m in monsters if m.family and m.family.id == "dragon"]
 ```
 
-See the [project README](https://github.com/bfrpg-data/bfrpg-data) for
+See the [project README](https://github.com/BlairCurrey/bfrpg-data) for
 formats, schema, and attribution requirements. Licensing is per source book
 (core records CC BY-SA 4.0, Field Guide records OGL 1.0a) — see LICENSE and
 ATTRIBUTION.md.
