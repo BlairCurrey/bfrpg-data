@@ -261,8 +261,7 @@ def emit_datapackage(meta: dict) -> None:
             }
         ],
         "sources": [
-            {"title": s["title"], "version": f"r{s['release']}"}
-            for s in meta["sources"].values()
+            {"title": s["title"], "version": f"r{s['release']}"} for s in meta["sources"].values()
         ],
         "resources": [
             {

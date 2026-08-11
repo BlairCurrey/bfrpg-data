@@ -25,6 +25,7 @@ import goblin from "@bfrpg/data/monsters/goblin.json";
 
 ```python
 from bfrpg_data import load_monsters
+
 dragons = [m for m in load_monsters() if m.family and m.family.id == "dragon"]
 ```
 
