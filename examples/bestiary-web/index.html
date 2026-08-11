@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BFRPG Bestiary</title>
+<style>
+  :root {
+    --bg: #faf8f4; --panel: #ffffff; --ink: #26221c; --muted: #6f675c;
+    --line: #e2dcd2; --accent: #7a1f1f; --accent-ink: #ffffff;
+    --hover: #f1ece3; --chip: #ece6da;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #191714; --panel: #211e1a; --ink: #e8e2d8; --muted: #9a9184;
+      --line: #37322b; --accent: #c05b4d; --accent-ink: #1b120f;
+      --hover: #282420; --chip: #2e2a24;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  header {
+    padding: 1.2rem 1.5rem 0.8rem; border-bottom: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem 1rem;
+  }
+  header h1 { margin: 0; font-size: 1.25rem; }
+  header .meta { color: var(--muted); font-size: 0.85rem; }
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0.9rem 1.5rem;
+    border-bottom: 1px solid var(--line); align-items: center;
+  }
+  input[type="search"], select {
+    background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+    border-radius: 6px; padding: 0.45rem 0.6rem; font: inherit;
+  }
+  input[type="search"] { min-width: 16rem; flex: 1 1 16rem; max-width: 26rem; }
+  label.chk { display: inline-flex; gap: 0.35rem; align-items: center; color: var(--muted); }
+  .count { color: var(--muted); font-size: 0.85rem; margin-left: auto; }
+  main { padding: 0 0 3rem; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 0.45rem 0.9rem; white-space: nowrap; }
+  th:first-child, td:first-child { padding-left: 1.5rem; }
+  thead th {
+    position: sticky; top: 0; background: var(--bg); cursor: pointer;
+    border-bottom: 2px solid var(--line); user-select: none; font-size: 0.85rem;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted);
+  }
+  thead th.active { color: var(--ink); }
+  thead th .dir { font-size: 0.7rem; }
+  tbody tr { border-bottom: 1px solid var(--line); cursor: pointer; }
+  tbody tr:hover { background: var(--hover); }
+  td.name { font-weight: 600; white-space: normal; }
+  td .star { color: var(--accent); }
+  .chip {
+    display: inline-block; background: var(--chip); border-radius: 999px;
+    padding: 0.05rem 0.55rem; font-size: 0.78rem; color: var(--muted);
+  }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+  /* detail overlay */
+  #overlay {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.45);
+    display: none; align-items: flex-start; justify-content: center;
+    padding: 3rem 1rem; overflow-y: auto; z-index: 10;
+  }
+  #overlay.open { display: flex; }
+  #detail {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    max-width: 46rem; width: 100%; padding: 1.5rem 1.8rem 2rem;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+  }
+  #detail h2 { margin: 0 0 0.1rem; font-size: 1.4rem; }
+  #detail .sub { color: var(--muted); font-size: 0.85rem; margin-bottom: 1rem; }
+  #detail .close {
+    float: right; border: none; background: none; color: var(--muted);
+    font-size: 1.4rem; cursor: pointer; padding: 0 0.2rem;
+  }
+  .statgrid {
+    display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 1rem;
+    margin: 0.8rem 0 1.2rem; border: 1px solid var(--line); border-radius: 8px;
+    padding: 0.8rem 1rem; font-size: 0.92rem;
+  }
+  .statgrid dt { color: var(--muted); margin: 0; }
+  .statgrid dd { margin: 0; font-variant-numeric: tabular-nums; }
+  #detail p { margin: 0.6rem 0; }
+  #detail .familylink { color: var(--accent); cursor: pointer; text-decoration: underline; }
+  #detail table.sub { border: 1px solid var(--line); margin: 0.8rem 0; font-size: 0.85rem; }
+  #detail table.sub td, #detail table.sub th { border: 1px solid var(--line); padding: 0.25rem 0.5rem; white-space: normal; }
+  #detail .rawlink { font-size: 0.8rem; }
+  .notice { padding: 2rem 1.5rem; color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>BFRPG Bestiary</h1>
+  <span class="meta" id="version"></span>
+</header>
+
+<div class="controls">
+  <input type="search" id="q" placeholder="Search name or id…" autocomplete="off">
+  <select id="book">
+    <option value="">All books</option>
+    <option value="core">Core Rules</option>
+    <option value="fg1">Field Guide 1</option>
+    <option value="fg2">Field Guide 2</option>
+  </select>
+  <select id="hd">
+    <option value="">Any HD</option>
+  </select>
+  <label class="chk"><input type="checkbox" id="special"> special weapon required</label>
+  <span class="count" id="count"></span>
+</div>
+
+<main>
+  <div class="notice" id="notice">Loading…</div>
+  <div class="tablewrap" hidden id="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th data-key="name">Name <span class="dir"></span></th>
+          <th data-key="book">Book <span class="dir"></span></th>
+          <th data-key="hd" class="num">HD <span class="dir"></span></th>
+          <th data-key="ac" class="num">AC <span class="dir"></span></th>
+          <th data-key="xp" class="num">XP <span class="dir"></span></th>
+          <th data-key="morale" class="num">Morale <span class="dir"></span></th>
+          <th data-key="family">Family <span class="dir"></span></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+
+<div id="overlay">
+  <div id="detail" role="dialog" aria-modal="true"></div>
+</div>
+
+<script>
+"use strict";
+const DEFAULT_URL = "https://cdn.jsdelivr.net/npm/@bfrpg/data@latest/bestiary.json";
+const BOOK_LABEL = { core: "Core", fg1: "FG 1", fg2: "FG 2" };
+
+const $ = (sel) => document.querySelector(sel);
+const state = {
+  monsters: [],
+  meta: null,
+  sortKey: "name",
+  sortDir: 1,
+};
+
+const sortVal = {
+  name: (m) => m.sort_name,
+  book: (m) => m.provenance.book,
+  hd: (m) => m.stats.hit_dice.value,
+  ac: (m) => m.stats.armor_class.value,
+  xp: (m) => m.stats.xp.value,
+  morale: (m) => m.stats.morale.value,
+  family: (m) => (m.family ? m.family.id : null),
+};
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function filtered() {
+  const q = $("#q").value.trim().toLowerCase();
+  const book = $("#book").value;
+  const hd = $("#hd").value;
+  const special = $("#special").checked;
+  return state.monsters.filter((m) => {
+    if (book && m.provenance.book !== book) return false;
+    if (special && !m.flags.special_weapon_required) return false;
+    if (hd !== "" && String(m.stats.hit_dice.value) !== hd) return false;
+    if (q && !m.name.toLowerCase().includes(q) && !m.id.includes(q)) return false;
+    return true;
+  });
+}
+
+function render() {
+  const rows = filtered();
+  const key = sortVal[state.sortKey];
+  rows.sort((a, b) => {
+    const va = key(a), vb = key(b);
+    if (va === null || va === undefined) return 1;
+    if (vb === null || vb === undefined) return -1;
+    const cmp = typeof va === "string" ? va.localeCompare(vb) : va - vb;
+    return (cmp || a.sort_name.localeCompare(b.sort_name)) * state.sortDir;
+  });
+
+  $("#count").textContent = `${rows.length} of ${state.monsters.length}`;
+  $("#rows").innerHTML = rows
+    .map((m) => {
+      const s = m.stats;
+      const star = m.flags.special_weapon_required ? '<span class="star" title="hit only by special weapons">*</span>' : "";
+      const fam = m.family ? `<span class="chip">${esc(m.family.name)}</span>` : "";
+      return `<tr data-id="${m.id}">
+        <td class="name">${esc(m.name)}${star}</td>
+        <td><span class="chip">${BOOK_LABEL[m.provenance.book]}</span></td>
+        <td class="num">${esc(s.hit_dice.raw)}</td>
+        <td class="num">${esc(s.armor_class.raw)}</td>
+        <td class="num">${s.xp.value ?? esc(s.xp.raw)}</td>
+        <td class="num">${esc(s.morale.raw)}</td>
+        <td>${fam}</td>
+      </tr>`;
+    })
+    .join("");
+
+  document.querySelectorAll("thead th").forEach((th) => {
+    const active = th.dataset.key === state.sortKey;
+    th.classList.toggle("active", active);
+    th.querySelector(".dir").textContent = active ? (state.sortDir === 1 ? "▲" : "▼") : "";
+  });
+}
+
+const STAT_ROWS = [
+  ["Armor Class", "armor_class"], ["Hit Dice", "hit_dice"],
+  ["No. of Attacks", "attacks"], ["Damage", "damage"],
+  ["Movement", "movement"], ["No. Appearing", "no_appearing"],
+  ["Save As", "save_as"], ["Morale", "morale"],
+  ["Treasure Type", "treasure_type"], ["XP", "xp"],
+];
+
+function openDetail(id) {
+  const m = state.monsters.find((x) => x.id === id);
+  if (!m) return;
+  const p = m.provenance;
+  const star = m.flags.special_weapon_required ? '<span class="star">*</span>' : "";
+  const fam = m.family
+    ? ` · family: <span class="familylink" data-family="${esc(m.family.name)}">${esc(m.family.name)}</span>`
+    : "";
+  const stats = STAT_ROWS.filter(([, k]) => m.stats[k])
+    .map(([label, k]) => `<dt>${label}:</dt><dd>${esc(m.stats[k].raw)}</dd>`)
+    .join("");
+  const desc = m.description.map((t) => `<p>${esc(t)}</p>`).join("");
+  const tables = (m.tables || [])
+    .map((t) => {
+      const rows = t.rows
+        .map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`)
+        .join("");
+      return `${t.title ? `<p><strong>${esc(t.title)}</strong></p>` : ""}<div class="tablewrap"><table class="sub">${rows}</table></div>`;
+    })
+    .join("");
+  const variant = p.variant_label ? ` · variant: ${esc(p.variant_label)}` : "";
+  $("#detail").innerHTML = `
+    <button class="close" aria-label="close" onclick="closeDetail()">×</button>
+    <h2>${esc(m.name)}${star}</h2>
+    <div class="sub">
+      <code>${m.id}</code> · ${esc(p.heading)}${variant} ·
+      ${BOOK_LABEL[p.book]} r${p.book_release}${p.page ? `, p. ${p.page}` : ""}${fam}
+    </div>
+    <dl class="statgrid">${stats}</dl>
+    ${desc}
+    ${tables}
+    <p class="rawlink"><a href="${bestiaryBase()}monsters/${m.id}.json" target="_blank" rel="noopener">view record JSON</a></p>
+  `;
+  $("#overlay").classList.add("open");
+  if (location.hash !== `#/m/${id}`) history.pushState(null, "", `#/m/${id}`);
+  $("#detail").querySelectorAll(".familylink").forEach((el) =>
+    el.addEventListener("click", () => {
+      closeDetail();
+      $("#q").value = "";
+      $("#book").value = "";
+      $("#hd").value = "";
+      $("#special").checked = false;
+      $("#q").value = el.dataset.family.toLowerCase().split(",")[0];
+      render();
+    })
+  );
+}
+
+function closeDetail() {
+  $("#overlay").classList.remove("open");
+  if (location.hash.startsWith("#/m/")) history.pushState(null, "", location.pathname + location.search);
+}
+
+function bestiaryBase() {
+  const src = srcUrl();
+  return src.slice(0, src.lastIndexOf("/") + 1);
+}
+
+function srcUrl() {
+  return new URLSearchParams(location.search).get("src") || DEFAULT_URL;
+}
+
+async function init() {
+  let payload;
+  try {
+    const res = await fetch(srcUrl());
+    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+    payload = await res.json();
+  } catch (e) {
+    $("#notice").innerHTML =
+      `Failed to load <code>${esc(srcUrl())}</code> — ${esc(e.message)}.<br><br>` +
+      `Before the first npm publish, serve a local build and pass it via ` +
+      `<code>?src=</code>, e.g. <code>?src=/dist/bestiary.json</code> when serving the repo root.`;
+    return;
+  }
+  state.meta = payload.meta;
+  state.monsters = payload.data;
+  $("#version").textContent =
+    `dataset ${payload.meta.dataset_version} · schema ${payload.meta.schema_version} · ${payload.meta.count} monsters · OGL 1.0a`;
+
+  const hds = [...new Set(state.monsters.map((m) => m.stats.hit_dice.value).filter((v) => v !== null))]
+    .sort((a, b) => a - b);
+  $("#hd").insertAdjacentHTML(
+    "beforeend",
+    hds.map((v) => `<option value="${v}">${v} HD</option>`).join("")
+  );
+
+  $("#notice").hidden = true;
+  $("#tablewrap").hidden = false;
+  render();
+
+  ["#q", "#book", "#hd", "#special"].forEach((sel) =>
+    $(sel).addEventListener("input", render)
+  );
+  document.querySelectorAll("thead th").forEach((th) =>
+    th.addEventListener("click", () => {
+      const key = th.dataset.key;
+      if (state.sortKey === key) state.sortDir *= -1;
+      else { state.sortKey = key; state.sortDir = 1; }
+      render();
+    })
+  );
+  $("#rows").closest("table").addEventListener("click", (e) => {
+    const tr = e.target.closest("tr[data-id]");
+    if (tr) openDetail(tr.dataset.id);
+  });
+  $("#overlay").addEventListener("click", (e) => {
+    if (e.target === e.currentTarget) closeDetail();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeDetail();
+  });
+  window.addEventListener("popstate", route);
+  route();
+}
+
+function route() {
+  const m = location.hash.match(/^#\/m\/([a-z0-9-]+)$/);
+  if (m) openDetail(m[1]);
+  else closeDetail();
+}
+
+init();
+</script>
+</body>
+</html>
